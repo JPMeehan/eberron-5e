@@ -1,0 +1,127 @@
+folder: ND8imwT4ZNwNEWzm
+name: Quick Burst
+type: prime-psionics.power
+img: icons/magic/life/heart-glowing-red.webp
+system:
+  description:
+    value: >-
+      <p>Until the end of your current turn, all movement speeds you have
+      increase by 10 feet, and you don't provoke opportunity
+      attacks.</p><p><strong>Intensify.</strong> Your movement speeds increase
+      by an additional 10 feet for each additional psi point spent.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: 'Korranberg Chronicle: Psion''s Primer'
+    page: '98'
+    license: DMsGuild CCA
+    revision: 1
+    rules: '2014'
+  activation:
+    type: reaction
+    condition: ''
+    value: 1
+  duration:
+    value: ''
+    units: inst
+  target:
+    affects:
+      type: ''
+      count: ''
+      choice: false
+      special: ''
+    template:
+      count: ''
+      contiguous: false
+      type: ''
+      size: ''
+      width: ''
+      height: ''
+      units: ''
+  range:
+    value: ''
+    units: self
+  uses:
+    max: ''
+    recovery: []
+    spent: 0
+  level: 1
+  discipline: psm
+  augmenting: verve
+  properties:
+    - observable
+  preparation:
+    mode: always
+  activities:
+    H4VnxaYVPYlOXklP:
+      _id: H4VnxaYVPYlOXklP
+      type: utility
+      activation:
+        type: reaction
+        value: 1
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        concentration: false
+        value: ''
+        units: inst
+        special: ''
+        override: false
+      effects: []
+      range:
+        value: ''
+        units: self
+        special: ''
+        override: false
+      target:
+        template:
+          count: ''
+          contiguous: false
+          type: ''
+          size: ''
+          width: ''
+          height: ''
+          units: ''
+        affects:
+          type: ''
+          count: ''
+          choice: false
+          special: ''
+        prompt: true
+        override: false
+      uses:
+        spent: 0
+        max: ''
+        recovery: []
+      sort: 0
+      roll:
+        formula: ''
+        name: ''
+        prompt: false
+        visible: false
+  identifier: quick-burst
+effects: []
+ownership:
+  default: 0
+flags: {}
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '14.371'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: 1766491200000
+  modifiedTime: null
+  lastModifiedBy: null
+_id: XufRfeiAuPXyz1sx
+sort: 0
+_key: '!items!XufRfeiAuPXyz1sx'

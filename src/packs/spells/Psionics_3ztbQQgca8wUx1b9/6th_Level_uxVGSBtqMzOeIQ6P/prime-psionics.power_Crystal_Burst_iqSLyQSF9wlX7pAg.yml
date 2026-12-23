@@ -1,0 +1,130 @@
+folder: uxVGSBtqMzOeIQ6P
+name: Crystal Burst
+type: prime-psionics.power
+img: icons/magic/light/orb-beam-blue.webp
+system:
+  description:
+    value: >-
+      <p>You teleport your psicrystal to any unoccupied space in range, then
+      direct it to burst apart, filling a 30-foot radius sphere with razor sharp
+      crystal shards. All creatures and unattended objects in the area take 6d6
+      piercing damage, then the shards teleport back into one solid form in your
+      space.</p><p><strong>Intensify.</strong> When you spend extra psi points
+      to manifest this augment, the damage increases by 1d6 for every 2
+      additional psi points spent beyond the minimum cost.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: 'Korranberg Chronicle: Psion''s Primer'
+    page: '72'
+    license: DMsGuild CCA
+    revision: 1
+    rules: '2014'
+  activation:
+    type: action
+    condition: ''
+    value: 1
+  duration:
+    value: ''
+    units: inst
+  target:
+    affects:
+      type: ''
+      count: ''
+      choice: false
+      special: ''
+    template:
+      count: ''
+      contiguous: false
+      type: radius
+      size: '30'
+      width: ''
+      height: ''
+      units: ft
+  range:
+    value: '90'
+    units: ft
+  uses:
+    max: ''
+    recovery: []
+    spent: 0
+  level: 6
+  discipline: mtc
+  augmenting: imbue psicrystal
+  properties:
+    - observable
+  preparation:
+    mode: always
+  activities:
+    kpwxlDTVorXJVq50:
+      _id: kpwxlDTVorXJVq50
+      type: utility
+      activation:
+        type: action
+        value: 1
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        concentration: false
+        value: ''
+        units: inst
+        special: ''
+        override: false
+      effects: []
+      range:
+        value: '90'
+        units: ft
+        special: ''
+        override: false
+      target:
+        template:
+          count: ''
+          contiguous: false
+          type: radius
+          size: '30'
+          width: ''
+          height: ''
+          units: ft
+        affects:
+          type: ''
+          count: ''
+          choice: false
+          special: ''
+        prompt: true
+        override: false
+      uses:
+        spent: 0
+        max: ''
+        recovery: []
+      sort: 0
+      roll:
+        formula: ''
+        name: ''
+        prompt: false
+        visible: false
+  identifier: crystal-burst
+effects: []
+ownership:
+  default: 0
+flags: {}
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '14.371'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: 1766491200000
+  modifiedTime: null
+  lastModifiedBy: null
+_id: iqSLyQSF9wlX7pAg
+sort: 0
+_key: '!items!iqSLyQSF9wlX7pAg'

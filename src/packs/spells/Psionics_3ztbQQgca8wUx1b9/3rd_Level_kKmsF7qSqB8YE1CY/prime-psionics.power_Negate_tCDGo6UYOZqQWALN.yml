@@ -1,0 +1,128 @@
+folder: kKmsF7qSqB8YE1CY
+name: Negate
+type: prime-psionics.power
+img: icons/magic/sonic/explosion-shock-wave-teal.webp
+system:
+  description:
+    value: >-
+      <p>You attempt to negate a psionic power within 60 feet. If the target is
+      manifesting a power of 3rd level or lower (or a talent), it fails. If
+      higher, make a psionic ability check (DC 10 + power level); on a success,
+      the power fails.</p><p><strong>Intensify.</strong> The effective level of
+      this augment increases by 1 for every 2 additional psi points spent.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: 'Korranberg Chronicle: Psion''s Primer'
+    page: '90'
+    license: DMsGuild CCA
+    revision: 1
+    rules: '2014'
+  activation:
+    type: reaction
+    condition: You perceive a creature within 60 feet generate a psionic effect
+    value: 1
+  duration:
+    value: ''
+    units: inst
+  target:
+    affects:
+      type: creature
+      count: '1'
+      choice: false
+      special: ''
+    template:
+      count: ''
+      contiguous: false
+      type: ''
+      size: ''
+      width: ''
+      height: ''
+      units: ''
+  range:
+    value: '60'
+    units: ft
+  uses:
+    max: ''
+    recovery: []
+    spent: 0
+  level: 3
+  discipline: psk
+  augmenting: psychic hammer
+  properties:
+    - observable
+  preparation:
+    mode: always
+  activities:
+    MxlPL8BIMQ44o96y:
+      _id: MxlPL8BIMQ44o96y
+      type: utility
+      activation:
+        type: reaction
+        value: 1
+        condition: You perceive a creature within 60 feet generate a psionic effect
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        concentration: false
+        value: ''
+        units: inst
+        special: ''
+        override: false
+      effects: []
+      range:
+        value: '60'
+        units: ft
+        special: ''
+        override: false
+      target:
+        template:
+          count: ''
+          contiguous: false
+          type: ''
+          size: ''
+          width: ''
+          height: ''
+          units: ''
+        affects:
+          type: creature
+          count: '1'
+          choice: false
+          special: ''
+        prompt: true
+        override: false
+      uses:
+        spent: 0
+        max: ''
+        recovery: []
+      sort: 0
+      roll:
+        formula: ''
+        name: ''
+        prompt: false
+        visible: false
+  identifier: negate
+effects: []
+ownership:
+  default: 0
+flags: {}
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '14.371'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: 1766491200000
+  modifiedTime: null
+  lastModifiedBy: null
+_id: tCDGo6UYOZqQWALN
+sort: 0
+_key: '!items!tCDGo6UYOZqQWALN'

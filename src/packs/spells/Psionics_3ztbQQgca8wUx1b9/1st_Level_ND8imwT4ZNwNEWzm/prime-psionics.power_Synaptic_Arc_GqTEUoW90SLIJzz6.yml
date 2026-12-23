@@ -1,0 +1,147 @@
+folder: ND8imwT4ZNwNEWzm
+name: Synaptic Arc
+type: prime-psionics.power
+img: icons/magic/sonic/explosion-shock-wave-teal.webp
+system:
+  description:
+    value: >-
+      <p>Each creature in a 15-foot cone must make a Dexterity saving throw
+      (disadvantage if wearing heavy armor). On a failed save, it takes 1d10
+      lightning damage and has disadvantage on ability checks and ranged attacks
+      until your concentration ends (half damage on a
+      success).</p><p><strong>Intensify.</strong> The damage increases by 1d10
+      for every 2 additional psi points spent.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: 'Korranberg Chronicle: Psion''s Primer'
+    page: '105'
+    license: DMsGuild CCA
+    revision: 1
+    rules: '2014'
+  activation:
+    type: action
+    condition: ''
+    value: 1
+  duration:
+    value: '1'
+    units: minute
+  target:
+    affects:
+      type: ''
+      count: ''
+      choice: false
+      special: ''
+    template:
+      count: ''
+      contiguous: false
+      type: cone
+      size: '15'
+      width: ''
+      height: ''
+      units: ft
+  range:
+    value: ''
+    units: self
+  uses:
+    max: ''
+    recovery: []
+    spent: 0
+  level: 1
+  discipline: psk
+  augmenting: energy ray
+  properties:
+    - auditory
+    - observable
+    - concentration
+  preparation:
+    mode: always
+  activities:
+    BMlZ5CKvbHSM1cbv:
+      _id: BMlZ5CKvbHSM1cbv
+      type: save
+      activation:
+        type: action
+        value: 1
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        concentration: true
+        value: '1'
+        units: minute
+        special: ''
+        override: false
+      effects: []
+      range:
+        value: ''
+        units: self
+        special: ''
+        override: false
+      target:
+        template:
+          count: ''
+          contiguous: false
+          type: cone
+          size: '15'
+          width: ''
+          height: ''
+          units: ft
+        affects:
+          type: ''
+          count: ''
+          choice: false
+          special: ''
+        prompt: true
+        override: false
+      uses:
+        spent: 0
+        max: ''
+        recovery: []
+      sort: 0
+      damage:
+        onSave: half
+        parts:
+          - number: 1
+            denomination: 10
+            bonus: ''
+            types:
+              - lightning
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+      save:
+        ability:
+          - dex
+        dc:
+          calculation: spellcasting
+          formula: ''
+  identifier: synaptic-arc
+effects: []
+ownership:
+  default: 0
+flags: {}
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '14.371'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: 1766491200000
+  modifiedTime: null
+  lastModifiedBy: null
+_id: GqTEUoW90SLIJzz6
+sort: 0
+_key: '!items!GqTEUoW90SLIJzz6'

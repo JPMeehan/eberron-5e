@@ -1,0 +1,152 @@
+folder: w6X11D83Q38dH29u
+name: Mindblade
+type: prime-psionics.power
+img: icons/magic/light/orb-beam-blue.webp
+system:
+  description:
+    value: >-
+      <p>You create a weapon of solidified thoughts, called a mindblade. It is a
+      magical melee weapon you are proficient with that deals 1d8 piercing or
+      slashing damage, as decided by you when you create it. You may choose to
+      use your psionic ability instead of Strength for the attack and damage
+      rolls of melee attacks using your mindblade.</p><p>Until your focus ends,
+      you cannot let go of your mindblade, nor can it be forced from your grip,
+      unless an effect specifically says otherwise. When your focus ends, your
+      mindblade disappears.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: 'Korranberg Chronicle: Psion''s Primer'
+    page: '62'
+    license: DMsGuild CCA
+    revision: 1
+    rules: '2014'
+  activation:
+    type: bonus
+    condition: ''
+    value: 1
+  duration:
+    value: ''
+    units: foc
+  target:
+    affects:
+      type: ''
+      count: ''
+      choice: false
+      special: ''
+    template:
+      count: ''
+      contiguous: false
+      type: ''
+      size: ''
+      width: ''
+      height: ''
+      units: ''
+  range:
+    value: ''
+    units: self
+  uses:
+    max: ''
+    recovery: []
+    spent: 0
+  level: 0
+  discipline: mtc
+  augmenting: ''
+  properties:
+    - observable
+  preparation:
+    mode: always
+  activities:
+    ukUD1CmpftHHfJKZ:
+      _id: ukUD1CmpftHHfJKZ
+      type: attack
+      activation:
+        type: bonus
+        value: 1
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        concentration: false
+        value: ''
+        units: foc
+        special: ''
+        override: false
+      effects: []
+      range:
+        value: ''
+        units: self
+        special: ''
+        override: false
+      target:
+        template:
+          count: ''
+          contiguous: false
+          type: ''
+          size: ''
+          width: ''
+          height: ''
+          units: ''
+        affects:
+          type: ''
+          count: ''
+          choice: false
+          special: ''
+        prompt: true
+        override: false
+      uses:
+        spent: 0
+        max: ''
+        recovery: []
+      sort: 0
+      attack:
+        ability: ''
+        bonus: ''
+        critical:
+          threshold: null
+        flat: false
+        type:
+          value: melee
+          classification: weapon
+      damage:
+        critical:
+          bonus: ''
+        includeBase: true
+        parts:
+          - number: 1
+            denomination: 8
+            bonus: ''
+            types:
+              - piercing
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+  identifier: mindblade
+effects: []
+ownership:
+  default: 0
+flags: {}
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '14.371'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: 1766491200000
+  modifiedTime: null
+  lastModifiedBy: null
+_id: 1z8UbsCYLGBK2lDI
+sort: 0
+_key: '!items!1z8UbsCYLGBK2lDI'

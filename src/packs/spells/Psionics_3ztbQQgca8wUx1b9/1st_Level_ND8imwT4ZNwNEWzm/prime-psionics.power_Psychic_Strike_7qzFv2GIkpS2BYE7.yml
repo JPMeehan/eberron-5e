@@ -1,0 +1,128 @@
+folder: ND8imwT4ZNwNEWzm
+name: Psychic Strike
+type: prime-psionics.power
+img: icons/magic/sonic/explosion-shock-wave-teal.webp
+system:
+  description:
+    value: >-
+      <p>When you deal damage with your mindblade, you may manifest this power
+      as a reaction to increase the damage by 2d8 and change all of its damage
+      to psychic damage.</p><p><strong>Intensify.</strong> The damage increases
+      by an extra 1d8 for every 2 additional psi points spent (max 8 extra psi
+      points).</p>
+    chat: ''
+  source:
+    custom: ''
+    book: 'Korranberg Chronicle: Psion''s Primer'
+    page: '96'
+    license: DMsGuild CCA
+    revision: 1
+    rules: '2014'
+  activation:
+    type: reaction
+    condition: You deal damage with your mindblade
+    value: 1
+  duration:
+    value: ''
+    units: inst
+  target:
+    affects:
+      type: ''
+      count: ''
+      choice: false
+      special: ''
+    template:
+      count: ''
+      contiguous: false
+      type: ''
+      size: ''
+      width: ''
+      height: ''
+      units: ''
+  range:
+    value: ''
+    units: self
+  uses:
+    max: ''
+    recovery: []
+    spent: 0
+  level: 1
+  discipline: psk
+  augmenting: mindblade
+  properties:
+    - observable
+  preparation:
+    mode: always
+  activities:
+    XH2Emzqqs7Y41y6Z:
+      _id: XH2Emzqqs7Y41y6Z
+      type: utility
+      activation:
+        type: reaction
+        value: 1
+        condition: You deal damage with your mindblade
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        concentration: false
+        value: ''
+        units: inst
+        special: ''
+        override: false
+      effects: []
+      range:
+        value: ''
+        units: self
+        special: ''
+        override: false
+      target:
+        template:
+          count: ''
+          contiguous: false
+          type: ''
+          size: ''
+          width: ''
+          height: ''
+          units: ''
+        affects:
+          type: ''
+          count: ''
+          choice: false
+          special: ''
+        prompt: true
+        override: false
+      uses:
+        spent: 0
+        max: ''
+        recovery: []
+      sort: 0
+      roll:
+        formula: ''
+        name: ''
+        prompt: false
+        visible: false
+  identifier: psychic-strike
+effects: []
+ownership:
+  default: 0
+flags: {}
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '14.371'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: 1766491200000
+  modifiedTime: null
+  lastModifiedBy: null
+_id: 7qzFv2GIkpS2BYE7
+sort: 0
+_key: '!items!7qzFv2GIkpS2BYE7'

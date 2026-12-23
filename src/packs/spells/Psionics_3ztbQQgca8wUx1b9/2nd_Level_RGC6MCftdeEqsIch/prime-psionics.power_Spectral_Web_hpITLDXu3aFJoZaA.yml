@@ -1,0 +1,133 @@
+folder: RGC6MCftdeEqsIch
+name: Spectral Web
+type: prime-psionics.power
+img: icons/magic/light/orb-beam-blue.webp
+system:
+  description:
+    value: >-
+      <p>You form a 20-foot square area of sticky psychoactive webbing.
+      Creatures in the area must succeed on a Dexterity saving throw or be
+      restrained; attempting to break free with a Strength check deals 2d4
+      bludgeoning damage (increasing by 2d4 per failed attempt).</p>
+    chat: ''
+  source:
+    custom: ''
+    book: 'Korranberg Chronicle: Psion''s Primer'
+    page: '104'
+    license: DMsGuild CCA
+    revision: 1
+    rules: '2014'
+  activation:
+    type: action
+    condition: ''
+    value: 1
+  duration:
+    value: '1'
+    units: minute
+  target:
+    affects:
+      type: ''
+      count: ''
+      choice: false
+      special: ''
+    template:
+      count: ''
+      contiguous: false
+      type: cube
+      size: '20'
+      width: ''
+      height: ''
+      units: ft
+  range:
+    value: '90'
+    units: ft
+  uses:
+    max: ''
+    recovery: []
+    spent: 0
+  level: 2
+  discipline: mtc
+  augmenting: ectoplasmic object
+  properties:
+    - auditory
+    - observable
+    - concentration
+  preparation:
+    mode: always
+  activities:
+    Tfhy3lKtTDPNWAgR:
+      _id: Tfhy3lKtTDPNWAgR
+      type: save
+      activation:
+        type: action
+        value: 1
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        concentration: true
+        value: '1'
+        units: minute
+        special: ''
+        override: false
+      effects: []
+      range:
+        value: '90'
+        units: ft
+        special: ''
+        override: false
+      target:
+        template:
+          count: ''
+          contiguous: false
+          type: cube
+          size: '20'
+          width: ''
+          height: ''
+          units: ft
+        affects:
+          type: ''
+          count: ''
+          choice: false
+          special: ''
+        prompt: true
+        override: false
+      uses:
+        spent: 0
+        max: ''
+        recovery: []
+      sort: 0
+      damage:
+        onSave: none
+        parts: []
+      save:
+        ability:
+          - dex
+        dc:
+          calculation: spellcasting
+          formula: ''
+  identifier: spectral-web
+effects: []
+ownership:
+  default: 0
+flags: {}
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '14.371'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: 1766491200000
+  modifiedTime: null
+  lastModifiedBy: null
+_id: hpITLDXu3aFJoZaA
+sort: 0
+_key: '!items!hpITLDXu3aFJoZaA'

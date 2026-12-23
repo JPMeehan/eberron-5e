@@ -1,0 +1,132 @@
+folder: uxVGSBtqMzOeIQ6P
+name: Death Urge
+type: prime-psionics.power
+img: icons/magic/perception/eye-slit-pink.webp
+system:
+  description:
+    value: >-
+      <p>You slip an artificial, self-destructive compulsion into the mind of
+      one creature you are telepathically communicating with. The target must
+      make a Wisdom saving throw. On a failed save, on its next turn the
+      affected target attempts to incapacitate or harm itself by the most direct
+      means possible, repeating the saving throw after each attack.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: 'Korranberg Chronicle: Psion''s Primer'
+    page: '73'
+    license: DMsGuild CCA
+    revision: 1
+    rules: '2014'
+  activation:
+    type: action
+    condition: ''
+    value: 1
+  duration:
+    value: '1'
+    units: round
+  target:
+    affects:
+      type: creature
+      count: '1'
+      choice: false
+      special: ''
+    template:
+      count: ''
+      contiguous: false
+      type: ''
+      size: ''
+      width: ''
+      height: ''
+      units: ''
+  range:
+    value: '60'
+    units: ft
+  uses:
+    max: ''
+    recovery: []
+    spent: 0
+  level: 6
+  discipline: tlp
+  augmenting: mindlink
+  properties:
+    - auditory
+  preparation:
+    mode: always
+  activities:
+    bjF7rI8hcR5qrO4l:
+      _id: bjF7rI8hcR5qrO4l
+      type: save
+      activation:
+        type: action
+        value: 1
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        concentration: false
+        value: '1'
+        units: round
+        special: ''
+        override: false
+      effects: []
+      range:
+        value: '60'
+        units: ft
+        special: ''
+        override: false
+      target:
+        template:
+          count: ''
+          contiguous: false
+          type: ''
+          size: ''
+          width: ''
+          height: ''
+          units: ''
+        affects:
+          type: creature
+          count: '1'
+          choice: false
+          special: ''
+        prompt: true
+        override: false
+      uses:
+        spent: 0
+        max: ''
+        recovery: []
+      sort: 0
+      damage:
+        onSave: none
+        parts: []
+      save:
+        ability:
+          - wis
+        dc:
+          calculation: spellcasting
+          formula: ''
+  identifier: death-urge
+effects: []
+ownership:
+  default: 0
+flags: {}
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '14.371'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: 1766491200000
+  modifiedTime: null
+  lastModifiedBy: null
+_id: uVvXYKWVL07b8wGL
+sort: 0
+_key: '!items!uVvXYKWVL07b8wGL'

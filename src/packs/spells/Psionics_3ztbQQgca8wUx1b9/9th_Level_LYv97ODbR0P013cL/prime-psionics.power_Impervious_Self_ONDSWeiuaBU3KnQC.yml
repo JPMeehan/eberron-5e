@@ -1,0 +1,129 @@
+folder: LYv97ODbR0P013cL
+name: Impervious Self
+type: prime-psionics.power
+img: icons/magic/life/heart-glowing-red.webp
+system:
+  description:
+    value: >-
+      <p>You may manifest this power in response to any action, before the
+      triggering action resolves. Your hit point total returns to its maximum,
+      and until the end of your next turn you are immune to all damage,
+      conditions, and effects other creatures try to inflict or impose upon
+      you.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: 'Korranberg Chronicle: Psion''s Primer'
+    page: '82'
+    license: DMsGuild CCA
+    revision: 1
+    rules: '2014'
+  activation:
+    type: reaction
+    condition: ''
+    value: 1
+  duration:
+    value: '1'
+    units: round
+  target:
+    affects:
+      type: ''
+      count: ''
+      choice: false
+      special: ''
+    template:
+      count: ''
+      contiguous: false
+      type: ''
+      size: ''
+      width: ''
+      height: ''
+      units: ''
+  range:
+    value: ''
+    units: self
+  uses:
+    max: ''
+    recovery: []
+    spent: 0
+  level: 9
+  discipline: psm
+  augmenting: verve
+  properties:
+    - auditory
+    - observable
+  preparation:
+    mode: always
+  activities:
+    GtWAiILUUQRX9r5F:
+      _id: GtWAiILUUQRX9r5F
+      type: utility
+      activation:
+        type: reaction
+        value: 1
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        concentration: false
+        value: '1'
+        units: round
+        special: ''
+        override: false
+      effects: []
+      range:
+        value: ''
+        units: self
+        special: ''
+        override: false
+      target:
+        template:
+          count: ''
+          contiguous: false
+          type: ''
+          size: ''
+          width: ''
+          height: ''
+          units: ''
+        affects:
+          type: ''
+          count: ''
+          choice: false
+          special: ''
+        prompt: true
+        override: false
+      uses:
+        spent: 0
+        max: ''
+        recovery: []
+      sort: 0
+      roll:
+        formula: ''
+        name: ''
+        prompt: false
+        visible: false
+  identifier: impervious-self
+effects: []
+ownership:
+  default: 0
+flags: {}
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '14.371'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: 1766491200000
+  modifiedTime: null
+  lastModifiedBy: null
+_id: ONDSWeiuaBU3KnQC
+sort: 0
+_key: '!items!ONDSWeiuaBU3KnQC'

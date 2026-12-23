@@ -1,0 +1,134 @@
+folder: w6X11D83Q38dH29u
+name: Psychic Static
+type: prime-psionics.power
+img: icons/magic/perception/eye-slit-pink.webp
+system:
+  description:
+    value: >-
+      <p>You emit a low humming noise and surround your mind with defensive
+      mental noise. While you focus on this power, you cannot communicate
+      telepathically, nor can your mind be read.</p><p>While you focus on this
+      power, you can use your reaction when a creature within range attempts to
+      communicate telepathically or manifests a telepathy power to interfere
+      with the attempt. If the creature is attempting to communicate
+      telepathically, you disrupt its efforts; its telepathic messages are
+      replaced with an annoying droning static until the start of its next
+      turn.</p><p>If the creature is manifesting a telepathy power, the target
+      must make a Constitution saving throw. On a failed save, the power fails
+      and has no effect.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: 'Korranberg Chronicle: Psion''s Primer'
+    page: '63'
+    license: DMsGuild CCA
+    revision: 1
+    rules: '2014'
+  activation:
+    type: bonus
+    condition: ''
+    value: 1
+  duration:
+    value: ''
+    units: foc
+  target:
+    affects:
+      type: creature
+      count: '1'
+      choice: false
+      special: ''
+    template:
+      count: ''
+      contiguous: false
+      type: ''
+      size: ''
+      width: ''
+      height: ''
+      units: ''
+  range:
+    value: '60'
+    units: ft
+  uses:
+    max: ''
+    recovery: []
+    spent: 0
+  level: 0
+  discipline: tlp
+  augmenting: ''
+  properties:
+    - auditory
+  preparation:
+    mode: always
+  activities:
+    u1k0F9HnmUfuMGUm:
+      _id: u1k0F9HnmUfuMGUm
+      type: utility
+      activation:
+        type: bonus
+        value: 1
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        concentration: false
+        value: ''
+        units: foc
+        special: ''
+        override: false
+      effects: []
+      range:
+        value: '60'
+        units: ft
+        special: ''
+        override: false
+      target:
+        template:
+          count: ''
+          contiguous: false
+          type: ''
+          size: ''
+          width: ''
+          height: ''
+          units: ''
+        affects:
+          type: creature
+          count: '1'
+          choice: false
+          special: ''
+        prompt: true
+        override: false
+      uses:
+        spent: 0
+        max: ''
+        recovery: []
+      sort: 0
+      roll:
+        formula: ''
+        name: ''
+        prompt: false
+        visible: false
+  identifier: psychic-static
+effects: []
+ownership:
+  default: 0
+flags: {}
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '14.371'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: 1766491200000
+  modifiedTime: null
+  lastModifiedBy: null
+_id: yJxSUVfUKNjqEgrX
+sort: 0
+_key: '!items!yJxSUVfUKNjqEgrX'

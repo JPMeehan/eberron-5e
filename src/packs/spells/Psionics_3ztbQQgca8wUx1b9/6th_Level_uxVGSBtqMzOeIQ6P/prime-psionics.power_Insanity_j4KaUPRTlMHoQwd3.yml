@@ -1,0 +1,133 @@
+folder: uxVGSBtqMzOeIQ6P
+name: Insanity
+type: prime-psionics.power
+img: icons/magic/perception/eye-slit-pink.webp
+system:
+  description:
+    value: >-
+      <p>You ram a spike of concentrated madness into one creature with
+      Intelligence 4 or higher. On a failed Wisdom saving throw, it cannot take
+      reactions and rolls a d10 each turn for erratic behavior; three failed
+      saves leave it comatose or permanently insane if you concentrate for the
+      full minute.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: 'Korranberg Chronicle: Psion''s Primer'
+    page: '84'
+    license: DMsGuild CCA
+    revision: 1
+    rules: '2014'
+  activation:
+    type: action
+    condition: ''
+    value: 1
+  duration:
+    value: '1'
+    units: minute
+  target:
+    affects:
+      type: creature
+      count: '1'
+      choice: false
+      special: ''
+    template:
+      count: ''
+      contiguous: false
+      type: ''
+      size: ''
+      width: ''
+      height: ''
+      units: ''
+  range:
+    value: '60'
+    units: ft
+  uses:
+    max: ''
+    recovery: []
+    spent: 0
+  level: 6
+  discipline: tlp
+  augmenting: psychic static
+  properties:
+    - observable
+    - concentration
+  preparation:
+    mode: always
+  activities:
+    Q3CoFske3IJSbdj1:
+      _id: Q3CoFske3IJSbdj1
+      type: save
+      activation:
+        type: action
+        value: 1
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        concentration: true
+        value: '1'
+        units: minute
+        special: ''
+        override: false
+      effects: []
+      range:
+        value: '60'
+        units: ft
+        special: ''
+        override: false
+      target:
+        template:
+          count: ''
+          contiguous: false
+          type: ''
+          size: ''
+          width: ''
+          height: ''
+          units: ''
+        affects:
+          type: creature
+          count: '1'
+          choice: false
+          special: ''
+        prompt: true
+        override: false
+      uses:
+        spent: 0
+        max: ''
+        recovery: []
+      sort: 0
+      damage:
+        onSave: none
+        parts: []
+      save:
+        ability:
+          - wis
+        dc:
+          calculation: spellcasting
+          formula: ''
+  identifier: insanity
+effects: []
+ownership:
+  default: 0
+flags: {}
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '14.371'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: 1766491200000
+  modifiedTime: null
+  lastModifiedBy: null
+_id: j4KaUPRTlMHoQwd3
+sort: 0
+_key: '!items!j4KaUPRTlMHoQwd3'

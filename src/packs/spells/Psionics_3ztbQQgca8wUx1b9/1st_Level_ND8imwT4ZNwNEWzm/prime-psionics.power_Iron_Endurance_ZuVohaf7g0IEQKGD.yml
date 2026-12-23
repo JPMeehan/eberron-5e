@@ -1,0 +1,128 @@
+folder: ND8imwT4ZNwNEWzm
+name: Iron Endurance
+type: prime-psionics.power
+img: icons/magic/life/heart-glowing-red.webp
+system:
+  description:
+    value: >-
+      <p>Choose bludgeoning, piercing, or slashing damage. You gain resistance
+      to the chosen damage type until the end of your next
+      turn.</p><p><strong>Intensify.</strong> Spending 6 additional psi points
+      manifests it as a 5th-level power granting resistance for up to 1 hour
+      (concentration).</p>
+    chat: ''
+  source:
+    custom: ''
+    book: 'Korranberg Chronicle: Psion''s Primer'
+    page: '84'
+    license: DMsGuild CCA
+    revision: 1
+    rules: '2014'
+  activation:
+    type: action
+    condition: ''
+    value: 1
+  duration:
+    value: ''
+    units: inst
+  target:
+    affects:
+      type: ''
+      count: ''
+      choice: false
+      special: ''
+    template:
+      count: ''
+      contiguous: false
+      type: ''
+      size: ''
+      width: ''
+      height: ''
+      units: ''
+  range:
+    value: ''
+    units: self
+  uses:
+    max: ''
+    recovery: []
+    spent: 0
+  level: 1
+  discipline: psm
+  augmenting: verve
+  properties:
+    - observable
+  preparation:
+    mode: always
+  activities:
+    YLDegwxiVkQEqGnR:
+      _id: YLDegwxiVkQEqGnR
+      type: utility
+      activation:
+        type: action
+        value: 1
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        concentration: false
+        value: ''
+        units: inst
+        special: ''
+        override: false
+      effects: []
+      range:
+        value: ''
+        units: self
+        special: ''
+        override: false
+      target:
+        template:
+          count: ''
+          contiguous: false
+          type: ''
+          size: ''
+          width: ''
+          height: ''
+          units: ''
+        affects:
+          type: ''
+          count: ''
+          choice: false
+          special: ''
+        prompt: true
+        override: false
+      uses:
+        spent: 0
+        max: ''
+        recovery: []
+      sort: 0
+      roll:
+        formula: ''
+        name: ''
+        prompt: false
+        visible: false
+  identifier: iron-endurance
+effects: []
+ownership:
+  default: 0
+flags: {}
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '14.371'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: 1766491200000
+  modifiedTime: null
+  lastModifiedBy: null
+_id: ZuVohaf7g0IEQKGD
+sort: 0
+_key: '!items!ZuVohaf7g0IEQKGD'

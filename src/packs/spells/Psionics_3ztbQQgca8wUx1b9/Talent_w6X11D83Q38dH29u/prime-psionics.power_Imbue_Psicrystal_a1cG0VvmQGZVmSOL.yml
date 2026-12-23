@@ -1,0 +1,143 @@
+folder: w6X11D83Q38dH29u
+name: Imbue Psicrystal
+type: prime-psionics.power
+img: icons/magic/light/orb-beam-blue.webp
+system:
+  description:
+    value: >-
+      <p>You hold a crystal aloft and imbue it with a shard of sentience and
+      energy drawn from a plane of thoughts, transforming it into a psicrystal.
+      The psicrystal floats off your hand and into your space.</p><p>The
+      psicrystal is a Tiny construct with an AC equal to your power save DC, hit
+      points equal to your psionic ability modifier, and a fly speed of 30 feet
+      that allows it to hover. All of its ability scores are 10, and it has no
+      proficiencies. It cannot be poisoned, and is immune to poison damage and
+      disease. The psicrystal can see and hear as well as an average humanoid,
+      except that it is blind to everything more than 30 feet from
+      it.</p><p>When the psicrystal drops to 0 hit points, or when the power
+      ends, it becomes a nonmagical crystal. You may reuse the same crystal to
+      cast this spell again. When you do, the psicrystal you create retains the
+      memories it had from any time it spent as a psicrystal from previous
+      castings.</p><p>The psicrystal is friendly to you and your companions. You
+      can communicate with it telepathically out to a range of 100 feet. It acts
+      on the same initiative count as you, immediately after your turn. It can
+      move and use its reaction on its own, but the only action it takes on its
+      turn is the Dodge action, unless you take a bonus action on your turn to
+      mentally or verbally command it to take the Dash, Disengage, or Help
+      actions. The psicrystal cannot make any attacks.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: 'Korranberg Chronicle: Psion''s Primer'
+    page: '61'
+    license: DMsGuild CCA
+    revision: 1
+    rules: '2014'
+  activation:
+    type: bonus
+    condition: ''
+    value: 1
+  duration:
+    value: ''
+    units: foc
+  target:
+    affects:
+      type: ''
+      count: ''
+      choice: false
+      special: ''
+    template:
+      count: ''
+      contiguous: false
+      type: ''
+      size: ''
+      width: ''
+      height: ''
+      units: ''
+  range:
+    value: ''
+    units: touch
+  uses:
+    max: ''
+    recovery: []
+    spent: 0
+  level: 0
+  discipline: mtc
+  augmenting: ''
+  properties:
+    - observable
+  preparation:
+    mode: always
+  activities:
+    zvIPOQlj2xem2lu2:
+      _id: zvIPOQlj2xem2lu2
+      type: utility
+      activation:
+        type: bonus
+        value: 1
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        concentration: false
+        value: ''
+        units: foc
+        special: ''
+        override: false
+      effects: []
+      range:
+        value: ''
+        units: touch
+        special: ''
+        override: false
+      target:
+        template:
+          count: ''
+          contiguous: false
+          type: ''
+          size: ''
+          width: ''
+          height: ''
+          units: ''
+        affects:
+          type: ''
+          count: ''
+          choice: false
+          special: ''
+        prompt: true
+        override: false
+      uses:
+        spent: 0
+        max: ''
+        recovery: []
+      sort: 0
+      roll:
+        formula: ''
+        name: ''
+        prompt: false
+        visible: false
+  identifier: imbue-psicrystal
+effects: []
+ownership:
+  default: 0
+flags: {}
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '14.371'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: 1766491200000
+  modifiedTime: null
+  lastModifiedBy: null
+_id: a1cG0VvmQGZVmSOL
+sort: 0
+_key: '!items!a1cG0VvmQGZVmSOL'

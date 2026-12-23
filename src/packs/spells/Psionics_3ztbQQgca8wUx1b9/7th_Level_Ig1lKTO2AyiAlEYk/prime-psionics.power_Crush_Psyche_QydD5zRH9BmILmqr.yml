@@ -1,0 +1,148 @@
+folder: Ig1lKTO2AyiAlEYk
+name: Crush Psyche
+type: prime-psionics.power
+img: icons/magic/perception/eye-slit-pink.webp
+system:
+  description:
+    value: >-
+      <p>You brutally crush the mind of one creature that you can see within
+      range. The target must make a Charisma saving throw, taking 8d12 psychic
+      damage on a failed save, or half as much damage on a successful one. This
+      damage can't reduce the target's hit points below 1. If the target fails
+      the saving throw, its hit point maximum is reduced for 1 hour by an amount
+      equal to the psychic damage it took.</p><p><strong>Intensify.</strong>
+      When you spend extra psi points to manifest this augment, the damage
+      increases by 1d12 for each additional psi point spent beyond the minimum
+      cost.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: 'Korranberg Chronicle: Psion''s Primer'
+    page: '72'
+    license: DMsGuild CCA
+    revision: 1
+    rules: '2014'
+  activation:
+    type: action
+    condition: ''
+    value: 1
+  duration:
+    value: ''
+    units: inst
+  target:
+    affects:
+      type: creature
+      count: '1'
+      choice: false
+      special: ''
+    template:
+      count: ''
+      contiguous: false
+      type: ''
+      size: ''
+      width: ''
+      height: ''
+      units: ''
+  range:
+    value: '60'
+    units: ft
+  uses:
+    max: ''
+    recovery: []
+    spent: 0
+  level: 7
+  discipline: tlp
+  augmenting: mind thrust
+  properties:
+    - auditory
+  preparation:
+    mode: always
+  activities:
+    8SY6MF7N3ZywUutn:
+      _id: 8SY6MF7N3ZywUutn
+      type: save
+      activation:
+        type: action
+        value: 1
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        concentration: false
+        value: ''
+        units: inst
+        special: ''
+        override: false
+      effects: []
+      range:
+        value: '60'
+        units: ft
+        special: ''
+        override: false
+      target:
+        template:
+          count: ''
+          contiguous: false
+          type: ''
+          size: ''
+          width: ''
+          height: ''
+          units: ''
+        affects:
+          type: creature
+          count: '1'
+          choice: false
+          special: ''
+        prompt: true
+        override: false
+      uses:
+        spent: 0
+        max: ''
+        recovery: []
+      sort: 0
+      damage:
+        onSave: half
+        parts:
+          - number: 8
+            denomination: 12
+            bonus: ''
+            types:
+              - psychic
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+      save:
+        ability:
+          - cha
+        dc:
+          calculation: spellcasting
+          formula: ''
+  identifier: crush-psyche
+effects: []
+ownership:
+  default: 0
+flags: {}
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '14.371'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: 1766491200000
+  modifiedTime: null
+  lastModifiedBy: null
+_id: QydD5zRH9BmILmqr
+sort: 0
+_key: '!items!QydD5zRH9BmILmqr'

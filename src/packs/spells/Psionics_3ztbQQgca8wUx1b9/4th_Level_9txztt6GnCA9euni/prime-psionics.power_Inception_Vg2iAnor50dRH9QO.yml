@@ -1,0 +1,129 @@
+folder: 9txztt6GnCA9euni
+name: Inception
+type: prime-psionics.power
+img: icons/magic/perception/eye-slit-pink.webp
+system:
+  description:
+    value: >-
+      <p>You telepathically infiltrate the mind of a creature you can see within
+      range over 1 hour. The target makes three Intelligence saving throws to
+      resist an implanted idea or false memory lasting 4, 24, or 48 hours.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: 'Korranberg Chronicle: Psion''s Primer'
+    page: '83'
+    license: DMsGuild CCA
+    revision: 1
+    rules: '2014'
+  activation:
+    type: hour
+    condition: ''
+    value: 1
+  duration:
+    value: '4'
+    units: hour
+  target:
+    affects:
+      type: creature
+      count: '1'
+      choice: false
+      special: ''
+    template:
+      count: ''
+      contiguous: false
+      type: ''
+      size: ''
+      width: ''
+      height: ''
+      units: ''
+  range:
+    value: '30'
+    units: ft
+  uses:
+    max: ''
+    recovery: []
+    spent: 0
+  level: 4
+  discipline: tlp
+  augmenting: mindlink
+  properties: []
+  preparation:
+    mode: always
+  activities:
+    kTFDe6S56LJsFKrq:
+      _id: kTFDe6S56LJsFKrq
+      type: save
+      activation:
+        type: hour
+        value: 1
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        concentration: false
+        value: '4'
+        units: hour
+        special: ''
+        override: false
+      effects: []
+      range:
+        value: '30'
+        units: ft
+        special: ''
+        override: false
+      target:
+        template:
+          count: ''
+          contiguous: false
+          type: ''
+          size: ''
+          width: ''
+          height: ''
+          units: ''
+        affects:
+          type: creature
+          count: '1'
+          choice: false
+          special: ''
+        prompt: true
+        override: false
+      uses:
+        spent: 0
+        max: ''
+        recovery: []
+      sort: 0
+      damage:
+        onSave: none
+        parts: []
+      save:
+        ability:
+          - int
+        dc:
+          calculation: spellcasting
+          formula: ''
+  identifier: inception
+effects: []
+ownership:
+  default: 0
+flags: {}
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '14.371'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: 1766491200000
+  modifiedTime: null
+  lastModifiedBy: null
+_id: Vg2iAnor50dRH9QO
+sort: 0
+_key: '!items!Vg2iAnor50dRH9QO'

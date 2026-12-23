@@ -1,0 +1,133 @@
+folder: ND8imwT4ZNwNEWzm
+name: Body Equilibrium
+type: prime-psionics.power
+img: icons/magic/life/heart-glowing-red.webp
+system:
+  description:
+    value: >-
+      <p>You adjust your body's density to be dynamically buoyant. Whenever you
+      fall during this power's duration, your rate of descent slows to 60 feet
+      per round. If you land before the power ends, you take no falling damage
+      and can land on your feet.</p><p><strong>Intensify.</strong> If you spend
+      4 additional psi points when manifesting this augment beyond its minimum
+      cost, you manifest it as a 3rd-level power, and for the duration you can
+      walk on water, quicksand, or a fragile solid surface without sinking or
+      breaking the surface. Additionally, you gain a climbing speed equal to
+      your walking speed for the duration.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: 'Korranberg Chronicle: Psion''s Primer'
+    page: '69'
+    license: DMsGuild CCA
+    revision: 1
+    rules: '2014'
+  activation:
+    type: action
+    condition: ''
+    value: 1
+  duration:
+    value: '10'
+    units: minute
+  target:
+    affects:
+      type: ''
+      count: ''
+      choice: false
+      special: ''
+    template:
+      count: ''
+      contiguous: false
+      type: ''
+      size: ''
+      width: ''
+      height: ''
+      units: ''
+  range:
+    value: ''
+    units: self
+  uses:
+    max: ''
+    recovery: []
+    spent: 0
+  level: 1
+  discipline: psm
+  augmenting: wild talent
+  properties:
+    - auditory
+    - observable
+  preparation:
+    mode: always
+  activities:
+    l0MlDHUM31IHpNDM:
+      _id: l0MlDHUM31IHpNDM
+      type: utility
+      activation:
+        type: action
+        value: 1
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        concentration: false
+        value: '10'
+        units: minute
+        special: ''
+        override: false
+      effects: []
+      range:
+        value: ''
+        units: self
+        special: ''
+        override: false
+      target:
+        template:
+          count: ''
+          contiguous: false
+          type: ''
+          size: ''
+          width: ''
+          height: ''
+          units: ''
+        affects:
+          type: ''
+          count: ''
+          choice: false
+          special: ''
+        prompt: true
+        override: false
+      uses:
+        spent: 0
+        max: ''
+        recovery: []
+      sort: 0
+      roll:
+        formula: ''
+        name: ''
+        prompt: false
+        visible: false
+  identifier: body-equilibrium
+effects: []
+ownership:
+  default: 0
+flags: {}
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '14.371'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: 1766491200000
+  modifiedTime: null
+  lastModifiedBy: null
+_id: HGHzF4FvtZW5OS39
+sort: 0
+_key: '!items!HGHzF4FvtZW5OS39'

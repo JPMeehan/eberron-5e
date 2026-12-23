@@ -1,0 +1,132 @@
+folder: RGC6MCftdeEqsIch
+name: Cryo Wave
+type: prime-psionics.power
+img: icons/magic/sonic/explosion-shock-wave-teal.webp
+system:
+  description:
+    value: >-
+      <p>You strip heat from a 30-foot-by-30-foot cube originating from you. Any
+      creature in the area when you manifest this augment and any creature that
+      ends its turn there for the duration takes 5 cold damage. The ground
+      becomes difficult terrain, and moving more than 10 feet requires a
+      Dexterity saving throw or the creature falls prone.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: 'Korranberg Chronicle: Psion''s Primer'
+    page: '72'
+    license: DMsGuild CCA
+    revision: 1
+    rules: '2014'
+  activation:
+    type: action
+    condition: ''
+    value: 1
+  duration:
+    value: '1'
+    units: minute
+  target:
+    affects:
+      type: ''
+      count: ''
+      choice: false
+      special: ''
+    template:
+      count: ''
+      contiguous: false
+      type: cube
+      size: '30'
+      width: ''
+      height: ''
+      units: ft
+  range:
+    value: ''
+    units: self
+  uses:
+    max: ''
+    recovery: []
+    spent: 0
+  level: 2
+  discipline: psk
+  augmenting: energy ray
+  properties:
+    - auditory
+  preparation:
+    mode: always
+  activities:
+    8IfAUWJURU96a0nR:
+      _id: 8IfAUWJURU96a0nR
+      type: save
+      activation:
+        type: action
+        value: 1
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        concentration: false
+        value: '1'
+        units: minute
+        special: ''
+        override: false
+      effects: []
+      range:
+        value: ''
+        units: self
+        special: ''
+        override: false
+      target:
+        template:
+          count: ''
+          contiguous: false
+          type: cube
+          size: '30'
+          width: ''
+          height: ''
+          units: ft
+        affects:
+          type: ''
+          count: ''
+          choice: false
+          special: ''
+        prompt: true
+        override: false
+      uses:
+        spent: 0
+        max: ''
+        recovery: []
+      sort: 0
+      damage:
+        onSave: none
+        parts: []
+      save:
+        ability:
+          - dex
+        dc:
+          calculation: spellcasting
+          formula: ''
+  identifier: cryo-wave
+effects: []
+ownership:
+  default: 0
+flags: {}
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '14.371'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: 1766491200000
+  modifiedTime: null
+  lastModifiedBy: null
+_id: CWUdXygK3H6ubtZH
+sort: 0
+_key: '!items!CWUdXygK3H6ubtZH'

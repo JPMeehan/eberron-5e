@@ -1,0 +1,130 @@
+folder: kKmsF7qSqB8YE1CY
+name: Ectoplasmic Body
+type: prime-psionics.power
+img: icons/magic/light/orb-beam-blue.webp
+system:
+  description:
+    value: >-
+      <p>You transmogrify yourself, including all equipment you are wearing,
+      into a generally humanoid mass of translucent, wriggling ectoplasm. For
+      the duration, you are immune to poison and nonmagical bludgeoning,
+      slashing, and piercing damage; you cannot be poisoned; critical hits
+      become normal hits; your AC becomes 13 + your psionic ability modifier;
+      and you gain a flying speed of 20 feet (hover).</p>
+    chat: ''
+  source:
+    custom: ''
+    book: 'Korranberg Chronicle: Psion''s Primer'
+    page: '76'
+    license: DMsGuild CCA
+    revision: 1
+    rules: '2014'
+  activation:
+    type: action
+    condition: ''
+    value: 1
+  duration:
+    value: '1'
+    units: minute
+  target:
+    affects:
+      type: ''
+      count: ''
+      choice: false
+      special: ''
+    template:
+      count: ''
+      contiguous: false
+      type: ''
+      size: ''
+      width: ''
+      height: ''
+      units: ''
+  range:
+    value: ''
+    units: self
+  uses:
+    max: ''
+    recovery: []
+    spent: 0
+  level: 3
+  discipline: mtc
+  augmenting: ectoplasmic object
+  properties:
+    - auditory
+    - observable
+  preparation:
+    mode: always
+  activities:
+    GER1CvbrYgSYIUoA:
+      _id: GER1CvbrYgSYIUoA
+      type: utility
+      activation:
+        type: action
+        value: 1
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        concentration: false
+        value: '1'
+        units: minute
+        special: ''
+        override: false
+      effects: []
+      range:
+        value: ''
+        units: self
+        special: ''
+        override: false
+      target:
+        template:
+          count: ''
+          contiguous: false
+          type: ''
+          size: ''
+          width: ''
+          height: ''
+          units: ''
+        affects:
+          type: ''
+          count: ''
+          choice: false
+          special: ''
+        prompt: true
+        override: false
+      uses:
+        spent: 0
+        max: ''
+        recovery: []
+      sort: 0
+      roll:
+        formula: ''
+        name: ''
+        prompt: false
+        visible: false
+  identifier: ectoplasmic-body
+effects: []
+ownership:
+  default: 0
+flags: {}
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '14.371'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: 1766491200000
+  modifiedTime: null
+  lastModifiedBy: null
+_id: x9A2G19ABGoHQBgd
+sort: 0
+_key: '!items!x9A2G19ABGoHQBgd'

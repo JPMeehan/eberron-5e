@@ -1,0 +1,130 @@
+folder: 9txztt6GnCA9euni
+name: Crystal Spray
+type: prime-psionics.power
+img: icons/magic/light/orb-beam-blue.webp
+system:
+  description:
+    value: >-
+      <p>You direct your psicrystal to spray thousands of tiny needle-like
+      shards of itself in a 15-foot cube adjacent to it. All creatures in the
+      area automatically take 6d4 piercing damage, then all the sprayed pieces
+      teleport back into the greater whole.</p><p><strong>Intensify.</strong>
+      When you spend extra psi points to manifest this augment, the damage
+      increases by 1d4 for every 2 additional psi points spent beyond the
+      minimum cost.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: 'Korranberg Chronicle: Psion''s Primer'
+    page: '73'
+    license: DMsGuild CCA
+    revision: 1
+    rules: '2014'
+  activation:
+    type: action
+    condition: ''
+    value: 1
+  duration:
+    value: ''
+    units: inst
+  target:
+    affects:
+      type: ''
+      count: ''
+      choice: false
+      special: ''
+    template:
+      count: ''
+      contiguous: false
+      type: cube
+      size: '15'
+      width: ''
+      height: ''
+      units: ft
+  range:
+    value: ''
+    units: self
+  uses:
+    max: ''
+    recovery: []
+    spent: 0
+  level: 4
+  discipline: mtc
+  augmenting: imbue psicrystal
+  properties:
+    - observable
+  preparation:
+    mode: always
+  activities:
+    gARo5ZR9clCPnF4G:
+      _id: gARo5ZR9clCPnF4G
+      type: utility
+      activation:
+        type: action
+        value: 1
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        concentration: false
+        value: ''
+        units: inst
+        special: ''
+        override: false
+      effects: []
+      range:
+        value: ''
+        units: self
+        special: ''
+        override: false
+      target:
+        template:
+          count: ''
+          contiguous: false
+          type: cube
+          size: '15'
+          width: ''
+          height: ''
+          units: ft
+        affects:
+          type: ''
+          count: ''
+          choice: false
+          special: ''
+        prompt: true
+        override: false
+      uses:
+        spent: 0
+        max: ''
+        recovery: []
+      sort: 0
+      roll:
+        formula: ''
+        name: ''
+        prompt: false
+        visible: false
+  identifier: crystal-spray
+effects: []
+ownership:
+  default: 0
+flags: {}
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '14.371'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: 1766491200000
+  modifiedTime: null
+  lastModifiedBy: null
+_id: secd2d7YEvSrbHN2
+sort: 0
+_key: '!items!secd2d7YEvSrbHN2'

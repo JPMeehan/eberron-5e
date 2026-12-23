@@ -1,0 +1,146 @@
+folder: caQfRwcQOMwGhqOZ
+name: Bladestorm
+type: prime-psionics.power
+img: icons/magic/sonic/explosion-shock-wave-teal.webp
+system:
+  description:
+    value: >-
+      <p>You manifest a whirling storm of telekinetic mindblades in a
+      20-foot-radius, 20-foot-high cylinder centered on a point within range.
+      Creatures entering or starting their turn in the storm must make a
+      Dexterity saving throw, taking 6d8 slashing damage on a failed save, or
+      half as much on a successful one.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: 'Korranberg Chronicle: Psion''s Primer'
+    page: '67'
+    license: DMsGuild CCA
+    revision: 1
+    rules: '2014'
+  activation:
+    type: action
+    condition: ''
+    value: 1
+  duration:
+    value: '1'
+    units: minute
+  target:
+    affects:
+      type: ''
+      count: ''
+      choice: false
+      special: ''
+    template:
+      count: ''
+      contiguous: false
+      type: cylinder
+      size: '20'
+      width: ''
+      height: ''
+      units: ft
+  range:
+    value: '60'
+    units: ft
+  uses:
+    max: ''
+    recovery: []
+    spent: 0
+  level: 5
+  discipline: psk
+  augmenting: mindblade
+  properties:
+    - auditory
+    - observable
+    - concentration
+  preparation:
+    mode: always
+  activities:
+    WvJEPIDNkg3tAFve:
+      _id: WvJEPIDNkg3tAFve
+      type: save
+      activation:
+        type: action
+        value: 1
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        concentration: true
+        value: '1'
+        units: minute
+        special: ''
+        override: false
+      effects: []
+      range:
+        value: '60'
+        units: ft
+        special: ''
+        override: false
+      target:
+        template:
+          count: ''
+          contiguous: false
+          type: cylinder
+          size: '20'
+          width: ''
+          height: ''
+          units: ft
+        affects:
+          type: ''
+          count: ''
+          choice: false
+          special: ''
+        prompt: true
+        override: false
+      uses:
+        spent: 0
+        max: ''
+        recovery: []
+      sort: 0
+      damage:
+        onSave: half
+        parts:
+          - number: 6
+            denomination: 8
+            bonus: ''
+            types:
+              - slashing
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+      save:
+        ability:
+          - dex
+        dc:
+          calculation: spellcasting
+          formula: ''
+  identifier: bladestorm
+effects: []
+ownership:
+  default: 0
+flags: {}
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '14.371'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: 1766491200000
+  modifiedTime: null
+  lastModifiedBy: null
+_id: WgXu3kuZKwveBSs7
+sort: 0
+_key: '!items!WgXu3kuZKwveBSs7'

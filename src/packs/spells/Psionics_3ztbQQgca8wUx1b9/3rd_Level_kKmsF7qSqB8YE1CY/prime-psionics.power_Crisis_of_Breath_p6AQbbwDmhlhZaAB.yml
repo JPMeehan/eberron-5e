@@ -1,0 +1,136 @@
+folder: kKmsF7qSqB8YE1CY
+name: Crisis of Breath
+type: prime-psionics.power
+img: icons/magic/perception/eye-slit-pink.webp
+system:
+  description:
+    value: >-
+      <p>You reach into the mind of a creature you can see within range, and
+      make it believe it cannot breathe normally. The target must make an
+      Intelligence saving throw. On a failed save, the target exhales all breath
+      it has in its lungs and begins suffocating unless it uses its action to
+      manually gasp for air.</p><p><strong>Intensify.</strong> If you spend 8
+      extra psi points to manifest this augment, you manifest it as a 7th-level
+      power, and you may affect up to four creatures you can see within range
+      instead of one.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: 'Korranberg Chronicle: Psion''s Primer'
+    page: '71'
+    license: DMsGuild CCA
+    revision: 1
+    rules: '2014'
+  activation:
+    type: action
+    condition: ''
+    value: 1
+  duration:
+    value: '1'
+    units: minute
+  target:
+    affects:
+      type: creature
+      count: '1'
+      choice: false
+      special: ''
+    template:
+      count: ''
+      contiguous: false
+      type: ''
+      size: ''
+      width: ''
+      height: ''
+      units: ''
+  range:
+    value: '60'
+    units: ft
+  uses:
+    max: ''
+    recovery: []
+    spent: 0
+  level: 3
+  discipline: tlp
+  augmenting: blind spot
+  properties:
+    - auditory
+    - concentration
+  preparation:
+    mode: always
+  activities:
+    Pgxnvyx5safLFOaH:
+      _id: Pgxnvyx5safLFOaH
+      type: save
+      activation:
+        type: action
+        value: 1
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        concentration: true
+        value: '1'
+        units: minute
+        special: ''
+        override: false
+      effects: []
+      range:
+        value: '60'
+        units: ft
+        special: ''
+        override: false
+      target:
+        template:
+          count: ''
+          contiguous: false
+          type: ''
+          size: ''
+          width: ''
+          height: ''
+          units: ''
+        affects:
+          type: creature
+          count: '1'
+          choice: false
+          special: ''
+        prompt: true
+        override: false
+      uses:
+        spent: 0
+        max: ''
+        recovery: []
+      sort: 0
+      damage:
+        onSave: none
+        parts: []
+      save:
+        ability:
+          - int
+        dc:
+          calculation: spellcasting
+          formula: ''
+  identifier: crisis-of-breath
+effects: []
+ownership:
+  default: 0
+flags: {}
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '14.371'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: 1766491200000
+  modifiedTime: null
+  lastModifiedBy: null
+_id: p6AQbbwDmhlhZaAB
+sort: 0
+_key: '!items!p6AQbbwDmhlhZaAB'

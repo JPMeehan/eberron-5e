@@ -1,0 +1,127 @@
+folder: RGC6MCftdeEqsIch
+name: Unsettling Presence
+type: prime-psionics.power
+img: icons/magic/perception/eye-slit-pink.webp
+system:
+  description:
+    value: >-
+      <p>Until your concentration ends, any creature you choose within 60 feet
+      of you that can see you must spend 1 extra foot of movement for every foot
+      it moves towards you (unless immune to being frightened).</p>
+    chat: ''
+  source:
+    custom: ''
+    book: 'Korranberg Chronicle: Psion''s Primer'
+    page: '110'
+    license: DMsGuild CCA
+    revision: 1
+    rules: '2014'
+  activation:
+    type: reaction
+    condition: ''
+    value: 1
+  duration:
+    value: '1'
+    units: hour
+  target:
+    affects:
+      type: ''
+      count: ''
+      choice: false
+      special: ''
+    template:
+      count: ''
+      contiguous: false
+      type: radius
+      size: '60'
+      width: ''
+      height: ''
+      units: ft
+  range:
+    value: '60'
+    units: ft
+  uses:
+    max: ''
+    recovery: []
+    spent: 0
+  level: 2
+  discipline: tlp
+  augmenting: psychic static
+  properties:
+    - observable
+    - concentration
+  preparation:
+    mode: always
+  activities:
+    ccndeCZBcyoUzUZv:
+      _id: ccndeCZBcyoUzUZv
+      type: utility
+      activation:
+        type: reaction
+        value: 1
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        concentration: true
+        value: '1'
+        units: hour
+        special: ''
+        override: false
+      effects: []
+      range:
+        value: '60'
+        units: ft
+        special: ''
+        override: false
+      target:
+        template:
+          count: ''
+          contiguous: false
+          type: radius
+          size: '60'
+          width: ''
+          height: ''
+          units: ft
+        affects:
+          type: ''
+          count: ''
+          choice: false
+          special: ''
+        prompt: true
+        override: false
+      uses:
+        spent: 0
+        max: ''
+        recovery: []
+      sort: 0
+      roll:
+        formula: ''
+        name: ''
+        prompt: false
+        visible: false
+  identifier: unsettling-presence
+effects: []
+ownership:
+  default: 0
+flags: {}
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '14.371'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: 1766491200000
+  modifiedTime: null
+  lastModifiedBy: null
+_id: MGLWwg9jXttf8OFW
+sort: 0
+_key: '!items!MGLWwg9jXttf8OFW'

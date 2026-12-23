@@ -1,0 +1,131 @@
+folder: Ig1lKTO2AyiAlEYk
+name: Mystic Diversion
+type: prime-psionics.power
+img: icons/magic/movement/trail-streak-zigzag-teal.webp
+system:
+  description:
+    value: >-
+      <p>You manifest this power as a reaction to one creature teleporting into,
+      out of, or within range. The teleporting creature must succeed on a
+      Charisma saving throw or teleport to a destination of your choice within
+      the normal range of the teleportation effect.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: 'Korranberg Chronicle: Psion''s Primer'
+    page: '90'
+    license: DMsGuild CCA
+    revision: 1
+    rules: '2014'
+  activation:
+    type: reaction
+    condition: A creature teleports into, out of, or within range
+    value: 1
+  duration:
+    value: ''
+    units: inst
+  target:
+    affects:
+      type: creature
+      count: '1'
+      choice: false
+      special: ''
+    template:
+      count: ''
+      contiguous: false
+      type: ''
+      size: ''
+      width: ''
+      height: ''
+      units: ''
+  range:
+    value: '100'
+    units: ft
+  uses:
+    max: ''
+    recovery: []
+    spent: 0
+  level: 7
+  discipline: pst
+  augmenting: mystic displacement
+  properties:
+    - observable
+  preparation:
+    mode: always
+  activities:
+    op0kAgGABC8OrsLG:
+      _id: op0kAgGABC8OrsLG
+      type: save
+      activation:
+        type: reaction
+        value: 1
+        condition: A creature teleports into, out of, or within range
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        concentration: false
+        value: ''
+        units: inst
+        special: ''
+        override: false
+      effects: []
+      range:
+        value: '100'
+        units: ft
+        special: ''
+        override: false
+      target:
+        template:
+          count: ''
+          contiguous: false
+          type: ''
+          size: ''
+          width: ''
+          height: ''
+          units: ''
+        affects:
+          type: creature
+          count: '1'
+          choice: false
+          special: ''
+        prompt: true
+        override: false
+      uses:
+        spent: 0
+        max: ''
+        recovery: []
+      sort: 0
+      damage:
+        onSave: none
+        parts: []
+      save:
+        ability:
+          - cha
+        dc:
+          calculation: spellcasting
+          formula: ''
+  identifier: mystic-diversion
+effects: []
+ownership:
+  default: 0
+flags: {}
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '14.371'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: 1766491200000
+  modifiedTime: null
+  lastModifiedBy: null
+_id: KzqBzVhXGG9glU2r
+sort: 0
+_key: '!items!KzqBzVhXGG9glU2r'

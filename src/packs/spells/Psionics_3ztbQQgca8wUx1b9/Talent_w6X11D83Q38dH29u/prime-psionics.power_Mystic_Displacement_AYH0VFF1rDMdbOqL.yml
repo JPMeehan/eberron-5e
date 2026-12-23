@@ -1,0 +1,131 @@
+folder: w6X11D83Q38dH29u
+name: Mystic Displacement
+type: prime-psionics.power
+img: icons/magic/movement/trail-streak-zigzag-teal.webp
+system:
+  description:
+    value: >-
+      <p>With an audible thrum, you extend your senses out around you, reaching
+      through the fold of space to manipulate objects.</p><p>Until your focus
+      ends, you can use your action to teleport a loose object you can see
+      within 30 feet of you to another location within range. The object can't
+      weigh more than 10 pounds, and you can't affect an object being worn or
+      carried by another creature. When the item reappears, it can be in any
+      orientation you desire relative to its original one. The object falls if
+      you cause it to reappear in midair.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: 'Korranberg Chronicle: Psion''s Primer'
+    page: '62'
+    license: DMsGuild CCA
+    revision: 1
+    rules: '2014'
+  activation:
+    type: bonus
+    condition: ''
+    value: 1
+  duration:
+    value: ''
+    units: foc
+  target:
+    affects:
+      type: ''
+      count: ''
+      choice: false
+      special: ''
+    template:
+      count: ''
+      contiguous: false
+      type: radius
+      size: '30'
+      width: ''
+      height: ''
+      units: ft
+  range:
+    value: ''
+    units: self
+  uses:
+    max: ''
+    recovery: []
+    spent: 0
+  level: 0
+  discipline: pst
+  augmenting: ''
+  properties:
+    - auditory
+  preparation:
+    mode: always
+  activities:
+    NGJmiHP4pyE63oV5:
+      _id: NGJmiHP4pyE63oV5
+      type: utility
+      activation:
+        type: bonus
+        value: 1
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        concentration: false
+        value: ''
+        units: foc
+        special: ''
+        override: false
+      effects: []
+      range:
+        value: ''
+        units: self
+        special: ''
+        override: false
+      target:
+        template:
+          count: ''
+          contiguous: false
+          type: radius
+          size: '30'
+          width: ''
+          height: ''
+          units: ft
+        affects:
+          type: ''
+          count: ''
+          choice: false
+          special: ''
+        prompt: true
+        override: false
+      uses:
+        spent: 0
+        max: ''
+        recovery: []
+      sort: 0
+      roll:
+        formula: ''
+        name: ''
+        prompt: false
+        visible: false
+  identifier: mystic-displacement
+effects: []
+ownership:
+  default: 0
+flags: {}
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '14.371'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: 1766491200000
+  modifiedTime: null
+  lastModifiedBy: null
+_id: AYH0VFF1rDMdbOqL
+sort: 0
+_key: '!items!AYH0VFF1rDMdbOqL'

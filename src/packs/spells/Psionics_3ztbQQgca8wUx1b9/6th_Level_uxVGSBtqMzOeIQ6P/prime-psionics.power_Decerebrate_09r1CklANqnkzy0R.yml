@@ -1,0 +1,130 @@
+folder: uxVGSBtqMzOeIQ6P
+name: Decerebrate
+type: prime-psionics.power
+img: icons/magic/movement/trail-streak-zigzag-teal.webp
+system:
+  description:
+    value: >-
+      <p>You focus ominously on a creature you can see within range and attempt
+      to displace vital portions of its brain. Roll 15d8. If the total you roll
+      equals or exceeds the target's current hit point total, you instantly
+      reduce its Intelligence score to 0 and incapacitate
+      it.</p><p><strong>Intensify.</strong> When you spend extra psi points to
+      manifest this augment, you roll an extra 1d8 for each additional psi point
+      spent beyond the minimum cost.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: 'Korranberg Chronicle: Psion''s Primer'
+    page: '74'
+    license: DMsGuild CCA
+    revision: 1
+    rules: '2014'
+  activation:
+    type: action
+    condition: ''
+    value: 1
+  duration:
+    value: ''
+    units: inst
+  target:
+    affects:
+      type: creature
+      count: '1'
+      choice: false
+      special: ''
+    template:
+      count: ''
+      contiguous: false
+      type: ''
+      size: ''
+      width: ''
+      height: ''
+      units: ''
+  range:
+    value: '60'
+    units: ft
+  uses:
+    max: ''
+    recovery: []
+    spent: 0
+  level: 6
+  discipline: pst
+  augmenting: mystic displacement
+  properties:
+    - auditory
+  preparation:
+    mode: always
+  activities:
+    EV2ybO4ffnWRaD5q:
+      _id: EV2ybO4ffnWRaD5q
+      type: utility
+      activation:
+        type: action
+        value: 1
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        concentration: false
+        value: ''
+        units: inst
+        special: ''
+        override: false
+      effects: []
+      range:
+        value: '60'
+        units: ft
+        special: ''
+        override: false
+      target:
+        template:
+          count: ''
+          contiguous: false
+          type: ''
+          size: ''
+          width: ''
+          height: ''
+          units: ''
+        affects:
+          type: creature
+          count: '1'
+          choice: false
+          special: ''
+        prompt: true
+        override: false
+      uses:
+        spent: 0
+        max: ''
+        recovery: []
+      sort: 0
+      roll:
+        formula: ''
+        name: ''
+        prompt: false
+        visible: false
+  identifier: decerebrate
+effects: []
+ownership:
+  default: 0
+flags: {}
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '14.371'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: 1766491200000
+  modifiedTime: null
+  lastModifiedBy: null
+_id: 09r1CklANqnkzy0R
+sort: 0
+_key: '!items!09r1CklANqnkzy0R'
