@@ -1,0 +1,71 @@
+folder: YAWn8pBzcInWhTGE
+name: Overlord's Wrath
+type: spell
+_id: cd13dAXgEsnXck5a
+img: icons/magic/unholy/beam-ringed-impact-purple.webp
+system:
+  description:
+    value: >-
+      <p>You unleash the fury of an Overlord in a 40-foot-radius sphere.
+      Creatures in the area must make a Dexterity saving throw, taking 6d10 fire
+      damage and 6d10 necrotic damage on a failed save, or half as much on a
+      success.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: HKC
+    page: '25'
+    license: DMsGuild CCA
+    revision: 1
+    rules: '2014'
+  activation:
+    type: action
+    condition: ''
+    value: 1
+  duration:
+    units: inst
+  target:
+    affects:
+      type: ''
+      count: ''
+      choice: false
+    template:
+      units: ''
+      contiguous: false
+  range:
+    value: 120
+    units: ft
+  uses:
+    max: ''
+    recovery: []
+    spent: 0
+  level: 8
+  school: evo
+  properties:
+    - vocal
+    - somatic
+  materials:
+    value: ''
+    consumed: false
+    cost: 0
+    supply: 0
+  preparation:
+    mode: prepared
+    prepared: false
+  activities: {}
+  identifier: overlord-s-wrath
+effects: []
+ownership:
+  default: 0
+flags: {}
+_stats:
+  compendiumsSource: null
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '14.371'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: 1766491200000
+  modifiedTime: null
+  lastModifiedBy: null
+_key: '!items!cd13dAXgEsnXck5a'
