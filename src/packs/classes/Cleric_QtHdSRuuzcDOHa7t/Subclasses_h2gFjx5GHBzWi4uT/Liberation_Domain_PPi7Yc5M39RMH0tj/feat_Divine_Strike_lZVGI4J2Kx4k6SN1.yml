@@ -27,7 +27,61 @@ system:
     subtype: ''
   requirements: Liberation Domain 8
   identifier: divine-strike
-  activities: {}
+  activities:
+    jbe2WhiKcXGcldkx:
+      _id: jbe2WhiKcXGcldkx
+      type: damage
+      sort: 0
+      activation:
+        type: special
+        value: null
+        condition: Once per turn when you hit a creature with a weapon attack
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: false
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      name: ''
+      img: ''
+      damage:
+        critical:
+          allow: true
+          bonus: ''
+        parts:
+          - number: null
+            denomination: null
+            bonus: ''
+            types:
+              - radiant
+            custom:
+              enabled: true
+              formula: '(@classes.cleric.levels >= 14 ? 2 : 1)d8'
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
   enchant: {}
   prerequisites:
     level: null

@@ -28,7 +28,84 @@ system:
     subtype: ''
   requirements: Circle of Chaos 6
   identifier: living-maelstrom
-  activities: {}
+  activities:
+    jYFwP57EgVFCpBIs:
+      _id: jYFwP57EgVFCpBIs
+      type: utility
+      sort: 0
+      activation:
+        type: action
+        value: null
+        condition: Expend one use of Wild Shape
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: false
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        value: '10'
+        units: minute
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      name: Living Maelstrom
+      img: ''
+    sHXFZPkMbX3PSOPz:
+      _id: sHXFZPkMbX3PSOPz
+      type: utility
+      sort: 100
+      activation:
+        type: bonus
+        value: null
+        condition: While Living Maelstrom is active
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: false
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        value: '30'
+        units: ft
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      name: Maelstrom Teleport
+      img: ''
   enchant: {}
   prerequisites:
     level: null

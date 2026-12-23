@@ -29,7 +29,44 @@ system:
     subtype: ''
   requirements: Summit Road 11
   identifier: psionic-assault
-  activities: {}
+  activities:
+    zVcXLBaBPiG6cAYl:
+      _id: zVcXLBaBPiG6cAYl
+      type: utility
+      sort: 0
+      activation:
+        type: special
+        value: null
+        condition: Before making a weapon attack
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: false
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      name: ''
+      img: ''
   enchant: {}
   prerequisites:
     level: null

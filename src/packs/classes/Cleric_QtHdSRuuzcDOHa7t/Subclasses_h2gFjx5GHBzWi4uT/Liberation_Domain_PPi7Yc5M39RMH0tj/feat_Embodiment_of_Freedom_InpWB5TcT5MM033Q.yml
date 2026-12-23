@@ -27,7 +27,65 @@ system:
     subtype: ''
   requirements: Liberation Domain 17
   identifier: embodiment-of-freedom
-  activities: {}
+  activities:
+    I02oF5mnEfyreaUs:
+      _id: I02oF5mnEfyreaUs
+      type: save
+      sort: 0
+      activation:
+        type: special
+        value: null
+        condition: When a creature tries to charm you
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: false
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      name: ''
+      img: ''
+      save:
+        ability:
+          - wis
+        dc:
+          calculation: spellcasting
+          formula: ''
+      damage:
+        onSave: half
+        parts:
+          - number: 4
+            denomination: 10
+            bonus: '@abilities.wis.mod'
+            types:
+              - psychic
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
   enchant: {}
   prerequisites:
     level: null

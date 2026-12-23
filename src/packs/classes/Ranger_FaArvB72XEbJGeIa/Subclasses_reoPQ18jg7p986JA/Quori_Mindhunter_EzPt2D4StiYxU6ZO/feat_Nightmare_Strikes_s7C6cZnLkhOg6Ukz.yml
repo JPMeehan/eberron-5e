@@ -26,7 +26,61 @@ system:
     subtype: ''
   requirements: Quori Mindhunter 3
   identifier: nightmare-strikes
-  activities: {}
+  activities:
+    a2ojM3TrRSCGFHFN:
+      _id: a2ojM3TrRSCGFHFN
+      type: damage
+      sort: 0
+      activation:
+        type: special
+        value: null
+        condition: When you hit a creature with a weapon attack
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: false
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      name: ''
+      img: ''
+      damage:
+        critical:
+          allow: false
+          bonus: ''
+        parts:
+          - number: null
+            denomination: null
+            bonus: ''
+            types:
+              - psychic
+            custom:
+              enabled: true
+              formula: ceil(@prof / 2)
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
   enchant: {}
   prerequisites:
     level: null

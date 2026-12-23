@@ -25,7 +25,44 @@ system:
     subtype: ''
   requirements: Quori Mindhunter 15
   identifier: guarded-mind
-  activities: {}
+  activities:
+    wM2sfUFSXWcFVNQe:
+      _id: wM2sfUFSXWcFVNQe
+      type: utility
+      sort: 0
+      activation:
+        type: special
+        value: null
+        condition: When you fail an INT, WIS, or CHA saving throw (once per turn)
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: false
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      name: Reroll Saving Throw
+      img: ''
   enchant: {}
   prerequisites:
     level: null

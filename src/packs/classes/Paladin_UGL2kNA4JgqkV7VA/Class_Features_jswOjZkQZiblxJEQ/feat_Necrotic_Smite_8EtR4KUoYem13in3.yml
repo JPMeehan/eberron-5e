@@ -4,7 +4,63 @@ type: feat
 _id: 8EtR4KUoYem13in3
 img: icons/magic/unholy/projectile-spear-glow-pink.webp
 system:
-  activities: {}
+  activities:
+    C3wpxEp2pTFPBGPz:
+      _id: C3wpxEp2pTFPBGPz
+      type: damage
+      sort: 0
+      activation:
+        type: special
+        value: null
+        condition: When you hit a creature with a melee weapon attack
+        override: false
+      consumption:
+        scaling:
+          allowed: true
+          max: '4'
+        spellSlot: true
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      name: ''
+      img: ''
+      damage:
+        critical:
+          allow: true
+          bonus: ''
+        parts:
+          - number: 2
+            denomination: 8
+            bonus: ''
+            types:
+              - radiant
+              - necrotic
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: whole
+              number: 1
+              formula: ''
   uses:
     spent: 0
     recovery: []

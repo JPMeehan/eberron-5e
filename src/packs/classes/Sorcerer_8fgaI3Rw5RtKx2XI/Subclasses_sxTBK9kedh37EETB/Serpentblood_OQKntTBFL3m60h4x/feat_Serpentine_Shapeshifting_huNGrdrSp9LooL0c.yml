@@ -26,15 +26,105 @@ system:
     rules: '2014'
     revision: 1
   uses:
-    max: ''
+    max: '@abilities.cha.mod'
     spent: 0
-    recovery: []
+    recovery:
+      - period: lr
+        type: recoverAll
   type:
     value: class
     subtype: ''
   requirements: Serpentblood 1
   identifier: serpentine-shapeshifting
-  activities: {}
+  activities:
+    D1fMXB7lvVI9bMyf:
+      _id: D1fMXB7lvVI9bMyf
+      type: utility
+      sort: 0
+      activation:
+        type: bonus
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: false
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
+      description:
+        chatFlavor: ''
+      duration:
+        value: '1'
+        units: hour
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      name: Serpent Form
+      img: ''
+    KSq92DFQZCC7KxHn:
+      _id: KSq92DFQZCC7KxHn
+      type: cast
+      sort: 100
+      activation:
+        type: action
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: false
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      name: Alter Self (2 Sorcery Points)
+      img: ''
+      spell:
+        uuid: Compendium.dnd5e.spells.Item.8RTDOt80u8aBv9qx
+        challenge:
+          attack: null
+          save: null
+          override: false
+        level: 2
+        properties: []
+        spellbook: true
   enchant: {}
   prerequisites:
     level: null

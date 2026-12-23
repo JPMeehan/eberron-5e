@@ -22,15 +22,74 @@ system:
     rules: '2014'
     revision: 1
   uses:
-    max: ''
+    max: max(@abilities.wis.mod, 1)
     spent: 0
-    recovery: []
+    recovery:
+      - period: lr
+        type: recoverAll
   type:
     value: class
     subtype: ''
   requirements: Summit Road 3
   identifier: defensive-strike
-  activities: {}
+  activities:
+    1ffRlsTJLoXc2I36:
+      _id: 1ffRlsTJLoXc2I36
+      type: damage
+      sort: 0
+      activation:
+        type: special
+        value: null
+        condition: Once per turn when you hit with a weapon attack
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: false
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      name: ''
+      img: ''
+      damage:
+        critical:
+          allow: true
+          bonus: ''
+        parts:
+          - number: null
+            denomination: null
+            bonus: ''
+            types: []
+            custom:
+              enabled: true
+              formula: '(@classes.ranger.levels >= 11 ? 2 : 1)d8'
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
   enchant: {}
   prerequisites:
     level: null

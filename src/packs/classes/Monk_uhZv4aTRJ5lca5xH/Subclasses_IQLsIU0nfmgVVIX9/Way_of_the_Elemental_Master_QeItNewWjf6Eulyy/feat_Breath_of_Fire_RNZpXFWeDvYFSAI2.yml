@@ -24,15 +24,83 @@ system:
     rules: '2014'
     revision: 1
   uses:
-    max: ''
+    max: '1'
     spent: 0
-    recovery: []
+    recovery:
+      - period: sr
+        type: recoverAll
   type:
     value: class
     subtype: ''
   requirements: Way of the Elemental Master 11
   identifier: breath-of-fire
-  activities: {}
+  activities:
+    VEndikdTJtu2LD2P:
+      _id: VEndikdTJtu2LD2P
+      type: save
+      sort: 0
+      activation:
+        type: action
+        value: null
+        condition: Spend 4+ ki points
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: false
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        units: self
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: cone
+          size: '60'
+        affects:
+          choice: false
+          type: creature
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      name: ''
+      img: ''
+      save:
+        ability:
+          - dex
+        dc:
+          calculation: wis
+          formula: ''
+      damage:
+        onSave: half
+        parts:
+          - number: 5
+            denomination: 10
+            bonus: ''
+            types:
+              - fire
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
   enchant: {}
   prerequisites:
     level: null

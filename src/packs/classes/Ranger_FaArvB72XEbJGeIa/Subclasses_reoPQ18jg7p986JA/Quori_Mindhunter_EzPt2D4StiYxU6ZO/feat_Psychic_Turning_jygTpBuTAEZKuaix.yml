@@ -37,15 +37,73 @@ system:
     rules: '2014'
     revision: 1
   uses:
-    max: ''
+    max: '@prof'
     spent: 0
-    recovery: []
+    recovery:
+      - period: lr
+        type: recoverAll
   type:
     value: class
     subtype: ''
   requirements: Quori Mindhunter 7
   identifier: psychic-turning
-  activities: {}
+  activities:
+    k2uBTkAQkHJkt8n5:
+      _id: k2uBTkAQkHJkt8n5
+      type: save
+      sort: 0
+      activation:
+        type: action
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: false
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
+      description:
+        chatFlavor: ''
+      duration:
+        value: '1'
+        units: minute
+        concentration: false
+        override: false
+      effects: []
+      range:
+        units: self
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: radius
+          size: '30'
+        affects:
+          choice: false
+          type: creature
+          special: Possessing creatures
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      name: ''
+      img: ''
+      save:
+        ability:
+          - wis
+        dc:
+          calculation: spellcasting
+          formula: ''
+      damage:
+        onSave: none
+        parts: []
   enchant: {}
   prerequisites:
     level: null

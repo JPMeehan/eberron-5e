@@ -19,15 +19,67 @@ system:
     rules: '2014'
     revision: 1
   uses:
-    max: ''
+    max: '1'
     spent: 0
-    recovery: []
+    recovery:
+      - period: lr
+        type: recoverAll
   type:
     value: class
     subtype: ''
   requirements: Way of the Dreaming Fist 17
   identifier: tranquility-wakes-the-dreamer
-  activities: {}
+  activities:
+    DEe0z0Hk0jf89YkC:
+      _id: DEe0z0Hk0jf89YkC
+      type: cast
+      sort: 0
+      activation:
+        type: special
+        value: null
+        condition: When you hit a creature with an unarmed strike
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: false
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      name: Feeblemind (8 Ki)
+      img: ''
+      spell:
+        uuid: Compendium.dnd5e.spells.Item.hYCrN82dMJFuJODB
+        challenge:
+          attack: null
+          save: null
+          override: false
+        level: 8
+        properties: []
+        spellbook: true
   enchant: {}
   prerequisites:
     level: null

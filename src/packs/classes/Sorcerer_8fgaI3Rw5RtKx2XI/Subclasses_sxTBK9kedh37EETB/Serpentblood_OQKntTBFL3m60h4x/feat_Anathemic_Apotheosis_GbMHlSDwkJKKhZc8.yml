@@ -24,15 +24,161 @@ system:
     rules: '2014'
     revision: 1
   uses:
-    max: ''
+    max: '1'
     spent: 0
-    recovery: []
+    recovery:
+      - period: sr
+        type: recoverAll
   type:
     value: class
     subtype: ''
   requirements: Serpentblood 18
   identifier: anathemic-apotheosis
-  activities: {}
+  activities:
+    EIZFbkwvwUiFaD3Z:
+      _id: EIZFbkwvwUiFaD3Z
+      type: utility
+      sort: 0
+      activation:
+        type: bonus
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: false
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
+      description:
+        chatFlavor: ''
+      duration:
+        value: '1'
+        units: minute
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      name: Assume Form
+      img: ''
+    YZZZ89w892fJjvom:
+      _id: YZZZ89w892fJjvom
+      type: damage
+      sort: 100
+      activation:
+        type: special
+        value: null
+        condition: Once per turn when you deal damage with an attack or spell
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: false
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      name: Radiant Strike
+      img: ''
+      damage:
+        critical:
+          allow: false
+          bonus: ''
+        parts:
+          - number: 3
+            denomination: 10
+            bonus: ''
+            types:
+              - radiant
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+    7nSoARZNzR37wzc7:
+      _id: 7nSoARZNzR37wzc7
+      type: save
+      sort: 200
+      activation:
+        type: reaction
+        value: null
+        condition: When a creature ends its turn within 5 feet of you
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: false
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        value: '5'
+        units: ft
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      name: Awe and Fear
+      img: ''
+      save:
+        ability:
+          - wis
+        dc:
+          calculation: spellcasting
+          formula: ''
+      damage:
+        onSave: none
+        parts: []
   enchant: {}
   prerequisites:
     level: null

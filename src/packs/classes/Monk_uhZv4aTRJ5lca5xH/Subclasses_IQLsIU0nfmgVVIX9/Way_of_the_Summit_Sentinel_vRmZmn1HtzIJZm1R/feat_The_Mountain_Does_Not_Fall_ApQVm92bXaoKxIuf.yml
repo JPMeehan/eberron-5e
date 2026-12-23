@@ -23,15 +23,59 @@ system:
     rules: '2014'
     revision: 1
   uses:
-    max: ''
+    max: '1'
     spent: 0
-    recovery: []
+    recovery:
+      - period: sr
+        type: recoverAll
   type:
     value: class
     subtype: ''
   requirements: Way of the Summit Sentinel 11
   identifier: the-mountain-does-not-fall
-  activities: {}
+  activities:
+    u6F7X8ILHJIxy9hD:
+      _id: u6F7X8ILHJIxy9hD
+      type: utility
+      sort: 0
+      activation:
+        type: special
+        value: null
+        condition: On your turn, spend 5 ki points
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: false
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
+      description:
+        chatFlavor: ''
+      duration:
+        value: '1'
+        units: minute
+        concentration: true
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      name: ''
+      img: ''
   enchant: {}
   prerequisites:
     level: null

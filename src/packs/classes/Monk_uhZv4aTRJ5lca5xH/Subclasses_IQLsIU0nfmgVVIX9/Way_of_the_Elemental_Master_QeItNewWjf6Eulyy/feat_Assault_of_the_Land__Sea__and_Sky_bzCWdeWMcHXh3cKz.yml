@@ -55,7 +55,273 @@ system:
     subtype: ''
   requirements: Way of the Elemental Master 3
   identifier: assault-of-the-land-sea-and-sky
-  activities: {}
+  activities:
+    xxHCAS0AQft2TRG2:
+      _id: xxHCAS0AQft2TRG2
+      type: save
+      sort: 0
+      activation:
+        type: special
+        value: null
+        condition: Immediately after taking the Attack action
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: false
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        value: '15'
+        units: ft
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: radius
+          size: '5'
+        affects:
+          choice: false
+          type: creature
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      name: Earthen Tremor (1 Ki)
+      img: ''
+      save:
+        ability:
+          - dex
+        dc:
+          calculation: wis
+          formula: ''
+      damage:
+        onSave: none
+        parts:
+          - number: null
+            denomination: null
+            bonus: ''
+            types:
+              - bludgeoning
+            custom:
+              enabled: true
+              formula: >-
+                (@classes.monk.levels >= 17 ? 4 : @classes.monk.levels >= 11 ? 3
+                : @classes.monk.levels >= 5 ? 2 : 1)d4 + @abilities.wis.mod
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+    PI1hY2X0H88mU10e:
+      _id: PI1hY2X0H88mU10e
+      type: attack
+      sort: 100
+      activation:
+        type: special
+        value: null
+        condition: Immediately after taking the Attack action
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: false
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        value: '120'
+        units: ft
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      name: Flame Bolt (1 Ki)
+      img: ''
+      attack:
+        ability: wis
+        bonus: ''
+        critical:
+          threshold: null
+        flat: false
+        type:
+          value: ranged
+          classification: spell
+      damage:
+        critical:
+          bonus: ''
+        includeBase: false
+        parts:
+          - number: null
+            denomination: null
+            bonus: ''
+            types:
+              - fire
+            custom:
+              enabled: true
+              formula: >-
+                (@classes.monk.levels >= 17 ? 4 : @classes.monk.levels >= 11 ? 3
+                : @classes.monk.levels >= 5 ? 2 : 1)d10 + @abilities.wis.mod
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+    oadMvRzqHSPY0UBV:
+      _id: oadMvRzqHSPY0UBV
+      type: attack
+      sort: 200
+      activation:
+        type: special
+        value: null
+        condition: Immediately after taking the Attack action
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: false
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        value: '30'
+        units: ft
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      name: Thunder Impact (1 Ki)
+      img: ''
+      attack:
+        ability: wis
+        bonus: ''
+        critical:
+          threshold: null
+        flat: false
+        type:
+          value: melee
+          classification: spell
+      damage:
+        critical:
+          bonus: ''
+        includeBase: false
+        parts:
+          - number: null
+            denomination: null
+            bonus: ''
+            types:
+              - thunder
+            custom:
+              enabled: true
+              formula: >-
+                (@classes.monk.levels >= 17 ? 4 : @classes.monk.levels >= 11 ? 3
+                : @classes.monk.levels >= 5 ? 2 : 1)d8 + @abilities.wis.mod
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+    wes7BZ5dZypCxGrP:
+      _id: wes7BZ5dZypCxGrP
+      type: attack
+      sort: 300
+      activation:
+        type: special
+        value: null
+        condition: Immediately after taking the Attack action
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: false
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        value: '60'
+        units: ft
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      name: Water Whip (1 Ki)
+      img: ''
+      attack:
+        ability: wis
+        bonus: ''
+        critical:
+          threshold: null
+        flat: false
+        type:
+          value: melee
+          classification: spell
+      damage:
+        critical:
+          bonus: ''
+        includeBase: false
+        parts:
+          - number: null
+            denomination: null
+            bonus: ''
+            types:
+              - slashing
+            custom:
+              enabled: true
+              formula: >-
+                (@classes.monk.levels >= 17 ? 4 : @classes.monk.levels >= 11 ? 3
+                : @classes.monk.levels >= 5 ? 2 : 1)d6 + @abilities.wis.mod
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
   enchant: {}
   prerequisites:
     level: null
