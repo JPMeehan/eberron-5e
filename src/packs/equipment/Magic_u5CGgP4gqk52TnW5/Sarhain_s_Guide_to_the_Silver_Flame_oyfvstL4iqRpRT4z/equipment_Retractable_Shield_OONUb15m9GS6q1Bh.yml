@@ -1,0 +1,101 @@
+folder: oyfvstL4iqRpRT4z
+name: Retractable Shield
+type: equipment
+_id: OONUb15m9GS6q1Bh
+img: icons/equipment/shield/buckler-wooden-boss-steel.webp
+system:
+  activities:
+    xTnqy3RKEoULrKGN:
+      _id: xTnqy3RKEoULrKGN
+      type: utility
+      sort: 0
+      activation:
+        type: bonus
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: false
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      name: Retract / Deploy Shield
+      img: ''
+  uses:
+    spent: 0
+    recovery: []
+    max: ''
+  description:
+    value: >-
+      <p><em>Armor (shield), common</em></p><p>Can be retracted into a bracer or
+      deployed back into a shield as a bonus action. While retracted, the hand
+      is free but provides no AC bonus.</p>
+    chat: ''
+  identifier: retractable-shield
+  source:
+    revision: 1
+    rules: '2014'
+    book: SGttSF
+    page: ''
+    custom: ''
+    license: DMsGuild CCA
+  identified: true
+  unidentified:
+    description: ''
+  container: null
+  quantity: 1
+  weight:
+    value: 0
+    units: lb
+  price:
+    value: 0
+    denomination: gp
+  rarity: common
+  attunement: ''
+  attuned: false
+  equipped: false
+  type:
+    value: shield
+    baseItem: shield
+  properties:
+    - mgc
+  armor:
+    value: 2
+    magicalBonus: null
+    dex: null
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  coreVersion: '14.371'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: 1766491200000
+  modifiedTime: null
+  lastModifiedBy: null
+_key: '!items!OONUb15m9GS6q1Bh'

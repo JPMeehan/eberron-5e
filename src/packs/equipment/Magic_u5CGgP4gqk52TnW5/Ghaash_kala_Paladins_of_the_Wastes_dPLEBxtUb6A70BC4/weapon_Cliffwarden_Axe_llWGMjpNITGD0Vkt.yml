@@ -1,0 +1,176 @@
+folder: dPLEBxtUb6A70BC4
+name: Cliffwarden Axe
+type: weapon
+_id: llWGMjpNITGD0Vkt
+img: icons/weapons/axes/axe-battle-stone.webp
+system:
+  activities:
+    ceauYGTp4YuMvG1d:
+      _id: ceauYGTp4YuMvG1d
+      type: attack
+      sort: 0
+      activation:
+        type: action
+        value: 1
+        condition: ''
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: false
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      name: ''
+      img: ''
+      attack:
+        ability: ''
+        bonus: ''
+        critical:
+          threshold: null
+        flat: false
+        type:
+          value: melee
+          classification: weapon
+      damage:
+        critical:
+          bonus: ''
+        includeBase: true
+        parts: []
+    Pec4awv4XkwIakpH:
+      _id: Pec4awv4XkwIakpH
+      type: utility
+      sort: 100
+      activation:
+        type: bonus
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: false
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      name: Split / Recombine
+      img: ''
+  uses:
+    spent: 0
+    recovery: []
+    max: ''
+  description:
+    value: >-
+      <p><em>Weapon (greataxe), uncommon</em></p><p>On a critical hit, push
+      target up to 15 ft away. Bonus action: split into two magic war picks
+      (granting climb speed equal to walking speed) or recombine.</p>
+    chat: ''
+  identifier: cliffwarden-axe
+  source:
+    revision: 1
+    rules: '2014'
+    book: Ghaash'kala
+    page: ''
+    custom: ''
+    license: DMsGuild CCA
+  identified: true
+  unidentified:
+    description: ''
+  container: null
+  quantity: 1
+  weight:
+    value: 0
+    units: lb
+  price:
+    value: 0
+    denomination: gp
+  rarity: uncommon
+  attunement: ''
+  attuned: false
+  equipped: false
+  type:
+    value: martialM
+    baseItem: greataxe
+  properties:
+    - hvy
+    - two
+    - mgc
+  damage:
+    base:
+      number: 1
+      denomination: 12
+      bonus: ''
+      types:
+        - slashing
+      custom:
+        enabled: false
+        formula: ''
+      scaling:
+        mode: ''
+        number: null
+        formula: ''
+    versatile:
+      number: null
+      denomination: null
+      bonus: ''
+      types: []
+      custom:
+        enabled: false
+        formula: ''
+      scaling:
+        mode: ''
+        number: null
+        formula: ''
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  coreVersion: '14.371'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: 1766491200000
+  modifiedTime: null
+  lastModifiedBy: null
+_key: '!items!llWGMjpNITGD0Vkt'

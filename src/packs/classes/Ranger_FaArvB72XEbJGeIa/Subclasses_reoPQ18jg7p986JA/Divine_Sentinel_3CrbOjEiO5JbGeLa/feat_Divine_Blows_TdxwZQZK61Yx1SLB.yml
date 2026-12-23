@@ -29,7 +29,62 @@ system:
     subtype: ''
   requirements: Divine Sentinel 3
   identifier: divine-blows
-  activities: {}
+  activities:
+    8JkJBSn2ZWkoB00h:
+      _id: 8JkJBSn2ZWkoB00h
+      type: damage
+      sort: 0
+      activation:
+        type: special
+        value: null
+        condition: Once per turn when you hit with a weapon attack
+        override: false
+      consumption:
+        scaling:
+          allowed: true
+          max: '5'
+        spellSlot: true
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      name: ''
+      img: ''
+      damage:
+        critical:
+          allow: true
+          bonus: ''
+        parts:
+          - number: 2
+            denomination: 6
+            bonus: ''
+            types:
+              - radiant
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: whole
+              number: 1
+              formula: ''
   enchant: {}
   prerequisites:
     level: null

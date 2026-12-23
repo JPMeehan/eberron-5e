@@ -1,0 +1,160 @@
+folder: oyfvstL4iqRpRT4z
+name: Silverclaw
+type: weapon
+_id: gcDdMQ9WlyF7CoLA
+img: icons/weapons/axes/axe-bearded-silver.webp
+system:
+  activities:
+    pUsTO1oSNMt3tktg:
+      _id: pUsTO1oSNMt3tktg
+      type: attack
+      sort: 0
+      activation:
+        type: action
+        value: 1
+        condition: ''
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: false
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      name: ''
+      img: ''
+      attack:
+        ability: ''
+        bonus: ''
+        critical:
+          threshold: null
+        flat: false
+        type:
+          value: melee
+          classification: weapon
+      damage:
+        critical:
+          bonus: ''
+        includeBase: true
+        parts:
+          - number: 2
+            denomination: 6
+            bonus: ''
+            types:
+              - radiant
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+  uses:
+    spent: 0
+    recovery: []
+    max: ''
+  description:
+    value: >-
+      <p><em>Weapon (battleaxe), legendary (requires attunement)</em></p><p>+3
+      bonus to attack and damage rolls. Deals an extra 2d6 radiant damage to
+      fiends and lycanthropes. Thrown (30/60 ft) and returns at the end of the
+      turn.</p>
+    chat: ''
+  identifier: silverclaw
+  source:
+    revision: 1
+    rules: '2014'
+    book: SGttSF
+    page: ''
+    custom: ''
+    license: DMsGuild CCA
+  identified: true
+  unidentified:
+    description: ''
+  container: null
+  quantity: 1
+  weight:
+    value: 0
+    units: lb
+  price:
+    value: 0
+    denomination: gp
+  rarity: legendary
+  attunement: required
+  attuned: false
+  equipped: false
+  type:
+    value: martialM
+    baseItem: battleaxe
+  properties:
+    - thr
+    - ver
+    - sil
+    - mgc
+  magicalBonus: 3
+  range:
+    value: 30
+    long: 60
+    units: ft
+    reach: null
+  damage:
+    base:
+      number: 1
+      denomination: 8
+      bonus: ''
+      types:
+        - slashing
+      custom:
+        enabled: false
+        formula: ''
+      scaling:
+        mode: ''
+        number: null
+        formula: ''
+    versatile:
+      number: 1
+      denomination: 10
+      bonus: ''
+      types:
+        - slashing
+      custom:
+        enabled: false
+        formula: ''
+      scaling:
+        mode: ''
+        number: null
+        formula: ''
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  coreVersion: '14.371'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: 1766491200000
+  modifiedTime: null
+  lastModifiedBy: null
+_key: '!items!gcDdMQ9WlyF7CoLA'

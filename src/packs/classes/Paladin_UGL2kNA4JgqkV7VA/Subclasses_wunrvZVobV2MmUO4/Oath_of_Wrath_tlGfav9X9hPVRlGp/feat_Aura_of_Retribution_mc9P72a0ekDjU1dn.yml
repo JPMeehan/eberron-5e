@@ -29,7 +29,63 @@ system:
     subtype: ''
   requirements: Oath of Wrath 7
   identifier: aura-of-retribution
-  activities: {}
+  activities:
+    RIwtHNlj5R12apPX:
+      _id: RIwtHNlj5R12apPX
+      type: damage
+      sort: 0
+      activation:
+        type: special
+        value: null
+        condition: >-
+          When a creature hits you or an ally within your aura with a melee
+          attack
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: false
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      name: ''
+      img: ''
+      damage:
+        critical:
+          allow: false
+          bonus: ''
+        parts:
+          - number: null
+            denomination: null
+            bonus: ''
+            types:
+              - radiant
+            custom:
+              enabled: true
+              formula: '@prof'
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
   enchant: {}
   prerequisites:
     level: null

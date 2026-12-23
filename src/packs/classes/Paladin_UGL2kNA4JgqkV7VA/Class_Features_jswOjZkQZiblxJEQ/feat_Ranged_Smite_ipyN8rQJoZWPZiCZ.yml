@@ -30,7 +30,62 @@ system:
     subtype: ''
   requirements: Paladin 2
   identifier: ranged-smite
-  activities: {}
+  activities:
+    NR2QpiaS2bexFMDz:
+      _id: NR2QpiaS2bexFMDz
+      type: damage
+      sort: 0
+      activation:
+        type: special
+        value: null
+        condition: When you hit a creature with a ranged weapon attack
+        override: false
+      consumption:
+        scaling:
+          allowed: true
+          max: '4'
+        spellSlot: true
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      name: ''
+      img: ''
+      damage:
+        critical:
+          allow: true
+          bonus: ''
+        parts:
+          - number: 2
+            denomination: 8
+            bonus: ''
+            types:
+              - radiant
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: whole
+              number: 1
+              formula: ''
   enchant: {}
   prerequisites:
     level: null

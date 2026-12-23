@@ -1,0 +1,105 @@
+folder: dPLEBxtUb6A70BC4
+name: Shadowsnare Steps
+type: equipment
+_id: 4wN376vWiVpM5gnu
+img: icons/equipment/feet/boots-leather-black.webp
+system:
+  activities:
+    lg12L3DXr39peI5b:
+      _id: lg12L3DXr39peI5b
+      type: utility
+      sort: 0
+      activation:
+        type: bonus
+        value: null
+        condition: While standing in dim light or darkness
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: false
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        value: '60'
+        units: ft
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      name: Shadow Teleport (60 ft)
+      img: ''
+  uses:
+    max: '1'
+    spent: 0
+    recovery:
+      - period: lr
+        type: recoverAll
+  description:
+    value: >-
+      <p><em>Wondrous item, uncommon (requires attunement)</em></p><p>Bonus
+      action (1/LR) in dim light or darkness: teleport up to 60 ft to dim light
+      or darkness and make a Stealth check to Hide.</p>
+    chat: ''
+  identifier: shadowsnare-steps
+  source:
+    revision: 1
+    rules: '2014'
+    book: Ghaash'kala
+    page: ''
+    custom: ''
+    license: DMsGuild CCA
+  identified: true
+  unidentified:
+    description: ''
+  container: null
+  quantity: 1
+  weight:
+    value: 0
+    units: lb
+  price:
+    value: 0
+    denomination: gp
+  rarity: uncommon
+  attunement: required
+  attuned: false
+  equipped: false
+  type:
+    value: clothing
+    baseItem: ''
+  properties:
+    - mgc
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  coreVersion: '14.371'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: 1766491200000
+  modifiedTime: null
+  lastModifiedBy: null
+_key: '!items!4wN376vWiVpM5gnu'

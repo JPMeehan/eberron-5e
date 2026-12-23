@@ -1,0 +1,192 @@
+folder: oyfvstL4iqRpRT4z
+name: Kloinjer
+type: weapon
+_id: veBftzVBEaNJtYKR
+img: icons/weapons/swords/greatsword-winged-silver.webp
+system:
+  activities:
+    b9r8HbSB6SDw33im:
+      _id: b9r8HbSB6SDw33im
+      type: attack
+      sort: 0
+      activation:
+        type: action
+        value: 1
+        condition: ''
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: false
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      name: ''
+      img: ''
+      attack:
+        ability: ''
+        bonus: ''
+        critical:
+          threshold: null
+        flat: false
+        type:
+          value: melee
+          classification: weapon
+      damage:
+        critical:
+          bonus: ''
+        includeBase: true
+        parts:
+          - number: 4
+            denomination: 8
+            bonus: ''
+            types:
+              - radiant
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+    A0faDFSmc3J29VXz:
+      _id: A0faDFSmc3J29VXz
+      type: utility
+      sort: 100
+      activation:
+        type: bonus
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: false
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      name: Intensify / Dim Holy Light
+      img: ''
+  uses:
+    spent: 0
+    recovery: []
+    max: ''
+  description:
+    value: >-
+      <p><em>Weapon (greatsword), artifact (requires attunement)</em></p><p>+3
+      bonus to attack and damage rolls, dealing an extra 4d8 radiant damage and
+      stripping radiant resistance/immunity for 1 hour. Grants resistance to
+      radiant and necrotic damage, sets Charisma to 20, sheds light dispelling
+      magical darkness, and can bind a slain fiend into its Khyber shard.</p>
+    chat: ''
+  identifier: kloinjer
+  source:
+    revision: 1
+    rules: '2014'
+    book: SGttSF
+    page: ''
+    custom: ''
+    license: DMsGuild CCA
+  identified: true
+  unidentified:
+    description: ''
+  container: null
+  quantity: 1
+  weight:
+    value: 0
+    units: lb
+  price:
+    value: 0
+    denomination: gp
+  rarity: artifact
+  attunement: required
+  attuned: false
+  equipped: false
+  type:
+    value: martialM
+    baseItem: greatsword
+  properties:
+    - hvy
+    - two
+    - sil
+    - mgc
+  magicalBonus: 3
+  damage:
+    base:
+      number: 2
+      denomination: 6
+      bonus: ''
+      types:
+        - slashing
+      custom:
+        enabled: false
+        formula: ''
+      scaling:
+        mode: ''
+        number: null
+        formula: ''
+    versatile:
+      number: null
+      denomination: null
+      bonus: ''
+      types: []
+      custom:
+        enabled: false
+        formula: ''
+      scaling:
+        mode: ''
+        number: null
+        formula: ''
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  coreVersion: '14.371'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: 1766491200000
+  modifiedTime: null
+  lastModifiedBy: null
+_key: '!items!veBftzVBEaNJtYKR'

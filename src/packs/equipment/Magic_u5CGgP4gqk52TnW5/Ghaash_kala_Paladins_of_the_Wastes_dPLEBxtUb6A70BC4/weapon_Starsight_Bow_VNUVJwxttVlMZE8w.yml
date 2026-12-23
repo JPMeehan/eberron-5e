@@ -1,0 +1,189 @@
+folder: dPLEBxtUb6A70BC4
+name: Starsight Bow
+type: weapon
+_id: VNUVJwxttVlMZE8w
+img: icons/weapons/bows/longbow-recurve-gold.webp
+system:
+  activities:
+    hjBaq53sSuFiHpZO:
+      _id: hjBaq53sSuFiHpZO
+      type: attack
+      sort: 0
+      activation:
+        type: action
+        value: 1
+        condition: ''
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: false
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      name: ''
+      img: ''
+      attack:
+        ability: ''
+        bonus: ''
+        critical:
+          threshold: null
+        flat: false
+        type:
+          value: ranged
+          classification: weapon
+      damage:
+        critical:
+          bonus: ''
+        includeBase: true
+        parts: []
+    5fLkc9myVD1OCBCM:
+      _id: 5fLkc9myVD1OCBCM
+      type: utility
+      sort: 100
+      activation:
+        type: bonus
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: false
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
+      description:
+        chatFlavor: ''
+      duration:
+        value: '1'
+        units: minute
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      name: Divine Focus (1 Minute)
+      img: ''
+  uses:
+    max: '1'
+    spent: 0
+    recovery:
+      - period: lr
+        type: recoverAll
+  description:
+    value: >-
+      <p><em>Weapon (longbow), uncommon (requires attunement)</em></p><p>Bonus
+      action (1/LR): for 1 minute, no disadvantage at long range and attacks
+      deal an extra 1d4 radiant damage.</p>
+    chat: ''
+  identifier: starsight-bow
+  source:
+    revision: 1
+    rules: '2014'
+    book: Ghaash'kala
+    page: ''
+    custom: ''
+    license: DMsGuild CCA
+  identified: true
+  unidentified:
+    description: ''
+  container: null
+  quantity: 1
+  weight:
+    value: 0
+    units: lb
+  price:
+    value: 0
+    denomination: gp
+  rarity: uncommon
+  attunement: required
+  attuned: false
+  equipped: false
+  type:
+    value: martialR
+    baseItem: longbow
+  properties:
+    - amm
+    - hvy
+    - two
+    - mgc
+  range:
+    value: 150
+    long: 600
+    units: ft
+    reach: null
+  damage:
+    base:
+      number: 1
+      denomination: 8
+      bonus: ''
+      types:
+        - piercing
+      custom:
+        enabled: false
+        formula: ''
+      scaling:
+        mode: ''
+        number: null
+        formula: ''
+    versatile:
+      number: null
+      denomination: null
+      bonus: ''
+      types: []
+      custom:
+        enabled: false
+        formula: ''
+      scaling:
+        mode: ''
+        number: null
+        formula: ''
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  coreVersion: '14.371'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: 1766491200000
+  modifiedTime: null
+  lastModifiedBy: null
+_key: '!items!VNUVJwxttVlMZE8w'

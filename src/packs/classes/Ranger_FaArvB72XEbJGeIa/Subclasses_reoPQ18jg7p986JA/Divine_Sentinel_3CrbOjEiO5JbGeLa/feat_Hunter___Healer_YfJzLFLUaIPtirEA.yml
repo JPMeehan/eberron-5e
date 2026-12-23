@@ -27,7 +27,98 @@ system:
     subtype: ''
   requirements: Divine Sentinel 11
   identifier: hunter-and-healer
-  activities: {}
+  activities:
+    RFBULeXGADdppHhW:
+      _id: RFBULeXGADdppHhW
+      type: utility
+      sort: 0
+      activation:
+        type: bonus
+        value: null
+        condition: After casting a spell as an action on your turn
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: false
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      name: Bonus Attack After Spell
+      img: ''
+    OaqXCkrUHjjMUI02:
+      _id: OaqXCkrUHjjMUI02
+      type: damage
+      sort: 100
+      activation:
+        type: special
+        value: null
+        condition: Next attack after restoring HP to a character
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: false
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      name: Radiant Empowered Attack
+      img: ''
+      damage:
+        critical:
+          allow: true
+          bonus: ''
+        parts:
+          - number: 2
+            denomination: 6
+            bonus: ''
+            types:
+              - radiant
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
   enchant: {}
   prerequisites:
     level: null

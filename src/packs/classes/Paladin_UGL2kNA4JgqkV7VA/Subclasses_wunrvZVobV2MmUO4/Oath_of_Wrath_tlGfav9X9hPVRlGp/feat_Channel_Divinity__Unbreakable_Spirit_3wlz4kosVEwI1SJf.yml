@@ -27,7 +27,44 @@ system:
     subtype: ''
   requirements: Oath of Wrath 3
   identifier: channel-divinity-unbreakable-spirit
-  activities: {}
+  activities:
+    LHXRZ0Ywdj6xnc2z:
+      _id: LHXRZ0Ywdj6xnc2z
+      type: utility
+      sort: 0
+      activation:
+        type: reaction
+        value: null
+        condition: When taking damage that would reduce you to 0 HP
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: false
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      name: ''
+      img: ''
   enchant: {}
   prerequisites:
     level: null

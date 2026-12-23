@@ -1,0 +1,152 @@
+folder: dPLEBxtUb6A70BC4
+name: The Serpent's Eye
+type: equipment
+_id: kFrgdsupOKLo8XiL
+img: icons/commodities/gems/gem-faceted-round-green.webp
+system:
+  activities:
+    afb7RlxQ53N5dZaL:
+      _id: afb7RlxQ53N5dZaL
+      type: cast
+      sort: 0
+      activation:
+        type: action
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: false
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      name: Cast Locate Creature (10 Miles)
+      img: ''
+      spell:
+        uuid: Compendium.dnd5e.spells.Item.gXtzz9t1DTzJeLr4
+        challenge:
+          attack: null
+          save: null
+          override: false
+        level: 4
+        properties: []
+        spellbook: true
+    w1mkvmVZuf2k8pfv:
+      _id: w1mkvmVZuf2k8pfv
+      type: cast
+      sort: 100
+      activation:
+        type: action
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: false
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      name: Cast Commune with Nature (10 Miles)
+      img: ''
+      spell:
+        uuid: Compendium.dnd5e.spells.Item.dp6xny4v8PDoIGjh
+        challenge:
+          attack: null
+          save: null
+          override: false
+        level: 5
+        properties: []
+        spellbook: true
+  uses:
+    spent: 0
+    recovery: []
+    max: ''
+  description:
+    value: >-
+      <p><em>Eldritch machine, artifact</em></p><p>Allows a creature focusing on
+      the Eye to cast <em>locate creature</em> or <em>commune with nature</em>
+      at will with a 10-mile radius.</p>
+    chat: ''
+  identifier: the-serpent-s-eye
+  source:
+    revision: 1
+    rules: '2014'
+    book: Ghaash'kala
+    page: ''
+    custom: ''
+    license: DMsGuild CCA
+  identified: true
+  unidentified:
+    description: ''
+  container: null
+  quantity: 1
+  weight:
+    value: 0
+    units: lb
+  price:
+    value: 0
+    denomination: gp
+  rarity: artifact
+  attunement: ''
+  attuned: false
+  equipped: false
+  type:
+    value: trinket
+    baseItem: ''
+  properties:
+    - mgc
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  coreVersion: '14.371'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: 1766491200000
+  modifiedTime: null
+  lastModifiedBy: null
+_key: '!items!kFrgdsupOKLo8XiL'

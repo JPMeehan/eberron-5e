@@ -1,0 +1,123 @@
+folder: dPLEBxtUb6A70BC4
+name: Hammer of Truth
+type: equipment
+_id: 9bFg0CQELqacZIXy
+img: icons/tools/instruments/bell-silver.webp
+system:
+  activities:
+    wJ9Gm0dRhsdg0wAd:
+      _id: wJ9Gm0dRhsdg0wAd
+      type: save
+      sort: 0
+      activation:
+        type: action
+        value: 1
+        condition: ''
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: false
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        units: self
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: mi
+          type: radius
+          size: '1'
+        affects:
+          choice: false
+          type: creature
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      name: Ring Bell of Truth (1-Mile Radius)
+      img: ''
+      save:
+        ability:
+          - cha
+        dc:
+          calculation: ''
+          formula: '20'
+      damage:
+        onSave: none
+        parts:
+          - number: 6
+            denomination: 10
+            bonus: ''
+            types:
+              - radiant
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+  uses:
+    spent: 0
+    recovery: []
+    max: ''
+  description:
+    value: >-
+      <p><em>Eldritch machine, artifact</em></p><p>Requires two creatures to
+      ring as an action. Reverberates for 1 mile for 10 minutes: DC 20 CHA save
+      or reveal true form, speak only truth, and take 6d10 radiant damage
+      (unless willingly failed).</p>
+    chat: ''
+  identifier: hammer-of-truth
+  source:
+    revision: 1
+    rules: '2014'
+    book: Ghaash'kala
+    page: ''
+    custom: ''
+    license: DMsGuild CCA
+  identified: true
+  unidentified:
+    description: ''
+  container: null
+  quantity: 1
+  weight:
+    value: 0
+    units: lb
+  price:
+    value: 0
+    denomination: gp
+  rarity: artifact
+  attunement: ''
+  attuned: false
+  equipped: false
+  type:
+    value: trinket
+    baseItem: ''
+  properties:
+    - mgc
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  coreVersion: '14.371'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: 1766491200000
+  modifiedTime: null
+  lastModifiedBy: null
+_key: '!items!9bFg0CQELqacZIXy'

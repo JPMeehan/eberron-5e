@@ -32,7 +32,59 @@ system:
     subtype: channelDivinity
   requirements: Silver Pyromancer 2
   identifier: channel-divinity-turn-the-unholy
-  activities: {}
+  activities:
+    xPVEDeZfFB7V4iHr:
+      _id: xPVEDeZfFB7V4iHr
+      type: save
+      sort: 0
+      activation:
+        type: action
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: false
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        value: '1'
+        units: minute
+        concentration: false
+        override: false
+      effects: []
+      range:
+        units: self
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: radius
+          size: '30'
+        affects:
+          choice: false
+          type: creature
+          special: Fiends and Undead
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      name: ''
+      img: ''
+      save:
+        ability:
+          - wis
+        dc:
+          calculation: spellcasting
+          formula: ''
+      damage:
+        onSave: none
+        parts: []
   enchant: {}
   prerequisites:
     level: null

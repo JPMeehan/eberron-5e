@@ -1,0 +1,203 @@
+folder: oyfvstL4iqRpRT4z
+name: The Song of Siberys
+type: weapon
+_id: qtsprQYVYroebDCD
+img: icons/weapons/bows/longbow-silver-winged.webp
+system:
+  activities:
+    Rl2vnIlEWWUXHt32:
+      _id: Rl2vnIlEWWUXHt32
+      type: attack
+      sort: 0
+      activation:
+        type: action
+        value: 1
+        condition: ''
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: false
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      name: ''
+      img: ''
+      attack:
+        ability: ''
+        bonus: ''
+        critical:
+          threshold: null
+        flat: false
+        type:
+          value: ranged
+          classification: weapon
+      damage:
+        critical:
+          bonus: ''
+        includeBase: true
+        parts:
+          - number: 2
+            denomination: 10
+            bonus: ''
+            types:
+              - radiant
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+    uYobFiGOuImh8pEZ:
+      _id: uYobFiGOuImh8pEZ
+      type: utility
+      sort: 100
+      activation:
+        type: bonus
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: false
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      name: Cast Banishing Smite (1/Day)
+      img: ''
+  uses:
+    max: '1'
+    spent: 0
+    recovery:
+      - period: lr
+        type: recoverAll
+  description:
+    value: >-
+      <p><em>Weapon (longbow), legendary (requires attunement)</em></p><p>+3
+      bonus to attack and damage rolls. Deals an extra 2d10 radiant damage to
+      fiends and undead, prevents shapechanging/illusions for 1 day, and
+      prevents slain fiends from returning for a year and a day. Triggers melee
+      Smite spells on ranged hits and casts <em>banishing smite</em> 1/day.</p>
+    chat: ''
+  identifier: the-song-of-siberys
+  source:
+    revision: 1
+    rules: '2014'
+    book: SGttSF
+    page: ''
+    custom: ''
+    license: DMsGuild CCA
+  identified: true
+  unidentified:
+    description: ''
+  container: null
+  quantity: 1
+  weight:
+    value: 0
+    units: lb
+  price:
+    value: 0
+    denomination: gp
+  rarity: legendary
+  attunement: required
+  attuned: false
+  equipped: false
+  type:
+    value: martialR
+    baseItem: longbow
+  properties:
+    - amm
+    - hvy
+    - two
+    - mgc
+  magicalBonus: 3
+  range:
+    value: 150
+    long: 600
+    units: ft
+    reach: null
+  damage:
+    base:
+      number: 1
+      denomination: 8
+      bonus: ''
+      types:
+        - piercing
+      custom:
+        enabled: false
+        formula: ''
+      scaling:
+        mode: ''
+        number: null
+        formula: ''
+    versatile:
+      number: null
+      denomination: null
+      bonus: ''
+      types: []
+      custom:
+        enabled: false
+        formula: ''
+      scaling:
+        mode: ''
+        number: null
+        formula: ''
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  coreVersion: '14.371'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: 1766491200000
+  modifiedTime: null
+  lastModifiedBy: null
+_key: '!items!qtsprQYVYroebDCD'

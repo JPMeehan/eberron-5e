@@ -25,7 +25,61 @@ system:
     subtype: ''
   requirements: Paladin 11
   identifier: improved-ranged-smite
-  activities: {}
+  activities:
+    gfvIzmE8l0a4lUGN:
+      _id: gfvIzmE8l0a4lUGN
+      type: damage
+      sort: 0
+      activation:
+        type: special
+        value: null
+        condition: Whenever you hit a creature with a ranged weapon attack
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: false
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      name: ''
+      img: ''
+      damage:
+        critical:
+          allow: true
+          bonus: ''
+        parts:
+          - number: 1
+            denomination: 8
+            bonus: ''
+            types:
+              - radiant
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
   enchant: {}
   prerequisites:
     level: null

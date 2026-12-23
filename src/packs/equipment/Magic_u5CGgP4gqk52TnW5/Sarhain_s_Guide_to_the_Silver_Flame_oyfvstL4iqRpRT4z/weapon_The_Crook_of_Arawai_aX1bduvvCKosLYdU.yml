@@ -1,0 +1,627 @@
+folder: oyfvstL4iqRpRT4z
+name: The Crook of Arawai
+type: weapon
+_id: aX1bduvvCKosLYdU
+img: icons/weapons/staves/staff-shepherd-wood.webp
+system:
+  activities:
+    SGKE08Py6309w08l:
+      _id: SGKE08Py6309w08l
+      type: attack
+      sort: 0
+      activation:
+        type: action
+        value: 1
+        condition: ''
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: false
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      name: ''
+      img: ''
+      attack:
+        ability: ''
+        bonus: ''
+        critical:
+          threshold: null
+        flat: false
+        type:
+          value: melee
+          classification: weapon
+      damage:
+        critical:
+          bonus: ''
+        includeBase: true
+        parts: []
+    r1xsOC9qPlVmVg2O:
+      _id: r1xsOC9qPlVmVg2O
+      type: cast
+      sort: 100
+      activation:
+        type: action
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: false
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      name: Beacon of Hope (1 Charge)
+      img: ''
+      spell:
+        uuid: Compendium.dnd5e.spells.Item.ZU9d6woBdUP8pIPt
+        challenge:
+          attack: null
+          save: null
+          override: false
+        level: 3
+        properties: []
+        spellbook: true
+    DvOXUUt7XCaLc5N5:
+      _id: DvOXUUt7XCaLc5N5
+      type: cast
+      sort: 200
+      activation:
+        type: action
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: false
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      name: Entangle (1 Charge)
+      img: ''
+      spell:
+        uuid: Compendium.dnd5e.spells.Item.gMrWeG8fMDPRFiVe
+        challenge:
+          attack: null
+          save: null
+          override: false
+        level: 1
+        properties: []
+        spellbook: true
+    n5C6KzvfTxN01ofH:
+      _id: n5C6KzvfTxN01ofH
+      type: cast
+      sort: 300
+      activation:
+        type: action
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: false
+        targets:
+          - type: itemUses
+            target: ''
+            value: '3'
+            scaling: {}
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      name: Greater Restoration (3 Charges)
+      img: ''
+      spell:
+        uuid: Compendium.dnd5e.spells.Item.WzvJ7G3cqvIubsLk
+        challenge:
+          attack: null
+          save: null
+          override: false
+        level: 5
+        properties: []
+        spellbook: true
+    qKJ6La0bHBpGD7X0:
+      _id: qKJ6La0bHBpGD7X0
+      type: cast
+      sort: 400
+      activation:
+        type: action
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: false
+        targets:
+          - type: itemUses
+            target: ''
+            value: '3'
+            scaling: {}
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      name: Mass Cure Wounds (3 Charges)
+      img: ''
+      spell:
+        uuid: Compendium.dnd5e.spells.Item.Pyzmm8R7rVsNAPsd
+        challenge:
+          attack: null
+          save: null
+          override: false
+        level: 5
+        properties: []
+        spellbook: true
+    m5HNdRqw8L5WQJrl:
+      _id: m5HNdRqw8L5WQJrl
+      type: cast
+      sort: 500
+      activation:
+        type: action
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: false
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      name: Plant Growth (1 Charge)
+      img: ''
+      spell:
+        uuid: Compendium.dnd5e.spells.Item.YWtwzp6ZnQJMEmVW
+        challenge:
+          attack: null
+          save: null
+          override: false
+        level: 3
+        properties: []
+        spellbook: true
+    y3JnJLJWz6F573br:
+      _id: y3JnJLJWz6F573br
+      type: cast
+      sort: 600
+      activation:
+        type: action
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: false
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      name: Animal Friendship
+      img: ''
+      spell:
+        uuid: Compendium.dnd5e.spells.Item.hDOENzjuj5WpLq7B
+        challenge:
+          attack: null
+          save: null
+          override: false
+        level: 1
+        properties: []
+        spellbook: true
+    E7wnpJDmE6203dhx:
+      _id: E7wnpJDmE6203dhx
+      type: cast
+      sort: 700
+      activation:
+        type: action
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: false
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      name: Animal Messenger
+      img: ''
+      spell:
+        uuid: Compendium.dnd5e.spells.Item.X8w9EzYLGc4vQ1H2
+        challenge:
+          attack: null
+          save: null
+          override: false
+        level: 2
+        properties: []
+        spellbook: true
+    QUZ79s9aU7urbg3p:
+      _id: QUZ79s9aU7urbg3p
+      type: cast
+      sort: 800
+      activation:
+        type: action
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: false
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      name: Detect Poison and Disease
+      img: ''
+      spell:
+        uuid: Compendium.dnd5e.spells.Item.2skfDtglk1mGrb3l
+        challenge:
+          attack: null
+          save: null
+          override: false
+        level: 1
+        properties: []
+        spellbook: true
+    J0uTZHdqJ7R6vCMy:
+      _id: J0uTZHdqJ7R6vCMy
+      type: cast
+      sort: 900
+      activation:
+        type: action
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: false
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      name: Druidcraft
+      img: ''
+      spell:
+        uuid: Compendium.dnd5e.spells.Item.SbSvZKkJASyk8jKo
+        challenge:
+          attack: null
+          save: null
+          override: false
+        level: 0
+        properties: []
+        spellbook: true
+    0XvgI5dwmk55NhF1:
+      _id: 0XvgI5dwmk55NhF1
+      type: cast
+      sort: 1000
+      activation:
+        type: action
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: false
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      name: Speak with Animals
+      img: ''
+      spell:
+        uuid: Compendium.dnd5e.spells.Item.aL1F8fvYLtNzUbKu
+        challenge:
+          attack: null
+          save: null
+          override: false
+        level: 1
+        properties: []
+        spellbook: true
+  uses:
+    max: '6'
+    spent: 0
+    recovery:
+      - period: dawn
+        type: formula
+        formula: 1d6
+  description:
+    value: >-
+      <p><em>Simple Weapon (Quarterstaff), legendary (requires attunement by a
+      cleric of Arawai)</em></p><p>+2 to attack/damage rolls and cleric spell
+      attack/save DC. 6 charges (regains 1d6/dawn) for <em>aura of life</em>
+      (2), <em>aura of purity</em> (2), <em>beacon of hope</em> (1),
+      <em>entangle</em> (1), <em>greater restoration</em> (3), <em>mass cure
+      wounds</em> (3), <em>plant growth</em> (1), plus at-will nature spells.
+      Turn Undead acts as a 20th-level cleric.</p>
+    chat: ''
+  identifier: the-crook-of-arawai
+  source:
+    revision: 1
+    rules: '2014'
+    book: SGttSF
+    page: ''
+    custom: ''
+    license: DMsGuild CCA
+  identified: true
+  unidentified:
+    description: ''
+  container: null
+  quantity: 1
+  weight:
+    value: 0
+    units: lb
+  price:
+    value: 0
+    denomination: gp
+  rarity: legendary
+  attunement: required
+  attuned: false
+  equipped: false
+  type:
+    value: simpleM
+    baseItem: quarterstaff
+  properties:
+    - ver
+    - mgc
+  magicalBonus: 2
+  damage:
+    base:
+      number: 1
+      denomination: 6
+      bonus: ''
+      types:
+        - bludgeoning
+      custom:
+        enabled: false
+        formula: ''
+      scaling:
+        mode: ''
+        number: null
+        formula: ''
+    versatile:
+      number: 1
+      denomination: 8
+      bonus: ''
+      types:
+        - bludgeoning
+      custom:
+        enabled: false
+        formula: ''
+      scaling:
+        mode: ''
+        number: null
+        formula: ''
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  coreVersion: '14.371'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: 1766491200000
+  modifiedTime: null
+  lastModifiedBy: null
+_key: '!items!aX1bduvvCKosLYdU'

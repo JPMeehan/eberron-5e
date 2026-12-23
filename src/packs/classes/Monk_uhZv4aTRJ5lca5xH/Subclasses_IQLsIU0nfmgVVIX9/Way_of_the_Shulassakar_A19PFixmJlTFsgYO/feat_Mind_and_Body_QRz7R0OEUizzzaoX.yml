@@ -39,7 +39,127 @@ system:
     subtype: ''
   requirements: Way of the Shulassakar 3
   identifier: mind-and-body
-  activities: {}
+  activities:
+    mi1DHnYoVCXRASl7:
+      _id: mi1DHnYoVCXRASl7
+      type: damage
+      sort: 0
+      activation:
+        type: special
+        value: null
+        condition: Once per turn when you hit with an unarmed strike
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: false
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      name: Psionic Strike (1 Ki)
+      img: ''
+      damage:
+        critical:
+          allow: true
+          bonus: ''
+        parts:
+          - number: null
+            denomination: null
+            bonus: ''
+            types:
+              - force
+            custom:
+              enabled: true
+              formula: '@scale.monk.die + @abilities.wis.mod'
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+    chn8GwCXhFHNjurw:
+      _id: chn8GwCXhFHNjurw
+      type: attack
+      sort: 100
+      activation:
+        type: action
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: false
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        value: '30'
+        units: ft
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      name: Telekinetic Assault
+      img: ''
+      attack:
+        ability: wis
+        bonus: ''
+        critical:
+          threshold: null
+        flat: false
+        type:
+          value: ranged
+          classification: spell
+      damage:
+        critical:
+          bonus: ''
+        includeBase: false
+        parts:
+          - number: null
+            denomination: null
+            bonus: ''
+            types:
+              - force
+              - bludgeoning
+            custom:
+              enabled: true
+              formula: '@scale.monk.die + @abilities.wis.mod'
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
   enchant: {}
   prerequisites:
     level: null

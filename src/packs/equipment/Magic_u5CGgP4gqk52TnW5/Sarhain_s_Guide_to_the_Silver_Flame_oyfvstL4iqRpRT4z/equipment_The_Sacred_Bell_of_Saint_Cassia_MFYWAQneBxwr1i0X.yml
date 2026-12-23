@@ -1,0 +1,301 @@
+folder: oyfvstL4iqRpRT4z
+name: The Sacred Bell of Saint Cassia
+type: equipment
+_id: MFYWAQneBxwr1i0X
+img: icons/tools/instruments/bell-silver.webp
+system:
+  activities:
+    Nj8Y8kQFVY1Jk5r7:
+      _id: Nj8Y8kQFVY1Jk5r7
+      type: cast
+      sort: 0
+      activation:
+        type: action
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: false
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      name: 'Consecration: Hallow (1 Charge)'
+      img: ''
+      spell:
+        uuid: Compendium.dnd5e.spells.Item.SLxA9QhrggTz0taU
+        challenge:
+          attack: null
+          save: null
+          override: false
+        level: 5
+        properties: []
+        spellbook: true
+    GhE6CChS2WZel8PE:
+      _id: GhE6CChS2WZel8PE
+      type: utility
+      sort: 100
+      activation:
+        type: action
+        value: 1
+        condition: ''
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: false
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        value: '30'
+        units: ft
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      name: Exorcism (1 Charge)
+      img: ''
+    HxfafJPXSPuDl8ar:
+      _id: HxfafJPXSPuDl8ar
+      type: utility
+      sort: 200
+      activation:
+        type: action
+        value: 1
+        condition: ''
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: false
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
+      description:
+        chatFlavor: ''
+      duration:
+        value: '1'
+        units: hour
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      name: Protective Chimes (1 Charge)
+      img: ''
+    FEzZ30xWfBFHntm6:
+      _id: FEzZ30xWfBFHntm6
+      type: cast
+      sort: 300
+      activation:
+        type: action
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: false
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      name: Banishment (DC 16, 1 Charge)
+      img: ''
+      spell:
+        uuid: Compendium.dnd5e.spells.Item.pxpb2eOB6bv4phAf
+        challenge:
+          attack: null
+          save: null
+          override: false
+        level: 4
+        properties: []
+        spellbook: true
+    rzj7VSyxetHxH2rE:
+      _id: rzj7VSyxetHxH2rE
+      type: cast
+      sort: 400
+      activation:
+        type: action
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: false
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      name: Greater Restoration (1 Charge)
+      img: ''
+      spell:
+        uuid: Compendium.dnd5e.spells.Item.WzvJ7G3cqvIubsLk
+        challenge:
+          attack: null
+          save: null
+          override: false
+        level: 5
+        properties: []
+        spellbook: true
+  uses:
+    max: '5'
+    spent: 0
+    recovery:
+      - period: dawn
+        type: formula
+        formula: 1d4 + 1
+  description:
+    value: >-
+      <p><em>Wondrous item, legendary (requires attunement by a follower of the
+      Silver Flame)</em></p><p>5 charges (regains 1d4+1/dawn). Action (1
+      charge): Consecration (<em>hallow</em>, loses magic for 1 year), Exorcism
+      (30 ft, ends charm/frightened/possession), Protective Chimes (50 ft ward
+      for 1 hour), or cast <em>banishment</em> (DC 16) / <em>greater
+      restoration</em>.</p>
+    chat: ''
+  identifier: the-sacred-bell-of-saint-cassia
+  source:
+    revision: 1
+    rules: '2014'
+    book: SGttSF
+    page: ''
+    custom: ''
+    license: DMsGuild CCA
+  identified: true
+  unidentified:
+    description: ''
+  container: null
+  quantity: 1
+  weight:
+    value: 0
+    units: lb
+  price:
+    value: 0
+    denomination: gp
+  rarity: legendary
+  attunement: required
+  attuned: false
+  equipped: false
+  type:
+    value: trinket
+    baseItem: ''
+  properties:
+    - mgc
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  coreVersion: '14.371'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: 1766491200000
+  modifiedTime: null
+  lastModifiedBy: null
+_key: '!items!MFYWAQneBxwr1i0X'
