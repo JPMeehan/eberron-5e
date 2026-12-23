@@ -1,0 +1,1110 @@
+name: Shadow Flayer
+type: npc
+folder: 2uuE4KZBH8bN3LIM
+_id: nU79dOhXPa017te8
+img: icons/svg/mystery-man.svg
+system:
+  currency:
+    pp: 0
+    gp: 0
+    ep: 0
+    sp: 0
+    cp: 0
+  abilities:
+    str:
+      value: 12
+      proficient: 0
+      max: null
+      bonuses:
+        check: ''
+        save: ''
+    dex:
+      value: 16
+      proficient: 1
+      max: null
+      bonuses:
+        check: ''
+        save: ''
+    con:
+      value: 14
+      proficient: 0
+      max: null
+      bonuses:
+        check: ''
+        save: ''
+    int:
+      value: 19
+      proficient: 1
+      max: null
+      bonuses:
+        check: ''
+        save: ''
+    wis:
+      value: 15
+      proficient: 1
+      max: null
+      bonuses:
+        check: ''
+        save: ''
+    cha:
+      value: 15
+      proficient: 0
+      max: null
+      bonuses:
+        check: ''
+        save: ''
+  bonuses:
+    mwak:
+      attack: ''
+      damage: ''
+    rwak:
+      attack: ''
+      damage: ''
+    msak:
+      attack: ''
+      damage: ''
+    rsak:
+      attack: ''
+      damage: ''
+    abilities:
+      check: ''
+      save: ''
+      skill: ''
+    spell:
+      dc: ''
+  skills:
+    acr:
+      ability: dex
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 0
+      bonuses:
+        check: ''
+        passive: ''
+    ani:
+      ability: wis
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 0
+      bonuses:
+        check: ''
+        passive: ''
+    arc:
+      ability: int
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 0
+      bonuses:
+        check: ''
+        passive: ''
+    ath:
+      ability: str
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 0
+      bonuses:
+        check: ''
+        passive: ''
+    dec:
+      ability: cha
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 2
+      bonuses:
+        check: ''
+        passive: ''
+    his:
+      ability: int
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 0
+      bonuses:
+        check: ''
+        passive: ''
+    ins:
+      ability: wis
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 0
+      bonuses:
+        check: ''
+        passive: ''
+    itm:
+      ability: cha
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 0
+      bonuses:
+        check: ''
+        passive: ''
+    inv:
+      ability: int
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 2
+      bonuses:
+        check: ''
+        passive: ''
+    med:
+      ability: wis
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 0
+      bonuses:
+        check: ''
+        passive: ''
+    nat:
+      ability: int
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 0
+      bonuses:
+        check: ''
+        passive: ''
+    prc:
+      ability: wis
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 1
+      bonuses:
+        check: ''
+        passive: ''
+    prf:
+      ability: cha
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 0
+      bonuses:
+        check: ''
+        passive: ''
+    per:
+      ability: cha
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 0
+      bonuses:
+        check: ''
+        passive: ''
+    rel:
+      ability: int
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 0
+      bonuses:
+        check: ''
+        passive: ''
+    slt:
+      ability: dex
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 0
+      bonuses:
+        check: ''
+        passive: ''
+    ste:
+      ability: dex
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 2
+      bonuses:
+        check: ''
+        passive: ''
+    sur:
+      ability: wis
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 0
+      bonuses:
+        check: ''
+        passive: ''
+  attributes:
+    ac:
+      flat: 15
+      calc: flat
+      formula: ''
+    hp:
+      value: 97
+      max: 97
+      temp: 0
+      tempmax: 0
+      formula: 15d8 + 30
+    init:
+      ability: ''
+      bonus: ''
+      roll:
+        min: null
+        max: null
+        mode: 0
+    movement:
+      burrow: 0
+      climb: 0
+      fly: 0
+      swim: 0
+      walk: 30
+      units: null
+      hover: false
+    attunement:
+      max: 3
+    senses:
+      darkvision: 120
+      blindsight: null
+      tremorsense: null
+      truesight: null
+      units: null
+      special: ''
+    spellcasting: int
+    exhaustion: 0
+    concentration:
+      ability: ''
+      roll:
+        min: null
+        max: null
+        mode: 0
+      bonuses:
+        save: ''
+      limit: 1
+    hd:
+      spent: 0
+    death:
+      ability: ''
+      roll:
+        min: null
+        max: null
+        mode: 0
+      success: 0
+      failure: 0
+  details:
+    biography:
+      value: ''
+      public: ''
+    alignment: typically neutral evil
+    race: null
+    type:
+      value: aberration
+      subtype: mind flayer
+      swarm: ''
+      custom: ''
+    environment: ''
+    cr: 8
+    spellLevel: 0
+    ideal: ''
+    bond: ''
+    flaw: ''
+    source:
+      custom: ''
+      book: 'Korranberg Chronicle: Map Perilous'
+      page: ''
+      license: DMsGuild CCA
+      revision: 1
+      rules: '2014'
+  traits:
+    size: med
+    di:
+      value: []
+      bypasses: []
+      custom: ''
+    dr:
+      value:
+        - force
+      bypasses: []
+      custom: >-
+        force; bludgeoning, piercing, and slashing damage from nonmagical
+        attacks made with weapons that aren't byeshk
+    dv:
+      value: []
+      bypasses: []
+      custom: ''
+    ci:
+      value: []
+      custom: ''
+    languages:
+      value:
+        - deep
+        - gith
+      custom: Deep Speech, Gith, telepathy 120 ft.
+    dm:
+      amount: {}
+      bypasses: []
+  resources:
+    legact:
+      value: 0
+      max: 0
+    legres:
+      value: 0
+      max: 0
+    lair:
+      value: false
+      initiative: null
+prototypeToken:
+  name: Shadow Flayer
+  displayName: 20
+  actorLink: false
+  width: 1
+  height: 1
+  texture:
+    src: icons/svg/mystery-man.svg
+  disposition: -1
+  displayBars: 20
+items:
+  - _id: 7LtzrkD88bS7uiT6
+    name: Magic Resistance
+    type: feat
+    img: icons/svg/item-bag.svg
+    system:
+      description:
+        value: >-
+          <p>The shadow flayer has advantage on saving throws against spells and
+          other magical effects.</p>
+        chat: ''
+      source:
+        custom: ''
+        revision: 1
+        rules: '2014'
+      uses:
+        max: ''
+        spent: 0
+        recovery: []
+      type:
+        value: monster
+        subtype: ''
+      requirements: ''
+      activities: {}
+      identifier: magic-resistance
+      properties: []
+    effects: []
+    folder: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    _key: '!actors.items!nU79dOhXPa017te8.7LtzrkD88bS7uiT6'
+  - _id: Z6tXCqDNncNlh0PS
+    name: Shadow Sight
+    type: feat
+    img: icons/svg/item-bag.svg
+    system:
+      description:
+        value: <p>Magical darkness doesn't impede the shadow flayer's darkvision.</p>
+        chat: ''
+      source:
+        custom: ''
+        revision: 1
+        rules: '2014'
+      uses:
+        max: ''
+        spent: 0
+        recovery: []
+      type:
+        value: monster
+        subtype: ''
+      requirements: ''
+      activities: {}
+      identifier: shadow-sight
+      properties: []
+    effects: []
+    folder: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    _key: '!actors.items!nU79dOhXPa017te8.Z6tXCqDNncNlh0PS'
+  - _id: dEZWOCprcyYEkcB8
+    name: Multiattack
+    type: feat
+    img: icons/svg/item-bag.svg
+    system:
+      description:
+        value: <p>The shadow flayer makes two attacks with its spear.</p>
+        chat: ''
+      source:
+        custom: ''
+        revision: 1
+        rules: '2014'
+      uses:
+        max: ''
+        spent: 0
+        recovery: []
+      type:
+        value: monster
+        subtype: ''
+      requirements: ''
+      activities:
+        LWM8r1QuOL5BIFxd:
+          _id: LWM8r1QuOL5BIFxd
+          type: utility
+          sort: 0
+          activation:
+            type: action
+            value: 1
+            condition: ''
+            override: false
+          consumption:
+            scaling:
+              allowed: false
+            spellSlot: false
+            targets: []
+          description:
+            chatFlavor: ''
+          duration:
+            units: inst
+            concentration: false
+            override: false
+          effects: []
+          range:
+            override: false
+          target:
+            template:
+              contiguous: false
+              units: ft
+            affects:
+              choice: false
+            override: false
+            prompt: true
+          uses:
+            spent: 0
+            recovery: []
+            max: ''
+          name: ''
+          img: ''
+      identifier: multiattack
+      properties: []
+    effects: []
+    folder: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    _key: '!actors.items!nU79dOhXPa017te8.dEZWOCprcyYEkcB8'
+  - _id: klAn0fDQXrmwHrHQ
+    name: Spear
+    type: weapon
+    img: icons/svg/sword.svg
+    system:
+      description:
+        value: >-
+          <p>Melee or Ranged Weapon Attack: +7 to hit, reach 5 ft., or range
+          20/60 ft., one target. Hit: 7 (1d6 + 4) piercing damage, or 8 (1d8 +
+          4) piercing damage if used with two hands to make a melee attack, and
+          the target must make a DC 15 Constitution saving throw, taking 24
+          (7d6) poison damage on a failed save, or half as much damage on a
+          successful one.</p>
+        chat: ''
+      source:
+        custom: ''
+        revision: 1
+        rules: '2014'
+      quantity: 1
+      weight:
+        value: 0
+        units: lb
+      price:
+        value: 0
+        denomination: gp
+      attunement: ''
+      equipped: true
+      rarity: ''
+      identified: true
+      type:
+        value: natural
+        baseItem: ''
+      properties: []
+      proficient: 1
+      range:
+        value: 20
+        long: 60
+        units: ft
+        reach: 5
+      damage:
+        base:
+          number: 1
+          denomination: 6
+          bonus: '@mod'
+          types:
+            - piercing
+          custom:
+            enabled: false
+            formula: ''
+          scaling:
+            mode: ''
+            number: null
+            formula: ''
+        versatile:
+          number: null
+          denomination: null
+          bonus: ''
+          types: []
+          custom:
+            enabled: false
+            formula: ''
+          scaling:
+            mode: ''
+            number: null
+            formula: ''
+      activities:
+        QHCQ1U15Xfi14M3U:
+          _id: QHCQ1U15Xfi14M3U
+          type: attack
+          sort: 0
+          activation:
+            type: action
+            value: 1
+            condition: ''
+            override: false
+          consumption:
+            scaling:
+              allowed: false
+            spellSlot: false
+            targets: []
+          description:
+            chatFlavor: ''
+          duration:
+            units: inst
+            concentration: false
+            override: false
+          effects: []
+          range:
+            override: false
+          target:
+            template:
+              contiguous: false
+              units: ft
+            affects:
+              choice: false
+            override: false
+            prompt: true
+          uses:
+            spent: 0
+            recovery: []
+            max: ''
+          name: ''
+          img: ''
+          attack:
+            ability: int
+            bonus: ''
+            critical:
+              threshold: null
+            flat: false
+            type:
+              value: melee
+              classification: weapon
+          damage:
+            critical:
+              bonus: ''
+            includeBase: true
+            parts: []
+      uses:
+        max: ''
+        spent: 0
+        recovery: []
+      identifier: spear
+    effects: []
+    folder: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    _key: '!actors.items!nU79dOhXPa017te8.klAn0fDQXrmwHrHQ'
+  - _id: Ka5ZUt8CwBBY2rbN
+    name: Tentacles
+    type: weapon
+    img: icons/svg/sword.svg
+    system:
+      description:
+        value: >-
+          <p>Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 15
+          (2d10 + 4) psychic damage. If the target is Medium or smaller, it is
+          grappled (escape DC 17) and must succeed on a DC 15 Intelligence
+          saving throw or be stunned until this grapple ends.</p>
+        chat: ''
+      source:
+        custom: ''
+        revision: 1
+        rules: '2014'
+      quantity: 1
+      weight:
+        value: 0
+        units: lb
+      price:
+        value: 0
+        denomination: gp
+      attunement: ''
+      equipped: true
+      rarity: ''
+      identified: true
+      type:
+        value: natural
+        baseItem: ''
+      properties: []
+      proficient: 1
+      range:
+        value: null
+        long: null
+        units: ft
+        reach: 5
+      damage:
+        base:
+          number: 2
+          denomination: 10
+          bonus: '@mod'
+          types:
+            - psychic
+          custom:
+            enabled: false
+            formula: ''
+          scaling:
+            mode: ''
+            number: null
+            formula: ''
+        versatile:
+          number: null
+          denomination: null
+          bonus: ''
+          types: []
+          custom:
+            enabled: false
+            formula: ''
+          scaling:
+            mode: ''
+            number: null
+            formula: ''
+      activities:
+        OuYXZyAtnszyDF9B:
+          _id: OuYXZyAtnszyDF9B
+          type: attack
+          sort: 0
+          activation:
+            type: action
+            value: 1
+            condition: ''
+            override: false
+          consumption:
+            scaling:
+              allowed: false
+            spellSlot: false
+            targets: []
+          description:
+            chatFlavor: ''
+          duration:
+            units: inst
+            concentration: false
+            override: false
+          effects: []
+          range:
+            override: false
+          target:
+            template:
+              contiguous: false
+              units: ft
+            affects:
+              choice: false
+            override: false
+            prompt: true
+          uses:
+            spent: 0
+            recovery: []
+            max: ''
+          name: ''
+          img: ''
+          attack:
+            ability: int
+            bonus: ''
+            critical:
+              threshold: null
+            flat: false
+            type:
+              value: melee
+              classification: weapon
+          damage:
+            critical:
+              bonus: ''
+            includeBase: true
+            parts: []
+      uses:
+        max: ''
+        spent: 0
+        recovery: []
+      identifier: tentacles
+    effects: []
+    folder: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    _key: '!actors.items!nU79dOhXPa017te8.Ka5ZUt8CwBBY2rbN'
+  - _id: DKHcxyTMoF67hnb0
+    name: Extract Brain
+    type: weapon
+    img: icons/svg/sword.svg
+    system:
+      description:
+        value: >-
+          <p>Melee Weapon Attack: +7 to hit, reach 5 ft., one incapacitated
+          humanoid grappled by the shadow flayer. Hit: 55 (10d10) piercing
+          damage. If this damage reduces the target to 0 hit points, the shadow
+          flayer kills the target by extracting and devouring its brain.</p>
+        chat: ''
+      source:
+        custom: ''
+        revision: 1
+        rules: '2014'
+      quantity: 1
+      weight:
+        value: 0
+        units: lb
+      price:
+        value: 0
+        denomination: gp
+      attunement: ''
+      equipped: true
+      rarity: ''
+      identified: true
+      type:
+        value: natural
+        baseItem: ''
+      properties: []
+      proficient: 1
+      range:
+        value: null
+        long: null
+        units: ft
+        reach: 5
+      damage:
+        base:
+          number: 10
+          denomination: 10
+          bonus: ''
+          types:
+            - piercing
+          custom:
+            enabled: false
+            formula: ''
+          scaling:
+            mode: ''
+            number: null
+            formula: ''
+        versatile:
+          number: null
+          denomination: null
+          bonus: ''
+          types: []
+          custom:
+            enabled: false
+            formula: ''
+          scaling:
+            mode: ''
+            number: null
+            formula: ''
+      activities:
+        OYeAuxXnZViFTMvM:
+          _id: OYeAuxXnZViFTMvM
+          type: attack
+          sort: 0
+          activation:
+            type: action
+            value: 1
+            condition: ''
+            override: false
+          consumption:
+            scaling:
+              allowed: false
+            spellSlot: false
+            targets: []
+          description:
+            chatFlavor: ''
+          duration:
+            units: inst
+            concentration: false
+            override: false
+          effects: []
+          range:
+            override: false
+          target:
+            template:
+              contiguous: false
+              units: ft
+            affects:
+              choice: false
+            override: false
+            prompt: true
+          uses:
+            spent: 0
+            recovery: []
+            max: ''
+          name: ''
+          img: ''
+          attack:
+            ability: int
+            bonus: ''
+            critical:
+              threshold: null
+            flat: false
+            type:
+              value: melee
+              classification: weapon
+          damage:
+            critical:
+              bonus: ''
+            includeBase: true
+            parts: []
+      uses:
+        max: ''
+        spent: 0
+        recovery: []
+      identifier: extract-brain
+    effects: []
+    folder: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    _key: '!actors.items!nU79dOhXPa017te8.DKHcxyTMoF67hnb0'
+  - _id: NMp5UiJLM5Su7BaU
+    name: Mind Blast (Recharge 5–6)
+    type: feat
+    img: icons/svg/item-bag.svg
+    system:
+      description:
+        value: >-
+          <p>The shadow flayer magically emits psychic energy in a 60-foot cone.
+          Each creature in that area must succeed on a DC 15 Intelligence saving
+          throw or take 22 (4d8 + 4) psychic damage and be stunned for 1 minute.
+          A target can repeat the saving throw at the end of each of its turns,
+          ending the effect on itself on a success.</p>
+        chat: ''
+      source:
+        custom: ''
+        revision: 1
+        rules: '2014'
+      uses:
+        max: ''
+        spent: 0
+        recovery: []
+      type:
+        value: monster
+        subtype: ''
+      requirements: ''
+      activities:
+        AtVaPPmniAI8qkOx:
+          _id: AtVaPPmniAI8qkOx
+          type: save
+          sort: 0
+          activation:
+            type: action
+            value: 1
+            condition: ''
+            override: false
+          consumption:
+            scaling:
+              allowed: false
+            spellSlot: false
+            targets: []
+          description:
+            chatFlavor: ''
+          duration:
+            units: inst
+            concentration: false
+            override: false
+          effects: []
+          range:
+            override: false
+          target:
+            template:
+              contiguous: false
+              units: ft
+            affects:
+              choice: false
+            override: false
+            prompt: true
+          uses:
+            spent: 0
+            recovery: []
+            max: ''
+          name: ''
+          img: ''
+          save:
+            ability:
+              - int
+            dc:
+              calculation: ''
+              formula: '15'
+          damage:
+            onSave: none
+            parts:
+              - number: 4
+                denomination: 8
+                bonus: '4'
+                types:
+                  - psychic
+                custom:
+                  enabled: false
+                  formula: ''
+                scaling:
+                  mode: ''
+                  number: null
+                  formula: ''
+      identifier: mind-blast-recharge-5-6
+      properties: []
+    effects: []
+    folder: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    _key: '!actors.items!nU79dOhXPa017te8.NMp5UiJLM5Su7BaU'
+  - _id: FuUBsZceublhVYRv
+    name: Spellcasting
+    type: feat
+    img: icons/svg/item-bag.svg
+    system:
+      description:
+        value: >-
+          <p>The shadow flayer casts one of the following spells, requiring no
+          material components and using Intelligence as the spellcasting ability
+          (spell save DC 15): At will: detect thoughts, detect magic; 1/day:
+          plane shift (self only).</p>
+        chat: ''
+      source:
+        custom: ''
+        revision: 1
+        rules: '2014'
+      uses:
+        max: ''
+        spent: 0
+        recovery: []
+      type:
+        value: monster
+        subtype: ''
+      requirements: ''
+      activities: {}
+      identifier: spellcasting
+      properties: []
+    effects: []
+    folder: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    _key: '!actors.items!nU79dOhXPa017te8.FuUBsZceublhVYRv'
+  - _id: 5ExRsWf1pyAIgwpb
+    name: Shadow Phase
+    type: feat
+    img: icons/svg/item-bag.svg
+    system:
+      description:
+        value: >-
+          <p>The shadow flayer takes 5 necrotic damage, then takes the Dash
+          action and becomes invisible until the start of its next turn. Until
+          the shadow flayer becomes visible again, it can move through other
+          creatures and objects as if they were difficult terrain. It takes 5
+          (1d10) force damage if it ends its turn inside an object.</p>
+        chat: ''
+      source:
+        custom: ''
+        revision: 1
+        rules: '2014'
+      uses:
+        max: ''
+        spent: 0
+        recovery: []
+      type:
+        value: monster
+        subtype: ''
+      requirements: ''
+      activities:
+        01oCKcoeSDetpJ1v:
+          _id: 01oCKcoeSDetpJ1v
+          type: utility
+          sort: 0
+          activation:
+            type: bonus
+            value: 1
+            condition: ''
+            override: false
+          consumption:
+            scaling:
+              allowed: false
+            spellSlot: false
+            targets: []
+          description:
+            chatFlavor: ''
+          duration:
+            units: inst
+            concentration: false
+            override: false
+          effects: []
+          range:
+            override: false
+          target:
+            template:
+              contiguous: false
+              units: ft
+            affects:
+              choice: false
+            override: false
+            prompt: true
+          uses:
+            spent: 0
+            recovery: []
+            max: ''
+          name: ''
+          img: ''
+      identifier: shadow-phase
+      properties: []
+    effects: []
+    folder: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    _key: '!actors.items!nU79dOhXPa017te8.5ExRsWf1pyAIgwpb'
+effects: []
+ownership:
+  default: 0
+flags: {}
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '14.371'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: 1766491200000
+  modifiedTime: null
+  lastModifiedBy: null
+_key: '!actors!nU79dOhXPa017te8'

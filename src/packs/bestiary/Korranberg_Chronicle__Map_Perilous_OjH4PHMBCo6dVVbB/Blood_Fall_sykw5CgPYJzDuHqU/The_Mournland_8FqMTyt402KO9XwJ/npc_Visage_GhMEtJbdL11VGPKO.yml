@@ -1,0 +1,972 @@
+name: Visage
+type: npc
+folder: 8FqMTyt402KO9XwJ
+_id: GhMEtJbdL11VGPKO
+img: icons/svg/mystery-man.svg
+system:
+  currency:
+    pp: 0
+    gp: 0
+    ep: 0
+    sp: 0
+    cp: 0
+  abilities:
+    str:
+      value: 18
+      proficient: 0
+      max: null
+      bonuses:
+        check: ''
+        save: ''
+    dex:
+      value: 15
+      proficient: 0
+      max: null
+      bonuses:
+        check: ''
+        save: ''
+    con:
+      value: 16
+      proficient: 0
+      max: null
+      bonuses:
+        check: ''
+        save: ''
+    int:
+      value: 7
+      proficient: 0
+      max: null
+      bonuses:
+        check: ''
+        save: ''
+    wis:
+      value: 13
+      proficient: 0
+      max: null
+      bonuses:
+        check: ''
+        save: ''
+    cha:
+      value: 18
+      proficient: 0
+      max: null
+      bonuses:
+        check: ''
+        save: ''
+  bonuses:
+    mwak:
+      attack: ''
+      damage: ''
+    rwak:
+      attack: ''
+      damage: ''
+    msak:
+      attack: ''
+      damage: ''
+    rsak:
+      attack: ''
+      damage: ''
+    abilities:
+      check: ''
+      save: ''
+      skill: ''
+    spell:
+      dc: ''
+  skills:
+    acr:
+      ability: dex
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 0
+      bonuses:
+        check: ''
+        passive: ''
+    ani:
+      ability: wis
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 0
+      bonuses:
+        check: ''
+        passive: ''
+    arc:
+      ability: int
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 0
+      bonuses:
+        check: ''
+        passive: ''
+    ath:
+      ability: str
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 0
+      bonuses:
+        check: ''
+        passive: ''
+    dec:
+      ability: cha
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 2
+      bonuses:
+        check: ''
+        passive: ''
+    his:
+      ability: int
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 0
+      bonuses:
+        check: ''
+        passive: ''
+    ins:
+      ability: wis
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 0
+      bonuses:
+        check: ''
+        passive: ''
+    itm:
+      ability: cha
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 0
+      bonuses:
+        check: ''
+        passive: ''
+    inv:
+      ability: int
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 0
+      bonuses:
+        check: ''
+        passive: ''
+    med:
+      ability: wis
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 0
+      bonuses:
+        check: ''
+        passive: ''
+    nat:
+      ability: int
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 0
+      bonuses:
+        check: ''
+        passive: ''
+    prc:
+      ability: wis
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 1
+      bonuses:
+        check: ''
+        passive: ''
+    prf:
+      ability: cha
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 0
+      bonuses:
+        check: ''
+        passive: ''
+    per:
+      ability: cha
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 0
+      bonuses:
+        check: ''
+        passive: ''
+    rel:
+      ability: int
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 0
+      bonuses:
+        check: ''
+        passive: ''
+    slt:
+      ability: dex
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 0
+      bonuses:
+        check: ''
+        passive: ''
+    ste:
+      ability: dex
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 0
+      bonuses:
+        check: ''
+        passive: ''
+    sur:
+      ability: wis
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 0
+      bonuses:
+        check: ''
+        passive: ''
+  attributes:
+    ac:
+      flat: 16
+      calc: flat
+      formula: ''
+    hp:
+      value: 75
+      max: 75
+      temp: 0
+      tempmax: 0
+      formula: 10d8 + 30
+    init:
+      ability: ''
+      bonus: ''
+      roll:
+        min: null
+        max: null
+        mode: 0
+    movement:
+      burrow: 30
+      climb: 0
+      fly: 0
+      swim: 0
+      walk: 30
+      units: null
+      hover: false
+    attunement:
+      max: 3
+    senses:
+      darkvision: 60
+      blindsight: null
+      tremorsense: 60
+      truesight: null
+      units: null
+      special: ''
+    spellcasting: cha
+    exhaustion: 0
+    concentration:
+      ability: ''
+      roll:
+        min: null
+        max: null
+        mode: 0
+      bonuses:
+        save: ''
+      limit: 1
+    hd:
+      spent: 0
+    death:
+      ability: ''
+      roll:
+        min: null
+        max: null
+        mode: 0
+      success: 0
+      failure: 0
+  details:
+    biography:
+      value: ''
+      public: ''
+    alignment: typically chaotic evil
+    race: null
+    type:
+      value: undead
+      subtype: changeling
+      swarm: ''
+      custom: ''
+    environment: ''
+    cr: 6
+    spellLevel: 0
+    ideal: ''
+    bond: ''
+    flaw: ''
+    source:
+      custom: ''
+      book: 'Korranberg Chronicle: Map Perilous'
+      page: ''
+      license: DMsGuild CCA
+      revision: 1
+      rules: '2014'
+  traits:
+    size: med
+    di:
+      value:
+        - necrotic
+      bypasses: []
+      custom: >-
+        necrotic; bludgeoning, piercing, and slashing from nonmagical attacks
+        made with weapons that aren't silvered
+    dr:
+      value: []
+      bypasses: []
+      custom: ''
+    dv:
+      value: []
+      bypasses: []
+      custom: ''
+    ci:
+      value:
+        - charmed
+        - exhaustion
+        - frightened
+        - petrified
+        - poisoned
+      custom: ''
+    languages:
+      value: []
+      custom: understands the languages it knew it life, but can't speak
+    dm:
+      amount: {}
+      bypasses: []
+  resources:
+    legact:
+      value: 0
+      max: 0
+    legres:
+      value: 0
+      max: 0
+    lair:
+      value: false
+      initiative: null
+prototypeToken:
+  name: Visage
+  displayName: 20
+  actorLink: false
+  width: 1
+  height: 1
+  texture:
+    src: icons/svg/mystery-man.svg
+  disposition: -1
+  displayBars: 20
+items:
+  - _id: a1gYZ6WZW0fZyrOD
+    name: Earth Glide
+    type: feat
+    img: icons/svg/item-bag.svg
+    system:
+      description:
+        value: >-
+          <p>The visage can burrow through nonmagical, unworked earth and stone.
+          While doing so, it doesn't disturb the material it moves through.</p>
+        chat: ''
+      source:
+        custom: ''
+        revision: 1
+        rules: '2014'
+      uses:
+        max: ''
+        spent: 0
+        recovery: []
+      type:
+        value: monster
+        subtype: ''
+      requirements: ''
+      activities: {}
+      identifier: earth-glide
+      properties: []
+    effects: []
+    folder: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    _key: '!actors.items!GhMEtJbdL11VGPKO.a1gYZ6WZW0fZyrOD'
+  - _id: pwnpy6zBfYFWg80n
+    name: Turn Resistance
+    type: feat
+    img: icons/svg/item-bag.svg
+    system:
+      description:
+        value: >-
+          <p>The visage has advantage on saving throws against any effect that
+          turns undead.</p>
+        chat: ''
+      source:
+        custom: ''
+        revision: 1
+        rules: '2014'
+      uses:
+        max: ''
+        spent: 0
+        recovery: []
+      type:
+        value: monster
+        subtype: ''
+      requirements: ''
+      activities: {}
+      identifier: turn-resistance
+      properties: []
+    effects: []
+    folder: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    _key: '!actors.items!GhMEtJbdL11VGPKO.pwnpy6zBfYFWg80n'
+  - _id: rRXD5sK0ld8Dgzp7
+    name: Wailing Souls (True Form Only)
+    type: feat
+    img: icons/svg/item-bag.svg
+    system:
+      description:
+        value: >-
+          <p>The mist-like faces that swirl around the visage ceaselessly wail
+          while it is not transformed into a humanoid. The sound travels through
+          rock and earth as easily as air. When a creature enters a space within
+          60 feet of the visage or starts its turn there, it must succeed on a
+          DC 15 Wisdom saving throw or be frightened of the visage until the
+          start of the creature's next turn.</p>
+        chat: ''
+      source:
+        custom: ''
+        revision: 1
+        rules: '2014'
+      uses:
+        max: ''
+        spent: 0
+        recovery: []
+      type:
+        value: monster
+        subtype: ''
+      requirements: ''
+      activities:
+        dMdTHSkNZ3kB6WHE:
+          _id: dMdTHSkNZ3kB6WHE
+          type: save
+          sort: 0
+          activation:
+            type: action
+            value: 1
+            condition: ''
+            override: false
+          consumption:
+            scaling:
+              allowed: false
+            spellSlot: false
+            targets: []
+          description:
+            chatFlavor: ''
+          duration:
+            units: inst
+            concentration: false
+            override: false
+          effects: []
+          range:
+            override: false
+          target:
+            template:
+              contiguous: false
+              units: ft
+            affects:
+              choice: false
+            override: false
+            prompt: true
+          uses:
+            spent: 0
+            recovery: []
+            max: ''
+          name: ''
+          img: ''
+          save:
+            ability:
+              - wis
+            dc:
+              calculation: ''
+              formula: '15'
+          damage:
+            onSave: none
+            parts: []
+      identifier: wailing-souls-true-form-only
+      properties: []
+    effects: []
+    folder: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    _key: '!actors.items!GhMEtJbdL11VGPKO.rRXD5sK0ld8Dgzp7'
+  - _id: ims5J4Nl2H8jtj5q
+    name: Multiattack
+    type: feat
+    img: icons/svg/item-bag.svg
+    system:
+      description:
+        value: <p>The visage makes two slam attacks.</p>
+        chat: ''
+      source:
+        custom: ''
+        revision: 1
+        rules: '2014'
+      uses:
+        max: ''
+        spent: 0
+        recovery: []
+      type:
+        value: monster
+        subtype: ''
+      requirements: ''
+      activities:
+        2aI5WugjIR2nXAXX:
+          _id: 2aI5WugjIR2nXAXX
+          type: utility
+          sort: 0
+          activation:
+            type: action
+            value: 1
+            condition: ''
+            override: false
+          consumption:
+            scaling:
+              allowed: false
+            spellSlot: false
+            targets: []
+          description:
+            chatFlavor: ''
+          duration:
+            units: inst
+            concentration: false
+            override: false
+          effects: []
+          range:
+            override: false
+          target:
+            template:
+              contiguous: false
+              units: ft
+            affects:
+              choice: false
+            override: false
+            prompt: true
+          uses:
+            spent: 0
+            recovery: []
+            max: ''
+          name: ''
+          img: ''
+      identifier: multiattack
+      properties: []
+    effects: []
+    folder: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    _key: '!actors.items!GhMEtJbdL11VGPKO.ims5J4Nl2H8jtj5q'
+  - _id: W5iBY3aYhQFPA1Bb
+    name: Slam
+    type: weapon
+    img: icons/svg/sword.svg
+    system:
+      description:
+        value: >-
+          <p>Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 8
+          (1d8 + 4) bludgeoning damage plus 9 (2d8) necrotic damage. If the
+          target is a humanoid, it must succeed on a DC 15 Charisma saving throw
+          or be stunned until the start of visage's next turn. While stunned
+          this way, the target's face is overlapped by the screaming, mist-like
+          face of one of the visage's past victims.</p>
+        chat: ''
+      source:
+        custom: ''
+        revision: 1
+        rules: '2014'
+      quantity: 1
+      weight:
+        value: 0
+        units: lb
+      price:
+        value: 0
+        denomination: gp
+      attunement: ''
+      equipped: true
+      rarity: ''
+      identified: true
+      type:
+        value: natural
+        baseItem: ''
+      properties: []
+      proficient: 1
+      range:
+        value: null
+        long: null
+        units: ft
+        reach: 5
+      damage:
+        base:
+          number: 1
+          denomination: 8
+          bonus: '@mod'
+          types:
+            - bludgeoning
+          custom:
+            enabled: false
+            formula: ''
+          scaling:
+            mode: ''
+            number: null
+            formula: ''
+        versatile:
+          number: null
+          denomination: null
+          bonus: ''
+          types: []
+          custom:
+            enabled: false
+            formula: ''
+          scaling:
+            mode: ''
+            number: null
+            formula: ''
+      activities:
+        1JCH1PXQ8KOedgDW:
+          _id: 1JCH1PXQ8KOedgDW
+          type: attack
+          sort: 0
+          activation:
+            type: action
+            value: 1
+            condition: ''
+            override: false
+          consumption:
+            scaling:
+              allowed: false
+            spellSlot: false
+            targets: []
+          description:
+            chatFlavor: ''
+          duration:
+            units: inst
+            concentration: false
+            override: false
+          effects: []
+          range:
+            override: false
+          target:
+            template:
+              contiguous: false
+              units: ft
+            affects:
+              choice: false
+            override: false
+            prompt: true
+          uses:
+            spent: 0
+            recovery: []
+            max: ''
+          name: ''
+          img: ''
+          attack:
+            ability: str
+            bonus: ''
+            critical:
+              threshold: null
+            flat: false
+            type:
+              value: melee
+              classification: weapon
+          damage:
+            critical:
+              bonus: ''
+            includeBase: true
+            parts:
+              - number: 2
+                denomination: 8
+                bonus: ''
+                types:
+                  - necrotic
+                custom:
+                  enabled: false
+                  formula: ''
+                scaling:
+                  mode: ''
+                  number: null
+                  formula: ''
+      uses:
+        max: ''
+        spent: 0
+        recovery: []
+      identifier: slam
+    effects: []
+    folder: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    _key: '!actors.items!GhMEtJbdL11VGPKO.W5iBY3aYhQFPA1Bb'
+  - _id: tl0dvoFm0hAdne1T
+    name: Project Phantasm
+    type: feat
+    img: icons/svg/item-bag.svg
+    system:
+      description:
+        value: >-
+          <p>The visage casts major image, requiring no spell components and
+          using Charisma as the spellcasting ability (spell save DC 15).
+          However, only one humanoid of the visage's choice within 120 feet of
+          it when it casts the spell can see the illusion created by it.</p>
+        chat: ''
+      source:
+        custom: ''
+        revision: 1
+        rules: '2014'
+      uses:
+        max: ''
+        spent: 0
+        recovery: []
+      type:
+        value: monster
+        subtype: ''
+      requirements: ''
+      activities:
+        OcNDARSALI9DvLVs:
+          _id: OcNDARSALI9DvLVs
+          type: utility
+          sort: 0
+          activation:
+            type: action
+            value: 1
+            condition: ''
+            override: false
+          consumption:
+            scaling:
+              allowed: false
+            spellSlot: false
+            targets: []
+          description:
+            chatFlavor: ''
+          duration:
+            units: inst
+            concentration: false
+            override: false
+          effects: []
+          range:
+            override: false
+          target:
+            template:
+              contiguous: false
+              units: ft
+            affects:
+              choice: false
+            override: false
+            prompt: true
+          uses:
+            spent: 0
+            recovery: []
+            max: ''
+          name: ''
+          img: ''
+      identifier: project-phantasm
+      properties: []
+    effects: []
+    folder: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    _key: '!actors.items!GhMEtJbdL11VGPKO.tl0dvoFm0hAdne1T'
+  - _id: vYSOFvFZHZCL2AXb
+    name: Assume Identity
+    type: feat
+    img: icons/svg/item-bag.svg
+    system:
+      description:
+        value: >-
+          <p>The visage transforms into any humanoid whose face it has stolen.
+          It gains the weapon, armor, and skill proficiencies of the humanoid,
+          and gains advantage on Charisma (Deception) checks to pass itself off
+          as the humanoid. The visage's statistics otherwise remain the same in
+          either form.</p>
+        chat: ''
+      source:
+        custom: ''
+        revision: 1
+        rules: '2014'
+      uses:
+        max: ''
+        spent: 0
+        recovery: []
+      type:
+        value: monster
+        subtype: ''
+      requirements: ''
+      activities:
+        y4renYZUVug20b7a:
+          _id: y4renYZUVug20b7a
+          type: utility
+          sort: 0
+          activation:
+            type: bonus
+            value: 1
+            condition: ''
+            override: false
+          consumption:
+            scaling:
+              allowed: false
+            spellSlot: false
+            targets: []
+          description:
+            chatFlavor: ''
+          duration:
+            units: inst
+            concentration: false
+            override: false
+          effects: []
+          range:
+            override: false
+          target:
+            template:
+              contiguous: false
+              units: ft
+            affects:
+              choice: false
+            override: false
+            prompt: true
+          uses:
+            spent: 0
+            recovery: []
+            max: ''
+          name: ''
+          img: ''
+      identifier: assume-identity
+      properties: []
+    effects: []
+    folder: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    _key: '!actors.items!GhMEtJbdL11VGPKO.vYSOFvFZHZCL2AXb'
+  - _id: njbhfNi5rQxi7rH7
+    name: Steal Face
+    type: feat
+    img: icons/svg/item-bag.svg
+    system:
+      description:
+        value: >-
+          <p>When the visage kills a humanoid with its slam attack, or touches a
+          humanoid corpse that has died no longer than 1 minute ago, it can
+          steal the humanoid's face. The corpse is physically altered by
+          this—its face completely erased—leaving behind a blank expanse of skin
+          over smooth bone. A speak with dead spell fails when cast on such a
+          corpse.</p>
+        chat: ''
+      source:
+        custom: ''
+        revision: 1
+        rules: '2014'
+      uses:
+        max: ''
+        spent: 0
+        recovery: []
+      type:
+        value: monster
+        subtype: ''
+      requirements: ''
+      activities:
+        ZvvubQDAk4OWvqTj:
+          _id: ZvvubQDAk4OWvqTj
+          type: utility
+          sort: 0
+          activation:
+            type: reaction
+            value: 1
+            condition: ''
+            override: false
+          consumption:
+            scaling:
+              allowed: false
+            spellSlot: false
+            targets: []
+          description:
+            chatFlavor: ''
+          duration:
+            units: inst
+            concentration: false
+            override: false
+          effects: []
+          range:
+            override: false
+          target:
+            template:
+              contiguous: false
+              units: ft
+            affects:
+              choice: false
+            override: false
+            prompt: true
+          uses:
+            spent: 0
+            recovery: []
+            max: ''
+          name: ''
+          img: ''
+      identifier: steal-face
+      properties: []
+    effects: []
+    folder: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    _key: '!actors.items!GhMEtJbdL11VGPKO.njbhfNi5rQxi7rH7'
+effects: []
+ownership:
+  default: 0
+flags: {}
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '14.371'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: 1766491200000
+  modifiedTime: null
+  lastModifiedBy: null
+_key: '!actors!GhMEtJbdL11VGPKO'

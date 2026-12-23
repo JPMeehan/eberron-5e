@@ -1,0 +1,1585 @@
+name: Mordain the Fleshweaver
+type: npc
+folder: SiMzJl6AAy4UlXeL
+_id: LAgf1V0tOE9n9ou6
+img: icons/svg/mystery-man.svg
+system:
+  currency:
+    pp: 0
+    gp: 0
+    ep: 0
+    sp: 0
+    cp: 0
+  abilities:
+    str:
+      value: 11
+      proficient: 0
+      max: null
+      bonuses:
+        check: ''
+        save: ''
+    dex:
+      value: 20
+      proficient: 0
+      max: null
+      bonuses:
+        check: ''
+        save: ''
+    con:
+      value: 17
+      proficient: 1
+      max: null
+      bonuses:
+        check: ''
+        save: ''
+    int:
+      value: 22
+      proficient: 1
+      max: null
+      bonuses:
+        check: ''
+        save: ''
+    wis:
+      value: 14
+      proficient: 1
+      max: null
+      bonuses:
+        check: ''
+        save: ''
+    cha:
+      value: 16
+      proficient: 0
+      max: null
+      bonuses:
+        check: ''
+        save: ''
+  bonuses:
+    mwak:
+      attack: ''
+      damage: ''
+    rwak:
+      attack: ''
+      damage: ''
+    msak:
+      attack: ''
+      damage: ''
+    rsak:
+      attack: ''
+      damage: ''
+    abilities:
+      check: ''
+      save: ''
+      skill: ''
+    spell:
+      dc: ''
+  skills:
+    acr:
+      ability: dex
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 0
+      bonuses:
+        check: ''
+        passive: ''
+    ani:
+      ability: wis
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 0
+      bonuses:
+        check: ''
+        passive: ''
+    arc:
+      ability: int
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 2
+      bonuses:
+        check: ''
+        passive: ''
+    ath:
+      ability: str
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 0
+      bonuses:
+        check: ''
+        passive: ''
+    dec:
+      ability: cha
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 0
+      bonuses:
+        check: ''
+        passive: ''
+    his:
+      ability: int
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 0
+      bonuses:
+        check: ''
+        passive: ''
+    ins:
+      ability: wis
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 0
+      bonuses:
+        check: ''
+        passive: ''
+    itm:
+      ability: cha
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 0
+      bonuses:
+        check: ''
+        passive: ''
+    inv:
+      ability: int
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 0
+      bonuses:
+        check: ''
+        passive: ''
+    med:
+      ability: wis
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 2
+      bonuses:
+        check: ''
+        passive: ''
+    nat:
+      ability: int
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 0
+      bonuses:
+        check: ''
+        passive: ''
+    prc:
+      ability: wis
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 1
+      bonuses:
+        check: ''
+        passive: ''
+    prf:
+      ability: cha
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 0
+      bonuses:
+        check: ''
+        passive: ''
+    per:
+      ability: cha
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 0
+      bonuses:
+        check: ''
+        passive: ''
+    rel:
+      ability: int
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 0
+      bonuses:
+        check: ''
+        passive: ''
+    slt:
+      ability: dex
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 0
+      bonuses:
+        check: ''
+        passive: ''
+    ste:
+      ability: dex
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 0
+      bonuses:
+        check: ''
+        passive: ''
+    sur:
+      ability: wis
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 0
+      bonuses:
+        check: ''
+        passive: ''
+  attributes:
+    ac:
+      flat: 15
+      calc: flat
+      formula: ''
+    hp:
+      value: 135
+      max: 135
+      temp: 0
+      tempmax: 0
+      formula: 18d8 + 54
+    init:
+      ability: ''
+      bonus: ''
+      roll:
+        min: null
+        max: null
+        mode: 0
+    movement:
+      burrow: 0
+      climb: 40
+      fly: 40
+      swim: 40
+      walk: 40
+      units: null
+      hover: false
+    attunement:
+      max: 3
+    senses:
+      darkvision: 60
+      blindsight: null
+      tremorsense: null
+      truesight: null
+      units: null
+      special: ''
+    spellcasting: int
+    exhaustion: 0
+    concentration:
+      ability: ''
+      roll:
+        min: null
+        max: null
+        mode: 0
+      bonuses:
+        save: ''
+      limit: 1
+    hd:
+      spent: 0
+    death:
+      ability: ''
+      roll:
+        min: null
+        max: null
+        mode: 0
+      success: 0
+      failure: 0
+  details:
+    biography:
+      value: ''
+      public: ''
+    alignment: neutral evil
+    race: null
+    type:
+      value: aberration
+      subtype: elf
+      swarm: ''
+      custom: ''
+    environment: ''
+    cr: 20
+    spellLevel: 0
+    ideal: ''
+    bond: ''
+    flaw: ''
+    source:
+      custom: ''
+      book: 'Korranberg Chronicle: Map Perilous'
+      page: ''
+      license: DMsGuild CCA
+      revision: 1
+      rules: '2014'
+  traits:
+    size: med
+    di:
+      value:
+        - cold
+        - poison
+        - necrotic
+      bypasses: []
+      custom: ''
+    dr:
+      value:
+        - spell
+      bypasses: []
+      custom: >-
+        damage from spells; bludgeoning, piercing, and slashing damage from
+        attacks made with weapons that aren't byeshk
+    dv:
+      value: []
+      bypasses: []
+      custom: ''
+    ci:
+      value:
+        - blinded
+        - charmed
+        - deafened
+        - frightened
+        - paralyzed
+        - poisoned
+        - stunned
+      custom: ''
+    languages:
+      value:
+        - common
+        - deep
+        - draconic
+        - elvish
+        - goblin
+        - infernal
+      custom: ''
+    dm:
+      amount: {}
+      bypasses: []
+  resources:
+    legact:
+      value: 3
+      max: 3
+    legres:
+      value: 3
+      max: 3
+    lair:
+      value: true
+      initiative: 20
+prototypeToken:
+  name: Mordain the Fleshweaver
+  displayName: 20
+  actorLink: false
+  width: 1
+  height: 1
+  texture:
+    src: icons/svg/mystery-man.svg
+  disposition: -1
+  displayBars: 20
+items:
+  - _id: KdeyMAEwh8y0YwLr
+    name: Daelkyr Magic
+    type: feat
+    img: icons/svg/item-bag.svg
+    system:
+      description:
+        value: >-
+          <p>When Mordain casts polymorph, he can choose to turn the target
+          creature into an aberration instead of a beast. If the aberration
+          Mordain chooses can normally speak and has hands, the target retains
+          the ability to take actions that require hands or speech, but it still
+          cannot cast spells. The polymorph spell otherwise functions as
+          normal.</p>
+        chat: ''
+      source:
+        custom: ''
+        revision: 1
+        rules: '2014'
+      uses:
+        max: ''
+        spent: 0
+        recovery: []
+      type:
+        value: monster
+        subtype: ''
+      requirements: ''
+      activities: {}
+      identifier: daelkyr-magic
+      properties: []
+    effects: []
+    folder: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    _key: '!actors.items!LAgf1V0tOE9n9ou6.KdeyMAEwh8y0YwLr'
+  - _id: JoPhbUnmD2CKiCWe
+    name: Legendary Resistance (3/Day)
+    type: feat
+    img: icons/svg/item-bag.svg
+    system:
+      description:
+        value: >-
+          <p>If Mordain fails a saving throw, he can choose to succeed
+          instead.</p>
+        chat: ''
+      source:
+        custom: ''
+        revision: 1
+        rules: '2014'
+      uses:
+        max: '3'
+        spent: 0
+        recovery:
+          - period: day
+            type: recoverAll
+      type:
+        value: monster
+        subtype: ''
+      requirements: ''
+      activities: {}
+      identifier: legendary-resistance-3-day
+      properties: []
+    effects: []
+    folder: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    _key: '!actors.items!LAgf1V0tOE9n9ou6.JoPhbUnmD2CKiCWe'
+  - _id: X8ckJOuMIKLDhxqb
+    name: Magic Resistance
+    type: feat
+    img: icons/svg/item-bag.svg
+    system:
+      description:
+        value: >-
+          <p>Mordain has advantage on saving throws against spells and other
+          magical effects.</p>
+        chat: ''
+      source:
+        custom: ''
+        revision: 1
+        rules: '2014'
+      uses:
+        max: ''
+        spent: 0
+        recovery: []
+      type:
+        value: monster
+        subtype: ''
+      requirements: ''
+      activities: {}
+      identifier: magic-resistance
+      properties: []
+    effects: []
+    folder: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    _key: '!actors.items!LAgf1V0tOE9n9ou6.X8ckJOuMIKLDhxqb'
+  - _id: mCBnGp5XpLkS0wtY
+    name: Master of Form
+    type: feat
+    img: icons/svg/item-bag.svg
+    system:
+      description:
+        value: >-
+          <p>Mordain is immune to disease and any spell or effect that would
+          alter his form, unless he wishes to be affected by it. If he chooses
+          to be affected, he can voluntarily fail saving throws against it and
+          can decide to end the effect on himself later, no action required.
+          Additionally, Mordain can move through and occupy a space as narrow as
+          4 inches wide without squeezing.</p>
+        chat: ''
+      source:
+        custom: ''
+        revision: 1
+        rules: '2014'
+      uses:
+        max: ''
+        spent: 0
+        recovery: []
+      type:
+        value: monster
+        subtype: ''
+      requirements: ''
+      activities: {}
+      identifier: master-of-form
+      properties: []
+    effects: []
+    folder: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    _key: '!actors.items!LAgf1V0tOE9n9ou6.mCBnGp5XpLkS0wtY'
+  - _id: Kdbkupm6X6rbAdzx
+    name: Regeneration
+    type: feat
+    img: icons/svg/item-bag.svg
+    system:
+      description:
+        value: >-
+          <p>Mordain regains 10 hit points at the start of his turn. If Mordain
+          takes damage from a byeshk weapon, this trait doesn't function at the
+          start of his next turn. Mordain dies only if he starts his turn with 0
+          hit points and doesn't regenerate.</p>
+        chat: ''
+      source:
+        custom: ''
+        revision: 1
+        rules: '2014'
+      uses:
+        max: ''
+        spent: 0
+        recovery: []
+      type:
+        value: monster
+        subtype: ''
+      requirements: ''
+      activities: {}
+      identifier: regeneration
+      properties: []
+    effects: []
+    folder: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    _key: '!actors.items!LAgf1V0tOE9n9ou6.Kdbkupm6X6rbAdzx'
+  - _id: NGdXmOKsWcjsQ1yd
+    name: Rejuvenation
+    type: feat
+    img: icons/svg/item-bag.svg
+    system:
+      description:
+        value: >-
+          <p>If Mordain dies, he grows a new body in 1d10 days, regaining all
+          his hit points and spell slots, becoming alive again. The new body
+          emerges from the remains of his destroyed body, or from a surface
+          somewhere in his lair (Mordain's choice).</p>
+        chat: ''
+      source:
+        custom: ''
+        revision: 1
+        rules: '2014'
+      uses:
+        max: ''
+        spent: 0
+        recovery: []
+      type:
+        value: monster
+        subtype: ''
+      requirements: ''
+      activities: {}
+      identifier: rejuvenation
+      properties: []
+    effects: []
+    folder: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    _key: '!actors.items!LAgf1V0tOE9n9ou6.NGdXmOKsWcjsQ1yd'
+  - _id: DysWCaI9VIfRKfrd
+    name: Multiattack
+    type: feat
+    img: icons/svg/item-bag.svg
+    system:
+      description:
+        value: <p>Mordain makes two tentacle attacks.</p>
+        chat: ''
+      source:
+        custom: ''
+        revision: 1
+        rules: '2014'
+      uses:
+        max: ''
+        spent: 0
+        recovery: []
+      type:
+        value: monster
+        subtype: ''
+      requirements: ''
+      activities:
+        JFpjkDwyVoUAXhNd:
+          _id: JFpjkDwyVoUAXhNd
+          type: utility
+          sort: 0
+          activation:
+            type: action
+            value: 1
+            condition: ''
+            override: false
+          consumption:
+            scaling:
+              allowed: false
+            spellSlot: false
+            targets: []
+          description:
+            chatFlavor: ''
+          duration:
+            units: inst
+            concentration: false
+            override: false
+          effects: []
+          range:
+            override: false
+          target:
+            template:
+              contiguous: false
+              units: ft
+            affects:
+              choice: false
+            override: false
+            prompt: true
+          uses:
+            spent: 0
+            recovery: []
+            max: ''
+          name: ''
+          img: ''
+      identifier: multiattack
+      properties: []
+    effects: []
+    folder: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    _key: '!actors.items!LAgf1V0tOE9n9ou6.DysWCaI9VIfRKfrd'
+  - _id: OVfaZuHeQZE9Plhx
+    name: Tentacle
+    type: weapon
+    img: icons/svg/sword.svg
+    system:
+      description:
+        value: >-
+          <p>Melee Weapon Attack: +12 to hit, reach 15 ft., one target. Hit: 13
+          (2d6 + 6) bludgeoning damage and, if the target is a creature, it is
+          grappled (escape DC 20). Until this grapple ends, the creature is
+          restrained. Mordain can grow as many tentacles as he needs to grapple
+          any number of targets.</p>
+        chat: ''
+      source:
+        custom: ''
+        revision: 1
+        rules: '2014'
+      quantity: 1
+      weight:
+        value: 0
+        units: lb
+      price:
+        value: 0
+        denomination: gp
+      attunement: ''
+      equipped: true
+      rarity: ''
+      identified: true
+      type:
+        value: natural
+        baseItem: ''
+      properties: []
+      proficient: 1
+      range:
+        value: null
+        long: null
+        units: ft
+        reach: 15
+      damage:
+        base:
+          number: 2
+          denomination: 6
+          bonus: '@mod'
+          types:
+            - bludgeoning
+          custom:
+            enabled: false
+            formula: ''
+          scaling:
+            mode: ''
+            number: null
+            formula: ''
+        versatile:
+          number: null
+          denomination: null
+          bonus: ''
+          types: []
+          custom:
+            enabled: false
+            formula: ''
+          scaling:
+            mode: ''
+            number: null
+            formula: ''
+      activities:
+        gHSysVpns96RgMQ2:
+          _id: gHSysVpns96RgMQ2
+          type: attack
+          sort: 0
+          activation:
+            type: action
+            value: 1
+            condition: ''
+            override: false
+          consumption:
+            scaling:
+              allowed: false
+            spellSlot: false
+            targets: []
+          description:
+            chatFlavor: ''
+          duration:
+            units: inst
+            concentration: false
+            override: false
+          effects: []
+          range:
+            override: false
+          target:
+            template:
+              contiguous: false
+              units: ft
+            affects:
+              choice: false
+            override: false
+            prompt: true
+          uses:
+            spent: 0
+            recovery: []
+            max: ''
+          name: ''
+          img: ''
+          attack:
+            ability: int
+            bonus: ''
+            critical:
+              threshold: null
+            flat: false
+            type:
+              value: melee
+              classification: weapon
+          damage:
+            critical:
+              bonus: ''
+            includeBase: true
+            parts: []
+      uses:
+        max: ''
+        spent: 0
+        recovery: []
+      identifier: tentacle
+    effects: []
+    folder: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    _key: '!actors.items!LAgf1V0tOE9n9ou6.OVfaZuHeQZE9Plhx'
+  - _id: dkr8fl19WX0TQ6PL
+    name: Burrowing Shard (Recharge 4–6)
+    type: feat
+    img: icons/svg/item-bag.svg
+    system:
+      description:
+        value: >-
+          <p>Mordain ejects a shard of bone, nail, or tooth from his body that
+          magically burrows into one creature he can see within 100 feet of him.
+          The target creature must make a DC 20 Constitution saving throw. On a
+          failure, the creature takes 66 (12d10) piercing damage and must repeat
+          this saving throw at the end of each of its subsequent turns, taking
+          the damage again for each failed saving throw. On any successful save,
+          the creature expels the shard and no longer takes damage from it.</p>
+        chat: ''
+      source:
+        custom: ''
+        revision: 1
+        rules: '2014'
+      uses:
+        max: ''
+        spent: 0
+        recovery: []
+      type:
+        value: monster
+        subtype: ''
+      requirements: ''
+      activities:
+        eEt10QJbzBnZ4lOM:
+          _id: eEt10QJbzBnZ4lOM
+          type: save
+          sort: 0
+          activation:
+            type: action
+            value: 1
+            condition: ''
+            override: false
+          consumption:
+            scaling:
+              allowed: false
+            spellSlot: false
+            targets: []
+          description:
+            chatFlavor: ''
+          duration:
+            units: inst
+            concentration: false
+            override: false
+          effects: []
+          range:
+            override: false
+          target:
+            template:
+              contiguous: false
+              units: ft
+            affects:
+              choice: false
+            override: false
+            prompt: true
+          uses:
+            spent: 0
+            recovery: []
+            max: ''
+          name: ''
+          img: ''
+          save:
+            ability:
+              - con
+            dc:
+              calculation: ''
+              formula: '20'
+          damage:
+            onSave: none
+            parts:
+              - number: 12
+                denomination: 10
+                bonus: ''
+                types:
+                  - piercing
+                custom:
+                  enabled: false
+                  formula: ''
+                scaling:
+                  mode: ''
+                  number: null
+                  formula: ''
+      identifier: burrowing-shard-recharge-4-6
+      properties: []
+    effects: []
+    folder: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    _key: '!actors.items!LAgf1V0tOE9n9ou6.dkr8fl19WX0TQ6PL'
+  - _id: I1GB5RHWGC0ivpZQ
+    name: Spellcasting
+    type: feat
+    img: icons/svg/item-bag.svg
+    system:
+      description:
+        value: >-
+          <p>Mordain casts one of the following spells, using Intelligence as
+          the spellcasting ability (spell save DC 20, +12 to hit with spell
+          attacks): At-will: detect magic, light, mage armor, mage hand,
+          polymorph, prestidigitation, stone shape; 3/day each: detect thoughts,
+          disintegrate (9th level), hold person, slow; 2/day each: giant insect,
+          scrying (as an action), wall of stone; 1/day each: antipathy/sympathy
+          (as an action), forcecage, globe of invulnerability, mind blank,
+          simulacrum (as an action), true polymorph.</p>
+        chat: ''
+      source:
+        custom: ''
+        revision: 1
+        rules: '2014'
+      uses:
+        max: ''
+        spent: 0
+        recovery: []
+      type:
+        value: monster
+        subtype: ''
+      requirements: ''
+      activities: {}
+      identifier: spellcasting
+      properties: []
+    effects: []
+    folder: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    _key: '!actors.items!LAgf1V0tOE9n9ou6.I1GB5RHWGC0ivpZQ'
+  - _id: ARBu3eNmwKNBZmec
+    name: Aberrant Swiftness
+    type: feat
+    img: icons/svg/item-bag.svg
+    system:
+      description:
+        value: <p>Mordain takes the Dash or Disengage action.</p>
+        chat: ''
+      source:
+        custom: ''
+        revision: 1
+        rules: '2014'
+      uses:
+        max: ''
+        spent: 0
+        recovery: []
+      type:
+        value: monster
+        subtype: ''
+      requirements: ''
+      activities:
+        cKM8puGoksN7bDqy:
+          _id: cKM8puGoksN7bDqy
+          type: utility
+          sort: 0
+          activation:
+            type: bonus
+            value: 1
+            condition: ''
+            override: false
+          consumption:
+            scaling:
+              allowed: false
+            spellSlot: false
+            targets: []
+          description:
+            chatFlavor: ''
+          duration:
+            units: inst
+            concentration: false
+            override: false
+          effects: []
+          range:
+            override: false
+          target:
+            template:
+              contiguous: false
+              units: ft
+            affects:
+              choice: false
+            override: false
+            prompt: true
+          uses:
+            spent: 0
+            recovery: []
+            max: ''
+          name: ''
+          img: ''
+      identifier: aberrant-swiftness
+      properties: []
+    effects: []
+    folder: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    _key: '!actors.items!LAgf1V0tOE9n9ou6.ARBu3eNmwKNBZmec'
+  - _id: m8zx70KYp9Q5sXWy
+    name: Change Appearance
+    type: feat
+    img: icons/svg/item-bag.svg
+    system:
+      description:
+        value: >-
+          <p>Mordain can transform into a Small, Medium, or Large creature, or
+          back into his true form. His statistics are the same in each form. Any
+          equipment he is wearing or carrying isn't transformed. Mordain reverts
+          to his true form if he dies.</p>
+        chat: ''
+      source:
+        custom: ''
+        revision: 1
+        rules: '2014'
+      uses:
+        max: ''
+        spent: 0
+        recovery: []
+      type:
+        value: monster
+        subtype: ''
+      requirements: ''
+      activities:
+        F5Ss1LBHOr2Ac082:
+          _id: F5Ss1LBHOr2Ac082
+          type: utility
+          sort: 0
+          activation:
+            type: bonus
+            value: 1
+            condition: ''
+            override: false
+          consumption:
+            scaling:
+              allowed: false
+            spellSlot: false
+            targets: []
+          description:
+            chatFlavor: ''
+          duration:
+            units: inst
+            concentration: false
+            override: false
+          effects: []
+          range:
+            override: false
+          target:
+            template:
+              contiguous: false
+              units: ft
+            affects:
+              choice: false
+            override: false
+            prompt: true
+          uses:
+            spent: 0
+            recovery: []
+            max: ''
+          name: ''
+          img: ''
+      identifier: change-appearance
+      properties: []
+    effects: []
+    folder: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    _key: '!actors.items!LAgf1V0tOE9n9ou6.m8zx70KYp9Q5sXWy'
+  - _id: WcV1YWDI08lkii1F
+    name: Teleport (Recharge 6)
+    type: feat
+    img: icons/svg/item-bag.svg
+    system:
+      description:
+        value: >-
+          <p>Mordain magically teleports, along with any equipment he is wearing
+          or carrying, up to 60 feet to an unoccupied space he can see.</p>
+        chat: ''
+      source:
+        custom: ''
+        revision: 1
+        rules: '2014'
+      uses:
+        max: ''
+        spent: 0
+        recovery: []
+      type:
+        value: monster
+        subtype: ''
+      requirements: ''
+      activities:
+        kwXy88yyPVJWHuEe:
+          _id: kwXy88yyPVJWHuEe
+          type: utility
+          sort: 0
+          activation:
+            type: bonus
+            value: 1
+            condition: ''
+            override: false
+          consumption:
+            scaling:
+              allowed: false
+            spellSlot: false
+            targets: []
+          description:
+            chatFlavor: ''
+          duration:
+            units: inst
+            concentration: false
+            override: false
+          effects: []
+          range:
+            override: false
+          target:
+            template:
+              contiguous: false
+              units: ft
+            affects:
+              choice: false
+            override: false
+            prompt: true
+          uses:
+            spent: 0
+            recovery: []
+            max: ''
+          name: ''
+          img: ''
+      identifier: teleport-recharge-6
+      properties: []
+    effects: []
+    folder: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    _key: '!actors.items!LAgf1V0tOE9n9ou6.WcV1YWDI08lkii1F'
+  - _id: NG6srhIX4dOQ1kaW
+    name: Arcane Negation (3rd-Level Spell; 3/Day)
+    type: feat
+    img: icons/svg/item-bag.svg
+    system:
+      description:
+        value: >-
+          <p>Mordain targets one creature he can see within 60 feet of him that
+          is casting a spell. Mordain makes an Intelligence check with a DC
+          equal to 10 + the spell's level. On a success, the target's spell
+          fails and has no effect.</p>
+        chat: ''
+      source:
+        custom: ''
+        revision: 1
+        rules: '2014'
+      uses:
+        max: '3'
+        spent: 0
+        recovery:
+          - period: day
+            type: recoverAll
+      type:
+        value: monster
+        subtype: ''
+      requirements: ''
+      activities:
+        6qylNoM3jMq6dBb4:
+          _id: 6qylNoM3jMq6dBb4
+          type: utility
+          sort: 0
+          activation:
+            type: reaction
+            value: 1
+            condition: ''
+            override: false
+          consumption:
+            scaling:
+              allowed: false
+            spellSlot: false
+            targets:
+              - type: itemUses
+                target: ''
+                value: '1'
+                scaling: {}
+          description:
+            chatFlavor: ''
+          duration:
+            units: inst
+            concentration: false
+            override: false
+          effects: []
+          range:
+            override: false
+          target:
+            template:
+              contiguous: false
+              units: ft
+            affects:
+              choice: false
+            override: false
+            prompt: true
+          uses:
+            spent: 0
+            recovery: []
+            max: ''
+          name: ''
+          img: ''
+      identifier: arcane-negation-3rd-level-spell-3-day
+      properties: []
+    effects: []
+    folder: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    _key: '!actors.items!LAgf1V0tOE9n9ou6.NG6srhIX4dOQ1kaW'
+  - _id: QP8rWDINyYy0roXI
+    name: Arcane Shield (1st-Level Spell)
+    type: feat
+    img: icons/svg/item-bag.svg
+    system:
+      description:
+        value: >-
+          <p>When Mordain is hit by an attack roll, his AC increases by 5 until
+          the start of his next turn, which can cause the triggering attack roll
+          to miss.</p>
+        chat: ''
+      source:
+        custom: ''
+        revision: 1
+        rules: '2014'
+      uses:
+        max: ''
+        spent: 0
+        recovery: []
+      type:
+        value: monster
+        subtype: ''
+      requirements: ''
+      activities:
+        0emo7mzSd5q87U2a:
+          _id: 0emo7mzSd5q87U2a
+          type: utility
+          sort: 0
+          activation:
+            type: reaction
+            value: 1
+            condition: ''
+            override: false
+          consumption:
+            scaling:
+              allowed: false
+            spellSlot: false
+            targets: []
+          description:
+            chatFlavor: ''
+          duration:
+            units: inst
+            concentration: false
+            override: false
+          effects: []
+          range:
+            override: false
+          target:
+            template:
+              contiguous: false
+              units: ft
+            affects:
+              choice: false
+            override: false
+            prompt: true
+          uses:
+            spent: 0
+            recovery: []
+            max: ''
+          name: ''
+          img: ''
+      identifier: arcane-shield-1st-level-spell
+      properties: []
+    effects: []
+    folder: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    _key: '!actors.items!LAgf1V0tOE9n9ou6.QP8rWDINyYy0roXI'
+  - _id: bqoMEfXOuiqYD5D7
+    name: Attack (Legendary Action)
+    type: feat
+    img: icons/svg/item-bag.svg
+    system:
+      description:
+        value: <p>Mordain makes two tentacle attacks.</p>
+        chat: ''
+      source:
+        custom: ''
+        revision: 1
+        rules: '2014'
+      uses:
+        max: ''
+        spent: 0
+        recovery: []
+      type:
+        value: monster
+        subtype: ''
+      requirements: ''
+      activities:
+        WExnyJvCFC7Hb7HF:
+          _id: WExnyJvCFC7Hb7HF
+          type: utility
+          sort: 0
+          activation:
+            type: legendary
+            value: 1
+            condition: ''
+            override: false
+          consumption:
+            scaling:
+              allowed: false
+            spellSlot: false
+            targets: []
+          description:
+            chatFlavor: ''
+          duration:
+            units: inst
+            concentration: false
+            override: false
+          effects: []
+          range:
+            override: false
+          target:
+            template:
+              contiguous: false
+              units: ft
+            affects:
+              choice: false
+            override: false
+            prompt: true
+          uses:
+            spent: 0
+            recovery: []
+            max: ''
+          name: ''
+          img: ''
+      identifier: attack-legendary-action
+      properties: []
+    effects: []
+    folder: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    _key: '!actors.items!LAgf1V0tOE9n9ou6.bqoMEfXOuiqYD5D7'
+  - _id: jd43C5rlRHt0f9AG
+    name: Unnatural Presence (Legendary Action)
+    type: feat
+    img: icons/svg/item-bag.svg
+    system:
+      description:
+        value: >-
+          <p>Mordain's form undulates disturbingly. Each creature that can see
+          Mordain must make a DC 20 Wisdom saving throw if it is not an
+          aberration. On a failed saving throw, a creature is overcome with
+          revulsion and has disadvantage on attack rolls and ability checks
+          until the end of Mordain's next turn.</p>
+        chat: ''
+      source:
+        custom: ''
+        revision: 1
+        rules: '2014'
+      uses:
+        max: ''
+        spent: 0
+        recovery: []
+      type:
+        value: monster
+        subtype: ''
+      requirements: ''
+      activities:
+        CFNhZLu1l7cozEvq:
+          _id: CFNhZLu1l7cozEvq
+          type: save
+          sort: 0
+          activation:
+            type: legendary
+            value: 1
+            condition: ''
+            override: false
+          consumption:
+            scaling:
+              allowed: false
+            spellSlot: false
+            targets: []
+          description:
+            chatFlavor: ''
+          duration:
+            units: inst
+            concentration: false
+            override: false
+          effects: []
+          range:
+            override: false
+          target:
+            template:
+              contiguous: false
+              units: ft
+            affects:
+              choice: false
+            override: false
+            prompt: true
+          uses:
+            spent: 0
+            recovery: []
+            max: ''
+          name: ''
+          img: ''
+          save:
+            ability:
+              - wis
+            dc:
+              calculation: ''
+              formula: '20'
+          damage:
+            onSave: none
+            parts: []
+      identifier: unnatural-presence-legendary-action
+      properties: []
+    effects: []
+    folder: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    _key: '!actors.items!LAgf1V0tOE9n9ou6.jd43C5rlRHt0f9AG'
+  - _id: l4IRcIsYg7hEFF8m
+    name: Keratin Explosion (Legendary Action, Costs 2 Actions)
+    type: feat
+    img: icons/svg/item-bag.svg
+    system:
+      description:
+        value: >-
+          <p>Mordain either uses Burrowing Shard if it is available, or
+          automatically recharges it if it is not.</p>
+        chat: ''
+      source:
+        custom: ''
+        revision: 1
+        rules: '2014'
+      uses:
+        max: ''
+        spent: 0
+        recovery: []
+      type:
+        value: monster
+        subtype: ''
+      requirements: ''
+      activities:
+        ssbTceesIva8zuk7:
+          _id: ssbTceesIva8zuk7
+          type: utility
+          sort: 0
+          activation:
+            type: legendary
+            value: 2
+            condition: ''
+            override: false
+          consumption:
+            scaling:
+              allowed: false
+            spellSlot: false
+            targets: []
+          description:
+            chatFlavor: ''
+          duration:
+            units: inst
+            concentration: false
+            override: false
+          effects: []
+          range:
+            override: false
+          target:
+            template:
+              contiguous: false
+              units: ft
+            affects:
+              choice: false
+            override: false
+            prompt: true
+          uses:
+            spent: 0
+            recovery: []
+            max: ''
+          name: ''
+          img: ''
+      identifier: keratin-explosion-legendary-action-costs-2-actions
+      properties: []
+    effects: []
+    folder: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    _key: '!actors.items!LAgf1V0tOE9n9ou6.l4IRcIsYg7hEFF8m'
+  - _id: jW3V2tos8WfC26wd
+    name: Master Archmagus (Legendary Action, Costs 3 Actions)
+    type: feat
+    img: icons/svg/item-bag.svg
+    system:
+      description:
+        value: <p>Mordain uses Spellcasting.</p>
+        chat: ''
+      source:
+        custom: ''
+        revision: 1
+        rules: '2014'
+      uses:
+        max: ''
+        spent: 0
+        recovery: []
+      type:
+        value: monster
+        subtype: ''
+      requirements: ''
+      activities:
+        3sGjya9vtZ2EqauB:
+          _id: 3sGjya9vtZ2EqauB
+          type: utility
+          sort: 0
+          activation:
+            type: legendary
+            value: 3
+            condition: ''
+            override: false
+          consumption:
+            scaling:
+              allowed: false
+            spellSlot: false
+            targets: []
+          description:
+            chatFlavor: ''
+          duration:
+            units: inst
+            concentration: false
+            override: false
+          effects: []
+          range:
+            override: false
+          target:
+            template:
+              contiguous: false
+              units: ft
+            affects:
+              choice: false
+            override: false
+            prompt: true
+          uses:
+            spent: 0
+            recovery: []
+            max: ''
+          name: ''
+          img: ''
+      identifier: master-archmagus-legendary-action-costs-3-actions
+      properties: []
+    effects: []
+    folder: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    _key: '!actors.items!LAgf1V0tOE9n9ou6.jW3V2tos8WfC26wd'
+effects: []
+ownership:
+  default: 0
+flags: {}
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '14.371'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: 1766491200000
+  modifiedTime: null
+  lastModifiedBy: null
+_key: '!actors!LAgf1V0tOE9n9ou6'

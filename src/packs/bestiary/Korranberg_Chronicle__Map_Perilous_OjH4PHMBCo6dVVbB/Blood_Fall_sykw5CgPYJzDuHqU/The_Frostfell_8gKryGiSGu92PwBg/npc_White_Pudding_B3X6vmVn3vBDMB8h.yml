@@ -1,0 +1,744 @@
+name: White Pudding
+type: npc
+folder: 8gKryGiSGu92PwBg
+_id: B3X6vmVn3vBDMB8h
+img: icons/svg/mystery-man.svg
+system:
+  currency:
+    pp: 0
+    gp: 0
+    ep: 0
+    sp: 0
+    cp: 0
+  abilities:
+    str:
+      value: 15
+      proficient: 0
+      max: null
+      bonuses:
+        check: ''
+        save: ''
+    dex:
+      value: 8
+      proficient: 0
+      max: null
+      bonuses:
+        check: ''
+        save: ''
+    con:
+      value: 16
+      proficient: 0
+      max: null
+      bonuses:
+        check: ''
+        save: ''
+    int:
+      value: 1
+      proficient: 0
+      max: null
+      bonuses:
+        check: ''
+        save: ''
+    wis:
+      value: 6
+      proficient: 0
+      max: null
+      bonuses:
+        check: ''
+        save: ''
+    cha:
+      value: 1
+      proficient: 0
+      max: null
+      bonuses:
+        check: ''
+        save: ''
+  bonuses:
+    mwak:
+      attack: ''
+      damage: ''
+    rwak:
+      attack: ''
+      damage: ''
+    msak:
+      attack: ''
+      damage: ''
+    rsak:
+      attack: ''
+      damage: ''
+    abilities:
+      check: ''
+      save: ''
+      skill: ''
+    spell:
+      dc: ''
+  skills:
+    acr:
+      ability: dex
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 0
+      bonuses:
+        check: ''
+        passive: ''
+    ani:
+      ability: wis
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 0
+      bonuses:
+        check: ''
+        passive: ''
+    arc:
+      ability: int
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 0
+      bonuses:
+        check: ''
+        passive: ''
+    ath:
+      ability: str
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 0
+      bonuses:
+        check: ''
+        passive: ''
+    dec:
+      ability: cha
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 0
+      bonuses:
+        check: ''
+        passive: ''
+    his:
+      ability: int
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 0
+      bonuses:
+        check: ''
+        passive: ''
+    ins:
+      ability: wis
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 0
+      bonuses:
+        check: ''
+        passive: ''
+    itm:
+      ability: cha
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 0
+      bonuses:
+        check: ''
+        passive: ''
+    inv:
+      ability: int
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 0
+      bonuses:
+        check: ''
+        passive: ''
+    med:
+      ability: wis
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 0
+      bonuses:
+        check: ''
+        passive: ''
+    nat:
+      ability: int
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 0
+      bonuses:
+        check: ''
+        passive: ''
+    prc:
+      ability: wis
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 0
+      bonuses:
+        check: ''
+        passive: ''
+    prf:
+      ability: cha
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 0
+      bonuses:
+        check: ''
+        passive: ''
+    per:
+      ability: cha
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 0
+      bonuses:
+        check: ''
+        passive: ''
+    rel:
+      ability: int
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 0
+      bonuses:
+        check: ''
+        passive: ''
+    slt:
+      ability: dex
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 0
+      bonuses:
+        check: ''
+        passive: ''
+    ste:
+      ability: dex
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 0
+      bonuses:
+        check: ''
+        passive: ''
+    sur:
+      ability: wis
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 0
+      bonuses:
+        check: ''
+        passive: ''
+  attributes:
+    ac:
+      flat: 9
+      calc: flat
+      formula: ''
+    hp:
+      value: 90
+      max: 90
+      temp: 0
+      tempmax: 0
+      formula: 12d8 + 36
+    init:
+      ability: ''
+      bonus: ''
+      roll:
+        min: null
+        max: null
+        mode: 0
+    movement:
+      burrow: 0
+      climb: 15
+      fly: 0
+      swim: 0
+      walk: 20
+      units: null
+      hover: false
+    attunement:
+      max: 3
+    senses:
+      darkvision: null
+      blindsight: 60
+      tremorsense: null
+      truesight: null
+      units: null
+      special: ''
+    spellcasting: ''
+    exhaustion: 0
+    concentration:
+      ability: ''
+      roll:
+        min: null
+        max: null
+        mode: 0
+      bonuses:
+        save: ''
+      limit: 1
+    hd:
+      spent: 0
+    death:
+      ability: ''
+      roll:
+        min: null
+        max: null
+        mode: 0
+      success: 0
+      failure: 0
+  details:
+    biography:
+      value: ''
+      public: ''
+    alignment: unaligned
+    race: null
+    type:
+      value: ooze
+      subtype: ''
+      swarm: ''
+      custom: ''
+    environment: ''
+    cr: 2
+    spellLevel: 0
+    ideal: ''
+    bond: ''
+    flaw: ''
+    source:
+      custom: ''
+      book: 'Korranberg Chronicle: Map Perilous'
+      page: ''
+      license: DMsGuild CCA
+      revision: 1
+      rules: '2014'
+  traits:
+    size: med
+    di:
+      value:
+        - cold
+        - poison
+      bypasses: []
+      custom: ''
+    dr:
+      value: []
+      bypasses: []
+      custom: ''
+    dv:
+      value:
+        - fire
+      bypasses: []
+      custom: ''
+    ci:
+      value:
+        - blinded
+        - charmed
+        - deafened
+        - exhaustion
+        - poisoned
+        - prone
+      custom: ''
+    languages:
+      value: []
+      custom: ''
+    dm:
+      amount: {}
+      bypasses: []
+  resources:
+    legact:
+      value: 0
+      max: 0
+    legres:
+      value: 0
+      max: 0
+    lair:
+      value: false
+      initiative: null
+prototypeToken:
+  name: White Pudding
+  displayName: 20
+  actorLink: false
+  width: 1
+  height: 1
+  texture:
+    src: icons/svg/mystery-man.svg
+  disposition: -1
+  displayBars: 20
+items:
+  - _id: kSj1HWVxCm6H7fff
+    name: Heat-Absorbing Aura
+    type: feat
+    img: icons/svg/item-bag.svg
+    system:
+      description:
+        value: >-
+          <p>At the start of the pudding's turn, each creature within 5 feet of
+          it takes 2 (1d4) cold damage.</p>
+        chat: ''
+      source:
+        custom: ''
+        revision: 1
+        rules: '2014'
+      uses:
+        max: ''
+        spent: 0
+        recovery: []
+      type:
+        value: monster
+        subtype: ''
+      requirements: ''
+      activities: {}
+      identifier: heat-absorbing-aura
+      properties: []
+    effects: []
+    folder: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    _key: '!actors.items!B3X6vmVn3vBDMB8h.kSj1HWVxCm6H7fff'
+  - _id: qDpnCe69HYMQjOw7
+    name: Heat Sense
+    type: feat
+    img: icons/svg/item-bag.svg
+    system:
+      description:
+        value: >-
+          <p>The pudding can automatically sense heat sources within 120 feet.
+          It senses only the presence or absence of heat, but if it chooses to
+          use an action to concentrate on this effect (as though concentrating
+          on a spell), it can determine the number and location of heat sources
+          in the area. An invisible creature whose location is pinpointed by
+          heat sense is still invisible to the pudding.</p>
+        chat: ''
+      source:
+        custom: ''
+        revision: 1
+        rules: '2014'
+      uses:
+        max: ''
+        spent: 0
+        recovery: []
+      type:
+        value: monster
+        subtype: ''
+      requirements: ''
+      activities: {}
+      identifier: heat-sense
+      properties: []
+    effects: []
+    folder: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    _key: '!actors.items!B3X6vmVn3vBDMB8h.qDpnCe69HYMQjOw7'
+  - _id: aOm5quXIdC3f57Gf
+    name: False Appearance
+    type: feat
+    img: icons/svg/item-bag.svg
+    system:
+      description:
+        value: >-
+          <p>While the pudding remains motionless, it is indistinguishable from
+          a snow bank or sheet of ice.</p>
+        chat: ''
+      source:
+        custom: ''
+        revision: 1
+        rules: '2014'
+      uses:
+        max: ''
+        spent: 0
+        recovery: []
+      type:
+        value: monster
+        subtype: ''
+      requirements: ''
+      activities: {}
+      identifier: false-appearance
+      properties: []
+    effects: []
+    folder: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    _key: '!actors.items!B3X6vmVn3vBDMB8h.aOm5quXIdC3f57Gf'
+  - _id: EteSh1AVQjsg3EiQ
+    name: Ooze Nature
+    type: feat
+    img: icons/svg/item-bag.svg
+    system:
+      description:
+        value: <p>A white pudding doesn't require sleep.</p>
+        chat: ''
+      source:
+        custom: ''
+        revision: 1
+        rules: '2014'
+      uses:
+        max: ''
+        spent: 0
+        recovery: []
+      type:
+        value: monster
+        subtype: ''
+      requirements: ''
+      activities: {}
+      identifier: ooze-nature
+      properties: []
+    effects: []
+    folder: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    _key: '!actors.items!B3X6vmVn3vBDMB8h.EteSh1AVQjsg3EiQ'
+  - _id: mSBWtQ4BEFdHq3RU
+    name: Constrict
+    type: weapon
+    img: icons/svg/sword.svg
+    system:
+      description:
+        value: >-
+          <p>Melee Weapon Attack: +4 to hit, reach 5 ft., one creature. Hit: 5
+          (1d6 + 2) bludgeoning damage plus 9 (2d8) cold damage, and the target
+          is grappled (escape DC 14). Until this grapple ends, the creature is
+          restrained, and the pudding can't constrict another target.</p>
+        chat: ''
+      source:
+        custom: ''
+        revision: 1
+        rules: '2014'
+      quantity: 1
+      weight:
+        value: 0
+        units: lb
+      price:
+        value: 0
+        denomination: gp
+      attunement: ''
+      equipped: true
+      rarity: ''
+      identified: true
+      type:
+        value: natural
+        baseItem: ''
+      properties: []
+      proficient: 1
+      range:
+        value: null
+        long: null
+        units: ft
+        reach: 5
+      damage:
+        base:
+          number: 1
+          denomination: 6
+          bonus: '@mod'
+          types:
+            - bludgeoning
+          custom:
+            enabled: false
+            formula: ''
+          scaling:
+            mode: ''
+            number: null
+            formula: ''
+        versatile:
+          number: null
+          denomination: null
+          bonus: ''
+          types: []
+          custom:
+            enabled: false
+            formula: ''
+          scaling:
+            mode: ''
+            number: null
+            formula: ''
+      activities:
+        FOAVA4ilyxu42gND:
+          _id: FOAVA4ilyxu42gND
+          type: attack
+          sort: 0
+          activation:
+            type: action
+            value: 1
+            condition: ''
+            override: false
+          consumption:
+            scaling:
+              allowed: false
+            spellSlot: false
+            targets: []
+          description:
+            chatFlavor: ''
+          duration:
+            units: inst
+            concentration: false
+            override: false
+          effects: []
+          range:
+            override: false
+          target:
+            template:
+              contiguous: false
+              units: ft
+            affects:
+              choice: false
+            override: false
+            prompt: true
+          uses:
+            spent: 0
+            recovery: []
+            max: ''
+          name: ''
+          img: ''
+          attack:
+            ability: str
+            bonus: ''
+            critical:
+              threshold: null
+            flat: false
+            type:
+              value: melee
+              classification: weapon
+          damage:
+            critical:
+              bonus: ''
+            includeBase: true
+            parts:
+              - number: 2
+                denomination: 8
+                bonus: ''
+                types:
+                  - cold
+                custom:
+                  enabled: false
+                  formula: ''
+                scaling:
+                  mode: ''
+                  number: null
+                  formula: ''
+      uses:
+        max: ''
+        spent: 0
+        recovery: []
+      identifier: constrict
+    effects: []
+    folder: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    _key: '!actors.items!B3X6vmVn3vBDMB8h.mSBWtQ4BEFdHq3RU'
+  - _id: 2E39AyPRWPOcXRsF
+    name: Split
+    type: feat
+    img: icons/svg/item-bag.svg
+    system:
+      description:
+        value: >-
+          <p>When a pudding that is Medium or larger is subjected to bludgeoning
+          damage, it splits into two new oozes if it has at least 10 hit points.
+          Each new pudding has hit points equal to half the original pudding's,
+          rounded down. New puddings are one size smaller than the original
+          pudding.</p>
+        chat: ''
+      source:
+        custom: ''
+        revision: 1
+        rules: '2014'
+      uses:
+        max: ''
+        spent: 0
+        recovery: []
+      type:
+        value: monster
+        subtype: ''
+      requirements: ''
+      activities:
+        DscocY6gm680cdT4:
+          _id: DscocY6gm680cdT4
+          type: utility
+          sort: 0
+          activation:
+            type: reaction
+            value: 1
+            condition: ''
+            override: false
+          consumption:
+            scaling:
+              allowed: false
+            spellSlot: false
+            targets: []
+          description:
+            chatFlavor: ''
+          duration:
+            units: inst
+            concentration: false
+            override: false
+          effects: []
+          range:
+            override: false
+          target:
+            template:
+              contiguous: false
+              units: ft
+            affects:
+              choice: false
+            override: false
+            prompt: true
+          uses:
+            spent: 0
+            recovery: []
+            max: ''
+          name: ''
+          img: ''
+      identifier: split
+      properties: []
+    effects: []
+    folder: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    _key: '!actors.items!B3X6vmVn3vBDMB8h.2E39AyPRWPOcXRsF'
+effects: []
+ownership:
+  default: 0
+flags: {}
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '14.371'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: 1766491200000
+  modifiedTime: null
+  lastModifiedBy: null
+_key: '!actors!B3X6vmVn3vBDMB8h'

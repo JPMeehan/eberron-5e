@@ -1,0 +1,962 @@
+name: Ghaash'kala Flamespeaker
+type: npc
+folder: nicLvYFIFNFW69UN
+_id: LbV97d11LCrSxJKq
+img: icons/svg/mystery-man.svg
+system:
+  currency:
+    pp: 0
+    gp: 0
+    ep: 0
+    sp: 0
+    cp: 0
+  abilities:
+    str:
+      value: 12
+      proficient: 0
+      max: null
+      bonuses:
+        check: ''
+        save: ''
+    dex:
+      value: 15
+      proficient: 0
+      max: null
+      bonuses:
+        check: ''
+        save: ''
+    con:
+      value: 16
+      proficient: 0
+      max: null
+      bonuses:
+        check: ''
+        save: ''
+    int:
+      value: 10
+      proficient: 0
+      max: null
+      bonuses:
+        check: ''
+        save: ''
+    wis:
+      value: 16
+      proficient: 0
+      max: null
+      bonuses:
+        check: ''
+        save: ''
+    cha:
+      value: 11
+      proficient: 0
+      max: null
+      bonuses:
+        check: ''
+        save: ''
+  bonuses:
+    mwak:
+      attack: ''
+      damage: ''
+    rwak:
+      attack: ''
+      damage: ''
+    msak:
+      attack: ''
+      damage: ''
+    rsak:
+      attack: ''
+      damage: ''
+    abilities:
+      check: ''
+      save: ''
+      skill: ''
+    spell:
+      dc: ''
+  skills:
+    acr:
+      ability: dex
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 0
+      bonuses:
+        check: ''
+        passive: ''
+    ani:
+      ability: wis
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 0
+      bonuses:
+        check: ''
+        passive: ''
+    arc:
+      ability: int
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 0
+      bonuses:
+        check: ''
+        passive: ''
+    ath:
+      ability: str
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 0
+      bonuses:
+        check: ''
+        passive: ''
+    dec:
+      ability: cha
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 0
+      bonuses:
+        check: ''
+        passive: ''
+    his:
+      ability: int
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 0
+      bonuses:
+        check: ''
+        passive: ''
+    ins:
+      ability: wis
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 1
+      bonuses:
+        check: ''
+        passive: ''
+    itm:
+      ability: cha
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 0
+      bonuses:
+        check: ''
+        passive: ''
+    inv:
+      ability: int
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 0
+      bonuses:
+        check: ''
+        passive: ''
+    med:
+      ability: wis
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 0
+      bonuses:
+        check: ''
+        passive: ''
+    nat:
+      ability: int
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 0
+      bonuses:
+        check: ''
+        passive: ''
+    prc:
+      ability: wis
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 0
+      bonuses:
+        check: ''
+        passive: ''
+    prf:
+      ability: cha
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 0
+      bonuses:
+        check: ''
+        passive: ''
+    per:
+      ability: cha
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 1
+      bonuses:
+        check: ''
+        passive: ''
+    rel:
+      ability: int
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 2
+      bonuses:
+        check: ''
+        passive: ''
+    slt:
+      ability: dex
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 0
+      bonuses:
+        check: ''
+        passive: ''
+    ste:
+      ability: dex
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 0
+      bonuses:
+        check: ''
+        passive: ''
+    sur:
+      ability: wis
+      roll:
+        min: null
+        max: null
+        mode: 0
+      value: 0
+      bonuses:
+        check: ''
+        passive: ''
+  attributes:
+    ac:
+      flat: 16
+      calc: flat
+      formula: ''
+    hp:
+      value: 82
+      max: 82
+      temp: 0
+      tempmax: 0
+      formula: 11d8 + 33
+    init:
+      ability: ''
+      bonus: ''
+      roll:
+        min: null
+        max: null
+        mode: 0
+    movement:
+      burrow: 0
+      climb: 0
+      fly: 0
+      swim: 0
+      walk: 30
+      units: null
+      hover: false
+    attunement:
+      max: 3
+    senses:
+      darkvision: 60
+      blindsight: null
+      tremorsense: null
+      truesight: null
+      units: null
+      special: ''
+    spellcasting: wis
+    exhaustion: 0
+    concentration:
+      ability: ''
+      roll:
+        min: null
+        max: null
+        mode: 0
+      bonuses:
+        save: ''
+      limit: 1
+    hd:
+      spent: 0
+    death:
+      ability: ''
+      roll:
+        min: null
+        max: null
+        mode: 0
+      success: 0
+      failure: 0
+  details:
+    biography:
+      value: ''
+      public: ''
+    alignment: typically lawful good
+    race: null
+    type:
+      value: humanoid
+      subtype: cleric, orc
+      swarm: ''
+      custom: ''
+    environment: ''
+    cr: 5
+    spellLevel: 0
+    ideal: ''
+    bond: ''
+    flaw: ''
+    source:
+      custom: ''
+      book: 'Korranberg Chronicle: Map Perilous'
+      page: ''
+      license: DMsGuild CCA
+      revision: 1
+      rules: '2014'
+  traits:
+    size: med
+    di:
+      value: []
+      bypasses: []
+      custom: ''
+    dr:
+      value: []
+      bypasses: []
+      custom: ''
+    dv:
+      value: []
+      bypasses: []
+      custom: ''
+    ci:
+      value: []
+      custom: ''
+    languages:
+      value:
+        - common
+        - orc
+      custom: ''
+    dm:
+      amount: {}
+      bypasses: []
+  resources:
+    legact:
+      value: 0
+      max: 0
+    legres:
+      value: 0
+      max: 0
+    lair:
+      value: false
+      initiative: null
+prototypeToken:
+  name: Ghaash'kala Flamespeaker
+  displayName: 20
+  actorLink: false
+  width: 1
+  height: 1
+  texture:
+    src: icons/svg/mystery-man.svg
+  disposition: -1
+  displayBars: 20
+items:
+  - _id: zmKrmgzZTCfJN2Kp
+    name: Faith's Shield
+    type: feat
+    img: icons/svg/item-bag.svg
+    system:
+      description:
+        value: <p>The Flamespeaker's AC includes a magical +2 bonus.</p>
+        chat: ''
+      source:
+        custom: ''
+        revision: 1
+        rules: '2014'
+      uses:
+        max: ''
+        spent: 0
+        recovery: []
+      type:
+        value: monster
+        subtype: ''
+      requirements: ''
+      activities: {}
+      identifier: faith-s-shield
+      properties: []
+    effects: []
+    folder: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    _key: '!actors.items!LbV97d11LCrSxJKq.zmKrmgzZTCfJN2Kp'
+  - _id: qGshbjbT0b1vbg4k
+    name: The Flame That Binds
+    type: feat
+    img: icons/svg/item-bag.svg
+    system:
+      description:
+        value: >-
+          <p>Fiends that have either the Magic Resistance or Limited Magic
+          Immunity traits gain no benefit from them against spells or magical
+          abilities the Flamespeaker uses.</p>
+        chat: ''
+      source:
+        custom: ''
+        revision: 1
+        rules: '2014'
+      uses:
+        max: ''
+        spent: 0
+        recovery: []
+      type:
+        value: monster
+        subtype: ''
+      requirements: ''
+      activities: {}
+      identifier: the-flame-that-binds
+      properties: []
+    effects: []
+    folder: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    _key: '!actors.items!LbV97d11LCrSxJKq.qGshbjbT0b1vbg4k'
+  - _id: rLJnvMVWbbRXmYwm
+    name: Holy Flame
+    type: weapon
+    img: icons/svg/sword.svg
+    system:
+      description:
+        value: >-
+          <p>Melee or Ranged Spell Attack: +6 to hit, reach 5 ft. or range 120
+          ft., one target. Hit: 12 (2d8 + 3) radiant damage and the target must
+          succeed on a DC 14 Wisdom saving throw or be blinded until the end of
+          the Flamespeaker's next turn.</p>
+        chat: ''
+      source:
+        custom: ''
+        revision: 1
+        rules: '2014'
+      quantity: 1
+      weight:
+        value: 0
+        units: lb
+      price:
+        value: 0
+        denomination: gp
+      attunement: ''
+      equipped: true
+      rarity: ''
+      identified: true
+      type:
+        value: natural
+        baseItem: ''
+      properties: []
+      proficient: 1
+      range:
+        value: 120
+        long: null
+        units: ft
+        reach: null
+      damage:
+        base:
+          number: 2
+          denomination: 8
+          bonus: '@mod'
+          types:
+            - radiant
+          custom:
+            enabled: false
+            formula: ''
+          scaling:
+            mode: ''
+            number: null
+            formula: ''
+        versatile:
+          number: null
+          denomination: null
+          bonus: ''
+          types: []
+          custom:
+            enabled: false
+            formula: ''
+          scaling:
+            mode: ''
+            number: null
+            formula: ''
+      activities:
+        cpUio79CN8fY0PYA:
+          _id: cpUio79CN8fY0PYA
+          type: attack
+          sort: 0
+          activation:
+            type: action
+            value: 1
+            condition: ''
+            override: false
+          consumption:
+            scaling:
+              allowed: false
+            spellSlot: false
+            targets: []
+          description:
+            chatFlavor: ''
+          duration:
+            units: inst
+            concentration: false
+            override: false
+          effects: []
+          range:
+            override: false
+          target:
+            template:
+              contiguous: false
+              units: ft
+            affects:
+              choice: false
+            override: false
+            prompt: true
+          uses:
+            spent: 0
+            recovery: []
+            max: ''
+          name: ''
+          img: ''
+          attack:
+            ability: wis
+            bonus: ''
+            critical:
+              threshold: null
+            flat: false
+            type:
+              value: ranged
+              classification: spell
+          damage:
+            critical:
+              bonus: ''
+            includeBase: true
+            parts: []
+      uses:
+        max: ''
+        spent: 0
+        recovery: []
+      identifier: holy-flame
+    effects: []
+    folder: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    _key: '!actors.items!LbV97d11LCrSxJKq.rLJnvMVWbbRXmYwm'
+  - _id: Xb7Nm94j84Y7UJSC
+    name: Flame Strike (5th-Level Spell; 2/Day)
+    type: feat
+    img: icons/svg/item-bag.svg
+    system:
+      description:
+        value: >-
+          <p>A vertical column of divine fire roars down from the heavens on a
+          point the Flamespeaker specifies within 60 feet of it. Each creature
+          within a 10-foot-radius, 40-foot-high cylinder centered on that point
+          must make a DC 14 Dexterity saving throw. A creature takes 14 (4d6)
+          fire damage and 14 (4d6) radiant damage on a failed save, or half as
+          much damage on a successful one.</p>
+        chat: ''
+      source:
+        custom: ''
+        revision: 1
+        rules: '2014'
+      uses:
+        max: '2'
+        spent: 0
+        recovery:
+          - period: day
+            type: recoverAll
+      type:
+        value: monster
+        subtype: ''
+      requirements: ''
+      activities:
+        HwaQ2hSqbR1kAeKa:
+          _id: HwaQ2hSqbR1kAeKa
+          type: save
+          sort: 0
+          activation:
+            type: action
+            value: 1
+            condition: ''
+            override: false
+          consumption:
+            scaling:
+              allowed: false
+            spellSlot: false
+            targets:
+              - type: itemUses
+                target: ''
+                value: '1'
+                scaling: {}
+          description:
+            chatFlavor: ''
+          duration:
+            units: inst
+            concentration: false
+            override: false
+          effects: []
+          range:
+            override: false
+          target:
+            template:
+              contiguous: false
+              units: ft
+            affects:
+              choice: false
+            override: false
+            prompt: true
+          uses:
+            spent: 0
+            recovery: []
+            max: ''
+          name: ''
+          img: ''
+          save:
+            ability:
+              - dex
+            dc:
+              calculation: ''
+              formula: '14'
+          damage:
+            onSave: half
+            parts:
+              - number: 4
+                denomination: 6
+                bonus: ''
+                types:
+                  - fire
+                custom:
+                  enabled: false
+                  formula: ''
+                scaling:
+                  mode: ''
+                  number: null
+                  formula: ''
+              - number: 4
+                denomination: 6
+                bonus: ''
+                types:
+                  - radiant
+                custom:
+                  enabled: false
+                  formula: ''
+                scaling:
+                  mode: ''
+                  number: null
+                  formula: ''
+      identifier: flame-strike-5th-level-spell-2-day
+      properties: []
+    effects: []
+    folder: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    _key: '!actors.items!LbV97d11LCrSxJKq.Xb7Nm94j84Y7UJSC'
+  - _id: fPO0ABCFd2XDmjzc
+    name: Spellcasting
+    type: feat
+    img: icons/svg/item-bag.svg
+    system:
+      description:
+        value: >-
+          <p>The Flamespeaker casts one of the following spells, using Wisdom as
+          the spellcasting ability (spell save DC 14, +6 to hit with spell
+          attacks): At will: bless, command, guidance, light, message,
+          thaumaturgy; 3/day each: banishment, hold person, lesser restoration,
+          sending, remove curse, warding bond; 2/day each: death ward, flame
+          strike, hold monster; 1/day: true seeing.</p>
+        chat: ''
+      source:
+        custom: ''
+        revision: 1
+        rules: '2014'
+      uses:
+        max: ''
+        spent: 0
+        recovery: []
+      type:
+        value: monster
+        subtype: ''
+      requirements: ''
+      activities: {}
+      identifier: spellcasting
+      properties: []
+    effects: []
+    folder: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    _key: '!actors.items!LbV97d11LCrSxJKq.fPO0ABCFd2XDmjzc'
+  - _id: UFIWr7bLO1BjXVXK
+    name: Aggressive
+    type: feat
+    img: icons/svg/item-bag.svg
+    system:
+      description:
+        value: >-
+          <p>The Flamespeaker can move up to its speed toward a hostile creature
+          that it can see.</p>
+        chat: ''
+      source:
+        custom: ''
+        revision: 1
+        rules: '2014'
+      uses:
+        max: ''
+        spent: 0
+        recovery: []
+      type:
+        value: monster
+        subtype: ''
+      requirements: ''
+      activities:
+        XcDNpO7WC1NkbCnJ:
+          _id: XcDNpO7WC1NkbCnJ
+          type: utility
+          sort: 0
+          activation:
+            type: bonus
+            value: 1
+            condition: ''
+            override: false
+          consumption:
+            scaling:
+              allowed: false
+            spellSlot: false
+            targets: []
+          description:
+            chatFlavor: ''
+          duration:
+            units: inst
+            concentration: false
+            override: false
+          effects: []
+          range:
+            override: false
+          target:
+            template:
+              contiguous: false
+              units: ft
+            affects:
+              choice: false
+            override: false
+            prompt: true
+          uses:
+            spent: 0
+            recovery: []
+            max: ''
+          name: ''
+          img: ''
+      identifier: aggressive
+      properties: []
+    effects: []
+    folder: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    _key: '!actors.items!LbV97d11LCrSxJKq.UFIWr7bLO1BjXVXK'
+  - _id: hc7jhhmJrE9AjuMP
+    name: Healing Light (2nd-Level Spell; 3/Day)
+    type: feat
+    img: icons/svg/item-bag.svg
+    system:
+      description:
+        value: >-
+          <p>The Flamespeaker or one creature of its choice within 60 feet of it
+          regains 12 (2d8 + 3) hit points.</p>
+        chat: ''
+      source:
+        custom: ''
+        revision: 1
+        rules: '2014'
+      uses:
+        max: '3'
+        spent: 0
+        recovery:
+          - period: day
+            type: recoverAll
+      type:
+        value: monster
+        subtype: ''
+      requirements: ''
+      activities:
+        BK2eqzmAVw8nQcUs:
+          _id: BK2eqzmAVw8nQcUs
+          type: heal
+          sort: 0
+          activation:
+            type: bonus
+            value: 1
+            condition: ''
+            override: false
+          consumption:
+            scaling:
+              allowed: false
+            spellSlot: false
+            targets:
+              - type: itemUses
+                target: ''
+                value: '1'
+                scaling: {}
+          description:
+            chatFlavor: ''
+          duration:
+            units: inst
+            concentration: false
+            override: false
+          effects: []
+          range:
+            override: false
+          target:
+            template:
+              contiguous: false
+              units: ft
+            affects:
+              choice: false
+            override: false
+            prompt: true
+          uses:
+            spent: 0
+            recovery: []
+            max: ''
+          name: ''
+          img: ''
+          healing:
+            number: 2
+            denomination: 8
+            bonus: '3'
+            types:
+              - healing
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+      identifier: healing-light-2nd-level-spell-3-day
+      properties: []
+    effects: []
+    folder: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    _key: '!actors.items!LbV97d11LCrSxJKq.hc7jhhmJrE9AjuMP'
+  - _id: WELM5jDF5oEZfmU7
+    name: Warding Flare (Recharge 4–6)
+    type: feat
+    img: icons/svg/item-bag.svg
+    system:
+      description:
+        value: >-
+          <p>When a creature within 30 feet of the Flamespeaker makes an attack,
+          the Flamespeaker can magically impose disadvantage on the attack
+          before the attack roll is made. An attacker that can't be blinded is
+          immune to this effect.</p>
+        chat: ''
+      source:
+        custom: ''
+        revision: 1
+        rules: '2014'
+      uses:
+        max: ''
+        spent: 0
+        recovery: []
+      type:
+        value: monster
+        subtype: ''
+      requirements: ''
+      activities:
+        CGb9EFN33zaUD7rC:
+          _id: CGb9EFN33zaUD7rC
+          type: utility
+          sort: 0
+          activation:
+            type: reaction
+            value: 1
+            condition: ''
+            override: false
+          consumption:
+            scaling:
+              allowed: false
+            spellSlot: false
+            targets: []
+          description:
+            chatFlavor: ''
+          duration:
+            units: inst
+            concentration: false
+            override: false
+          effects: []
+          range:
+            override: false
+          target:
+            template:
+              contiguous: false
+              units: ft
+            affects:
+              choice: false
+            override: false
+            prompt: true
+          uses:
+            spent: 0
+            recovery: []
+            max: ''
+          name: ''
+          img: ''
+      identifier: warding-flare-recharge-4-6
+      properties: []
+    effects: []
+    folder: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    _key: '!actors.items!LbV97d11LCrSxJKq.WELM5jDF5oEZfmU7'
+effects: []
+ownership:
+  default: 0
+flags: {}
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '14.371'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: 1766491200000
+  modifiedTime: null
+  lastModifiedBy: null
+_key: '!actors!LbV97d11LCrSxJKq'
