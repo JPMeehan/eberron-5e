@@ -1,0 +1,59 @@
+folder: E71Xt7xU77SswbLP
+name: Dorje of Broadcasting
+type: consumable
+img: icons/svg/potion.svg
+system:
+  description:
+    value: >-
+      <p>Has 21 charges (regains 3d6 + 3 at dawn) to manifest <em>missive</em>
+      without focusing on its base talent.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: 'Korranberg Chronicle: Psion''s Primer'
+    page: '50'
+    license: DMsGuild CCA
+    revision: 1
+    rules: '2014'
+  quantity: 1
+  weight:
+    value: 0
+    units: lb
+  price:
+    value: 0
+    denomination: gp
+  attunement: required
+  equipped: false
+  rarity: uncommon
+  identified: true
+  properties:
+    - mgc
+  identifier: dorje-of-broadcasting
+  activities: {}
+  uses:
+    max: '21'
+    spent: 0
+    recovery:
+      - period: dawn
+        type: formula
+        formula: 3d6 + 3
+  type:
+    value: wand
+    subtype: ''
+effects: []
+ownership:
+  default: 0
+flags: {}
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '14.371'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: 1766491200000
+  modifiedTime: null
+  lastModifiedBy: null
+_id: FE5q5KDF0wXDaYPF
+sort: 0
+_key: '!items!FE5q5KDF0wXDaYPF'

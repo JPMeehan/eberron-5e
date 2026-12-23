@@ -1,0 +1,93 @@
+folder: E71Xt7xU77SswbLP
+name: Dendrite of Fracturing
+type: weapon
+img: icons/svg/sword.svg
+system:
+  description:
+    value: >-
+      <p>Has 10 charges (regains 1d8 + 2 at dawn) to manifest <em>crystal
+      burst</em>, <em>crystal flechette</em>, and <em>crystal spray</em> (psi
+      limit 10), acting as a psicrystal for those powers.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: 'Korranberg Chronicle: Psion''s Primer'
+    page: '49'
+    license: DMsGuild CCA
+    revision: 1
+    rules: '2014'
+  quantity: 1
+  weight:
+    value: 0
+    units: lb
+  price:
+    value: 0
+    denomination: gp
+  attunement: required
+  equipped: false
+  rarity: rare
+  identified: true
+  properties:
+    - mgc
+  identifier: dendrite-of-fracturing
+  activities: {}
+  uses:
+    max: '10'
+    spent: 0
+    recovery:
+      - period: dawn
+        type: formula
+        formula: 1d8 + 2
+  type:
+    value: simpleM
+    baseItem: quarterstaff
+  damage:
+    base:
+      number: 1
+      denomination: 8
+      bonus: ''
+      types:
+        - slashing
+      custom:
+        enabled: false
+        formula: ''
+      scaling:
+        mode: ''
+        number: null
+        formula: ''
+    versatile:
+      number: null
+      denomination: null
+      bonus: ''
+      types: []
+      custom:
+        enabled: false
+        formula: ''
+      scaling:
+        mode: ''
+        number: null
+        formula: ''
+  magicalBonus: null
+  range:
+    value: null
+    long: null
+    units: ft
+    reach: 5
+  proficient: null
+effects: []
+ownership:
+  default: 0
+flags: {}
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '14.371'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: 1766491200000
+  modifiedTime: null
+  lastModifiedBy: null
+_id: ys43ABg2grddHb7p
+sort: 0
+_key: '!items!ys43ABg2grddHb7p'

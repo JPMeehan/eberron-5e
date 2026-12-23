@@ -1,0 +1,93 @@
+folder: E71Xt7xU77SswbLP
+name: Force Saber
+type: weapon
+img: icons/svg/sword.svg
+system:
+  description:
+    value: >-
+      <p>A +3 finesse longsword that deals 1d8 force damage plus an extra 1d8
+      force damage and ignores AC/cover/damage-prevention effects derived from
+      inertia or force (such as <em>inertial armor</em>, <em>mage armor</em>,
+      <em>shield</em>, <em>wall of force</em>, or <em>inertial
+      nullification</em>).</p>
+    chat: ''
+  source:
+    custom: ''
+    book: 'Korranberg Chronicle: Psion''s Primer'
+    page: '50'
+    license: DMsGuild CCA
+    revision: 1
+    rules: '2014'
+  quantity: 1
+  weight:
+    value: 0
+    units: lb
+  price:
+    value: 0
+    denomination: gp
+  attunement: required
+  equipped: false
+  rarity: legendary
+  identified: true
+  properties:
+    - fin
+    - mgc
+  identifier: force-saber
+  activities: {}
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  type:
+    value: martialM
+    baseItem: longsword
+  damage:
+    base:
+      number: 1
+      denomination: 8
+      bonus: ''
+      types:
+        - force
+      custom:
+        enabled: false
+        formula: ''
+      scaling:
+        mode: ''
+        number: null
+        formula: ''
+    versatile:
+      number: null
+      denomination: null
+      bonus: ''
+      types: []
+      custom:
+        enabled: false
+        formula: ''
+      scaling:
+        mode: ''
+        number: null
+        formula: ''
+  magicalBonus: 3
+  range:
+    value: null
+    long: null
+    units: ft
+    reach: 5
+  proficient: null
+effects: []
+ownership:
+  default: 0
+flags: {}
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '14.371'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: 1766491200000
+  modifiedTime: null
+  lastModifiedBy: null
+_id: SqZvctyF6LJZOk76
+sort: 0
+_key: '!items!SqZvctyF6LJZOk76'
