@@ -1,0 +1,91 @@
+folder: VL0BryJHuPfUoxXh
+name: Zulaat
+type: weapon
+_id: vPcNeDYY23SHRBfC
+img: icons/weapons/polearms/glaive-double-bladed.webp
+system:
+  activities: {}
+  uses:
+    spent: 0
+    recovery: []
+    max: ''
+  description:
+    value: >-
+      <p><strong>Special.</strong> At the start of your turn while wielding a
+      zulaat, you can choose whether it has the Double or Reach property until
+      the start of your next turn. While it has the Double property, it deals
+      2d4 slashing damage and you can use a bonus action to make a melee attack
+      with the opposite end (1d4 slashing). While it has the Reach property, it
+      deals 1d6 slashing damage and has a reach of 10 feet.</p>
+    chat: ''
+  identifier: zulaat
+  source:
+    revision: 1
+    rules: '2014'
+    book: TGtA
+    page: ''
+    custom: ''
+    license: DMsGuild CCA
+  identified: true
+  unidentified:
+    description: ''
+  container: null
+  quantity: 1
+  weight:
+    value: 10
+    units: lb
+  price:
+    value: 150
+    denomination: gp
+  rarity: ''
+  attunement: ''
+  attuned: false
+  equipped: false
+  type:
+    value: martialM
+    baseItem: zulaat
+  properties:
+    - spc
+    - two
+  damage:
+    base:
+      number: 1
+      denomination: 6
+      bonus: ''
+      types:
+        - slashing
+      custom:
+        enabled: false
+        formula: ''
+      scaling:
+        mode: ''
+        number: null
+        formula: ''
+    versatile:
+      number: 2
+      denomination: 4
+      bonus: ''
+      types:
+        - slashing
+      custom:
+        enabled: false
+        formula: ''
+      scaling:
+        mode: ''
+        number: null
+        formula: ''
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  coreVersion: '14.371'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: 1766491200000
+  modifiedTime: null
+  lastModifiedBy: null
+_key: '!items!vPcNeDYY23SHRBfC'

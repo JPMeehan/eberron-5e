@@ -1,0 +1,122 @@
+folder: Z6pCaLkwMy7nU149
+name: Shroud Helm
+type: equipment
+_id: ZqENEyilfzzqZXK5
+img: icons/equipment/head/helm-barbute-steel.webp
+system:
+  activities:
+    mDIRqVectCajXnqk:
+      _id: mDIRqVectCajXnqk
+      type: utility
+      sort: 0
+      activation:
+        type: action
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: false
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        units: self
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: mi
+          type: radius
+          size: '1'
+        affects:
+          choice: false
+          type: any
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      name: Extend Psionic Shroud (1-Mile Radius)
+      img: ''
+  uses:
+    spent: 0
+    recovery: []
+    max: ''
+  description:
+    value: >-
+      <p><em>Wondrous item, legendary (requires attunement by a creature with
+      psionic skill)</em></p><p>This unique helmet was developed by the Chosen
+      of Kolesq for their kalashtar friend Korishtava, as a way to power the
+      psionic barrier hanging over their village. Unfortunately, its power comes
+      at a cost.</p><p>While attuned to the helm, your thoughts cannot be read
+      by any means, and you gain immunity to psychic damage. Divination spells
+      cast on you do not outright fail, but provide misinformation – a scrying
+      spell cast on you will show a location other than the one you're at, for
+      instance. When you are made aware of such a spell being cast on you, you
+      can choose the nature of the misinformation it provides – such as
+      controlling where you are and what you're doing in the fake scrying
+      result.</p><p>As an action, you can choose to tap into the helm's full
+      power and extend it to your comrades. Everything – creatures and objects
+      alike – in a 1 mile radius around you is immune to effects that would read
+      their thoughts or discern their locations, when these effects originate
+      from outside this radius. This property persists even when you are
+      incapacitated or unconscious. You can choose to end it anytime you are not
+      incapacitated, without requiring an action.</p><p>At the end of each day,
+      you must make a Wisdom saving throw with a DC equal to 10 + the total
+      number of hours you have used this effect today. Breaking attunement does
+      not reset this number. On a fail, you take psychic damage equal to twice
+      the number of hours you have used this effect, and can choose to
+      immediately unattune and end it. This psychic damage cannot be reduced by
+      any means – including the immunity granted by the helm.</p>
+    chat: ''
+  identifier: shroud-helm
+  source:
+    revision: 1
+    rules: '2014'
+    book: LGtS
+    page: ''
+    custom: ''
+    license: DMsGuild CCA
+  identified: true
+  unidentified:
+    description: ''
+  container: null
+  quantity: 1
+  weight:
+    value: 0
+    units: lb
+  price:
+    value: 0
+    denomination: gp
+  rarity: legendary
+  attunement: required
+  attuned: false
+  equipped: false
+  type:
+    value: trinket
+    baseItem: ''
+  properties:
+    - mgc
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  coreVersion: '14.371'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: 1766491200000
+  modifiedTime: null
+  lastModifiedBy: null
+_key: '!items!ZqENEyilfzzqZXK5'

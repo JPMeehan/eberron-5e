@@ -1,0 +1,111 @@
+folder: uDXsTy7S1zSHFqyp
+name: Night Caller
+type: equipment
+_id: TSwhRRAVskMJOHOy
+img: icons/commodities/bones/whistle-bone.webp
+system:
+  activities:
+    VSxBSzYjl2QOguwi:
+      _id: VSxBSzYjl2QOguwi
+      type: utility
+      sort: 0
+      activation:
+        type: action
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: false
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
+      description:
+        chatFlavor: ''
+      duration:
+        value: '6'
+        units: hour
+        concentration: false
+        override: false
+      effects: []
+      range:
+        units: self
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: mi
+          type: radius
+          size: '1'
+        affects:
+          choice: false
+          type: any
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      name: Call Night (1-Mile Radius)
+      img: ''
+  uses:
+    max: '1'
+    spent: 0
+    recovery: []
+    autoDestroy: true
+  description:
+    value: >-
+      <p><em>Wondrous item, rare</em></p><p>These whistles, carved from bones
+      and embedded with elven glyphs, are used to allow the Bloodsails to raid
+      under cover of night, regardless of the weather or time of day. The
+      whistle can be activated by blowing into it as an action, causing the
+      whistle to shatter and the area within 1 mile of it at the moment of
+      activation to become night, regardless of the time of day. This night
+      lasts for 6 hours, after which the affected area returns to normal.</p>
+    chat: ''
+  identifier: night-caller
+  source:
+    revision: 1
+    rules: '2014'
+    book: DGBoV
+    page: ''
+    custom: ''
+    license: DMsGuild CCA
+  identified: true
+  unidentified:
+    description: ''
+  container: null
+  quantity: 1
+  weight:
+    value: 0
+    units: lb
+  price:
+    value: 0
+    denomination: gp
+  rarity: rare
+  attunement: ''
+  attuned: false
+  equipped: false
+  type:
+    value: trinket
+    baseItem: ''
+  properties:
+    - mgc
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  coreVersion: '14.371'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: 1766491200000
+  modifiedTime: null
+  lastModifiedBy: null
+_key: '!items!TSwhRRAVskMJOHOy'

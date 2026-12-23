@@ -1,0 +1,160 @@
+folder: uDXsTy7S1zSHFqyp
+name: Yivaes
+type: weapon
+_id: 9BhG5W2Bd46rUYTo
+img: icons/weapons/swords/rapier-silver-skull.webp
+system:
+  activities:
+    MTo3MUAterU9Axj4:
+      _id: MTo3MUAterU9Axj4
+      type: attack
+      sort: 0
+      activation:
+        type: action
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: false
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      name: ''
+      img: ''
+      attack:
+        ability: int
+        bonus: ''
+        critical:
+          threshold: null
+        flat: false
+        type:
+          value: melee
+          classification: weapon
+      damage:
+        critical:
+          bonus: ''
+        includeBase: true
+        parts:
+          - number: 2
+            denomination: 6
+            bonus: ''
+            types:
+              - cold
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+  uses:
+    spent: 0
+    recovery: []
+    max: ''
+  description:
+    value: >-
+      <p><em>Weapon (rapier), legendary (requires
+      attunement)</em></p><p>Etrigani received this rapier on her initiation
+      into the Deathguard when she freed the soul of a slain Deathguard, who
+      then passed the sword onto her. You have a +3 bonus to attack and damage
+      rolls made with this magic weapon. Additionally, you can use your
+      Intelligence modifier for the attack and damage rolls, instead of your
+      Strength or Dexterity modifier, and attacks made with this weapon deal an
+      additional 2d6 Cold damage on hit.</p><p><strong>Sentience.</strong>
+      Yivaes is a sentient neutral good weapon with an Intelligence of 12, a
+      Wisdom of 10, and a Charisma of 12. It has hearing and darkvision out to a
+      range of 120 feet. Yivaes seeks to further the Deathguard's goal of
+      eradicating Mabaran undead.</p>
+    chat: ''
+  identifier: yivaes
+  source:
+    revision: 1
+    rules: '2014'
+    book: DGBoV
+    page: ''
+    custom: ''
+    license: DMsGuild CCA
+  identified: true
+  unidentified:
+    description: ''
+  container: null
+  quantity: 1
+  weight:
+    value: 0
+    units: lb
+  price:
+    value: 0
+    denomination: gp
+  rarity: legendary
+  attunement: required
+  attuned: false
+  equipped: false
+  type:
+    value: martialM
+    baseItem: rapier
+  properties:
+    - fin
+    - mgc
+  magicalBonus: 3
+  damage:
+    base:
+      number: 1
+      denomination: 8
+      bonus: ''
+      types:
+        - piercing
+      custom:
+        enabled: false
+        formula: ''
+      scaling:
+        mode: ''
+        number: null
+        formula: ''
+    versatile:
+      number: null
+      denomination: null
+      bonus: ''
+      types: []
+      custom:
+        enabled: false
+        formula: ''
+      scaling:
+        mode: ''
+        number: null
+        formula: ''
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  coreVersion: '14.371'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: 1766491200000
+  modifiedTime: null
+  lastModifiedBy: null
+_key: '!items!9BhG5W2Bd46rUYTo'

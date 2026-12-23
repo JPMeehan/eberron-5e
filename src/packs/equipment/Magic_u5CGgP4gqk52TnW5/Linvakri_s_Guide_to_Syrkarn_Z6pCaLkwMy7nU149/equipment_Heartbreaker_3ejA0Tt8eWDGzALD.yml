@@ -1,0 +1,136 @@
+folder: Z6pCaLkwMy7nU149
+name: Heartbreaker
+type: equipment
+_id: 3ejA0Tt8eWDGzALD
+img: icons/equipment/chest/breastplate-plate-black-red.webp
+system:
+  activities:
+    Ttf2TcbjOf2DIeND:
+      _id: Ttf2TcbjOf2DIeND
+      type: utility
+      sort: 0
+      activation:
+        type: bonus
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: false
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
+      description:
+        chatFlavor: ''
+      duration:
+        value: '1'
+        units: minute
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      name: Damage Immunity (1 Minute)
+      img: ''
+  uses:
+    max: '1'
+    spent: 0
+    recovery:
+      - period: dawn
+        type: recoverAll
+  description:
+    value: >-
+      <p>This obsidian-black set of plate armor is somehow always perfectly
+      polished, save for a large dent over the chest area, where most humanoids'
+      hearts are. Attuning to it causes its wearer to turn cold and apathetic,
+      insistent on relying on themself and themself alone.</p><p>This armor was
+      forged during the Age of Demons, by a nameless cultist who believed
+      themself to be the Sundered Heart's true champion, and has been passed
+      down between countless such individuals since then.</p><p>The process of
+      destroying this armor begins with a selfless act of genuine kindness and
+      love towards the wearer while the Sundered Heart is fully bound, performed
+      by a creature who honestly considers itself a close friend of the wearer.
+      When this is done, the armor loses its condition immunities, immunity to
+      psychic damage, and regeneration property.</p><p>After this, it must be
+      ritually shattered by a third-generation descendant of the former wearer,
+      still while the Sundered Heart is bound. Once this happens, the armor
+      loses all of its special properties and splits into separate parts: a
+      helmet, chestplate, greaves, gauntlets, and boots. If the same creature
+      wears every part at once for too long, they risk reforming it into the
+      original Heartbreaker.</p><p>The armor has one minor beneficial property
+      and one minor detrimental property from the Dungeon Master's Guide, in
+      addition to the following properties:</p><ul><li>You gain a +3 bonus to
+      your armor class.</li><li>You gain immunity to psychic damage, and the
+      charmed, frightened, paralyzed, restrained, petrified, and stunned
+      conditions.</li><li>As a bonus action, you can gain immunity to all damage
+      for one minute. Once used, this property can't be used again until the
+      next dawn.</li><li>At the beginning of each of your turns, while you still
+      have at least 1 hit point and are under half your hit point maximum, you
+      regain 10 hit points. You cannot receive healing by any other means while
+      you are conscious.</li><li>You cannot be considered a willing target for
+      any spell or ability.</li></ul>
+    chat: ''
+  identifier: heartbreaker
+  source:
+    revision: 1
+    rules: '2014'
+    book: LGtS
+    page: ''
+    custom: ''
+    license: DMsGuild CCA
+  identified: true
+  unidentified:
+    description: ''
+  container: null
+  quantity: 1
+  weight:
+    value: 0
+    units: lb
+  price:
+    value: 0
+    denomination: gp
+  rarity: artifact
+  attunement: required
+  attuned: false
+  equipped: false
+  type:
+    value: heavy
+    baseItem: plate
+  properties:
+    - stealthDisadvantage
+    - mgc
+  armor:
+    value: 18
+    magicalBonus: 3
+    dex: null
+  strength: 15
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  coreVersion: '14.371'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: 1766491200000
+  modifiedTime: null
+  lastModifiedBy: null
+_key: '!items!3ejA0Tt8eWDGzALD'

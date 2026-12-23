@@ -1,0 +1,106 @@
+folder: uDXsTy7S1zSHFqyp
+name: Minara's Cloak
+type: equipment
+_id: aBRSdBYPOJt4t8b9
+img: icons/equipment/back/cloak-layered-black-green.webp
+system:
+  activities:
+    Wnawpko8vDPgBt1P:
+      _id: Wnawpko8vDPgBt1P
+      type: utility
+      sort: 0
+      activation:
+        type: reaction
+        value: null
+        condition: When targeted by a single-target spell
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: false
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      name: Absorb Targeted Spell
+      img: ''
+  uses:
+    max: '10'
+    spent: 0
+    recovery: []
+  description:
+    value: >-
+      <p><em>Wondrous item, legendary (requires attunement by a
+      wizard)</em></p><p>This cloak is made of black Mabaran satin that seems to
+      devour light. A line of green embroidery runs along its hem, reading
+      "Through death and beyond, together" in both Draconic and
+      Elvish.</p><p>When attuned to Minara's cloak, you have a +2 to AC and
+      saving throws. In addition, when you are targeted by a spell that targets
+      only you and didn't create an area of effect, you can choose to use your
+      reaction to absorb the spell. The absorbed spell's effect is canceled, and
+      the spell's energy is stored in the cloak, at the same level at which the
+      spell is cast, up to level 5. The cloak can store up to 10 levels of
+      energy at the same time. You can use the stored levels to create spell
+      slots to cast spells you have prepared or know (up to 5th-level).</p>
+    chat: ''
+  identifier: minara-s-cloak
+  source:
+    revision: 1
+    rules: '2014'
+    book: DGBoV
+    page: ''
+    custom: ''
+    license: DMsGuild CCA
+  identified: true
+  unidentified:
+    description: ''
+  container: null
+  quantity: 1
+  weight:
+    value: 0
+    units: lb
+  price:
+    value: 0
+    denomination: gp
+  rarity: legendary
+  attunement: required
+  attuned: false
+  equipped: false
+  type:
+    value: clothing
+    baseItem: ''
+  properties:
+    - mgc
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  coreVersion: '14.371'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: 1766491200000
+  modifiedTime: null
+  lastModifiedBy: null
+_key: '!items!aBRSdBYPOJt4t8b9'

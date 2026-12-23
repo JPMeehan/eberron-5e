@@ -1,0 +1,117 @@
+folder: uDXsTy7S1zSHFqyp
+name: Leviathanskin Armor
+type: equipment
+_id: IZF8AD1jb48gGMYx
+img: icons/equipment/chest/breastplate-scale-blue.webp
+system:
+  activities:
+    EylQU9E4KfJdfhzB:
+      _id: EylQU9E4KfJdfhzB
+      type: utility
+      sort: 0
+      activation:
+        type: special
+        value: null
+        condition: >-
+          When starting your turn swimming 15 feet or less beneath the water
+          surface
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: false
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      name: Leviathan Breach
+      img: ''
+  uses:
+    max: '1'
+    spent: 0
+    recovery:
+      - period: sr
+        type: recoverAll
+  description:
+    value: >-
+      <p><em>Light or Medium armor (any), rare</em></p><p>This armor, crafted
+      from the hide of Haeldar Krakensbane's kills, has been enchanted to
+      weather the cold of both the sea, and Farlnen's shores. While wearing this
+      armor, you gain a +1 bonus to your AC, a Swim speed equal to your speed,
+      and immunity to extreme cold.</p><p>If you start your turn swimming 15
+      feet or less beneath the surface of a body of water, you can use all your
+      movement this turn to launch yourself up to 30 feet vertically and
+      horizontally out of the water. If you do so, you take no fall damage from
+      landing on a solid surface, and your first attack roll this turn is made
+      with advantage. You can use this feature once, and regain the ability to
+      do so upon completing a short or long rest.</p>
+    chat: ''
+  identifier: leviathanskin-armor
+  source:
+    revision: 1
+    rules: '2014'
+    book: DGBoV
+    page: ''
+    custom: ''
+    license: DMsGuild CCA
+  identified: true
+  unidentified:
+    description: ''
+  container: null
+  quantity: 1
+  weight:
+    value: 0
+    units: lb
+  price:
+    value: 0
+    denomination: gp
+  rarity: rare
+  attunement: ''
+  attuned: false
+  equipped: false
+  type:
+    value: medium
+    baseItem: breastplate
+  properties:
+    - mgc
+  armor:
+    value: 14
+    magicalBonus: 1
+    dex: 2
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  coreVersion: '14.371'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: 1766491200000
+  modifiedTime: null
+  lastModifiedBy: null
+_key: '!items!IZF8AD1jb48gGMYx'

@@ -1,0 +1,98 @@
+folder: Fq52DZthmSI8aXX5
+name: Emotion Vault
+type: equipment
+_id: 4ChZgqxNrHc2LSoh
+img: icons/commodities/gems/gem-faceted-diamond-pink.webp
+system:
+  activities:
+    wsz12bsgRBX2VXb8:
+      _id: wsz12bsgRBX2VXb8
+      type: utility
+      sort: 0
+      activation:
+        type: action
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: false
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      name: Store or Experience Emotion
+      img: ''
+  uses:
+    spent: 0
+    recovery: []
+    max: ''
+  description:
+    value: >-
+      <p><em>Wondrous item, common (requires attunement)</em></p><p>This small
+      sentira vessel can store a single emotional memory. While attuned to it,
+      you can use an action to store an emotion you are currently experiencing
+      or draw forth a stored emotion to experience it anew.</p>
+    chat: ''
+  identifier: emotion-vault
+  source:
+    revision: 1
+    rules: '2014'
+    book: TGtA
+    page: ''
+    custom: ''
+    license: DMsGuild CCA
+  identified: true
+  unidentified:
+    description: ''
+  container: null
+  quantity: 1
+  weight:
+    value: 0
+    units: lb
+  price:
+    value: 0
+    denomination: gp
+  rarity: common
+  attunement: required
+  attuned: false
+  equipped: false
+  type:
+    value: trinket
+    baseItem: ''
+  properties:
+    - mgc
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  coreVersion: '14.371'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: 1766491200000
+  modifiedTime: null
+  lastModifiedBy: null
+_key: '!items!4ChZgqxNrHc2LSoh'

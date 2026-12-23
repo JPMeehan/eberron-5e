@@ -1,0 +1,101 @@
+folder: Fq52DZthmSI8aXX5
+name: The Teeth of the Three
+type: equipment
+_id: 4dj1YxGsKACWqltC
+img: icons/commodities/gems/gem-cluster-gold-blue.webp
+system:
+  activities:
+    NiydWSpWWsnqSP9x:
+      _id: NiydWSpWWsnqSP9x
+      type: utility
+      sort: 0
+      activation:
+        type: action
+        value: null
+        condition: While touching the Teeth of the Three
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: false
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      name: Scry Through the Teeth
+      img: ''
+  uses:
+    spent: 0
+    recovery: []
+    max: ''
+  description:
+    value: >-
+      <p><em>Artifact (Eldritch Machine)</em></p><p>The Teeth of the Three is a
+      massive crystalline formation housed in the Chamber of the Teeth in
+      Korrandar, acting as the lock on the prison of the overlord Ran Iishiv,
+      the Unmaker. It blocks all planar travel and teleportation within 67
+      miles, wards against fiendish possession and divination within 7 miles,
+      and allows a creature touching it (that succeeds on a DC 20 Wisdom check)
+      to cast <em>scrying</em> at will without being blocked by the Shroud.</p>
+    chat: ''
+  identifier: the-teeth-of-the-three
+  source:
+    revision: 1
+    rules: '2014'
+    book: TGtA
+    page: ''
+    custom: ''
+    license: DMsGuild CCA
+  identified: true
+  unidentified:
+    description: ''
+  container: null
+  quantity: 1
+  weight:
+    value: 0
+    units: lb
+  price:
+    value: 0
+    denomination: gp
+  rarity: artifact
+  attunement: ''
+  attuned: false
+  equipped: false
+  type:
+    value: trinket
+    baseItem: ''
+  properties:
+    - mgc
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  coreVersion: '14.371'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: 1766491200000
+  modifiedTime: null
+  lastModifiedBy: null
+_key: '!items!4dj1YxGsKACWqltC'

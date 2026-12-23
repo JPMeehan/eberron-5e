@@ -1,0 +1,246 @@
+folder: uDXsTy7S1zSHFqyp
+name: Karrn's Blade
+type: weapon
+_id: WGq18XPussoxzxj4
+img: icons/weapons/swords/sword-broad-purple-gold.webp
+system:
+  activities:
+    sy0OkMfk5z27Yy77:
+      _id: sy0OkMfk5z27Yy77
+      type: attack
+      sort: 0
+      activation:
+        type: action
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: false
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      name: ''
+      img: ''
+      attack:
+        ability: ''
+        bonus: ''
+        critical:
+          threshold: null
+        flat: false
+        type:
+          value: melee
+          classification: weapon
+      damage:
+        critical:
+          bonus: ''
+        includeBase: true
+        parts: []
+    gY3tQzHF83EQG3Fp:
+      _id: gY3tQzHF83EQG3Fp
+      type: utility
+      sort: 100
+      activation:
+        type: bonus
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: false
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        value: '60'
+        units: ft
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      name: Voice of Command
+      img: ''
+    jEq6ZMAGu3bsylJW:
+      _id: jEq6ZMAGu3bsylJW
+      type: save
+      sort: 200
+      activation:
+        type: bonus
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: false
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        units: self
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: radius
+          size: '30'
+        affects:
+          choice: true
+          type: creature
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      name: War Cry
+      img: ''
+      save:
+        ability:
+          - wis
+        dc:
+          calculation: ''
+          formula: '20'
+      damage:
+        onSave: none
+        parts: []
+  uses:
+    spent: 0
+    recovery: []
+    max: ''
+  description:
+    value: >-
+      <p><em>Weapon (longsword), legendary (requires
+      attunement)</em></p><p>Wielded by Karrn the Conqueror himself, Karrn's
+      Blade is the birthright of the ruler of Karrnath, passed to those who
+      occupy the throne.</p><p>You gain a +3 bonus to attack and damage rolls
+      made with this magic weapon. While attuned to this weapon, you cannot be
+      Charmed or Frightened, and your Strength score increases by 2, to a
+      maximum of 24.</p><p><strong>Voice of Command.</strong> As a bonus action
+      on your turn, you can choose up to six allied creatures within 60 feet of
+      you and grant them advantage on their next weapon attack roll made before
+      the start of your next turn.</p><p><strong>War Cry.</strong> As a bonus
+      action, you can let out a cry that draws the attention of your enemies.
+      All creatures of your choice within 30 feet of you must make a DC 20
+      Wisdom saving throw. On a failed save, a creature has disadvantage on
+      attacks against targets other than you until the end of your next turn. In
+      addition, you gain a +2 bonus to your AC until the end of your next
+      turn.</p><p><strong>Sentience.</strong> Karrn's Blade is a sentient lawful
+      neutral magic item with an Intelligence of 18, Wisdom of 10, and Charisma
+      of 16. It has hearing and normal vision out to 60 feet. The weapon can
+      speak, read, and understand Common, and communicates with its wielder by
+      transmitting emotions and images telepathically.</p>
+    chat: ''
+  identifier: karrn-s-blade
+  source:
+    revision: 1
+    rules: '2014'
+    book: DGBoV
+    page: ''
+    custom: ''
+    license: DMsGuild CCA
+  identified: true
+  unidentified:
+    description: ''
+  container: null
+  quantity: 1
+  weight:
+    value: 0
+    units: lb
+  price:
+    value: 0
+    denomination: gp
+  rarity: legendary
+  attunement: required
+  attuned: false
+  equipped: false
+  type:
+    value: martialM
+    baseItem: longsword
+  properties:
+    - ver
+    - mgc
+  magicalBonus: 3
+  damage:
+    base:
+      number: 1
+      denomination: 8
+      bonus: ''
+      types:
+        - slashing
+      custom:
+        enabled: false
+        formula: ''
+      scaling:
+        mode: ''
+        number: null
+        formula: ''
+    versatile:
+      number: 1
+      denomination: 10
+      bonus: ''
+      types:
+        - slashing
+      custom:
+        enabled: false
+        formula: ''
+      scaling:
+        mode: ''
+        number: null
+        formula: ''
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  coreVersion: '14.371'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: 1766491200000
+  modifiedTime: null
+  lastModifiedBy: null
+_key: '!items!WGq18XPussoxzxj4'

@@ -1,0 +1,280 @@
+folder: Z6pCaLkwMy7nU149
+name: Bow of the Champion
+type: weapon
+_id: XMgOWCaZzY28zKMw
+img: icons/weapons/bows/longbow-recurve-green.webp
+system:
+  activities:
+    NytyBGEyxeEhrQtQ:
+      _id: NytyBGEyxeEhrQtQ
+      type: attack
+      sort: 0
+      activation:
+        type: action
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: false
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      name: ''
+      img: ''
+      attack:
+        ability: ''
+        bonus: ''
+        critical:
+          threshold: null
+        flat: false
+        type:
+          value: ranged
+          classification: weapon
+      damage:
+        critical:
+          bonus: ''
+        includeBase: true
+        parts: []
+    47DL3xyM8NsmaNm2:
+      _id: 47DL3xyM8NsmaNm2
+      type: utility
+      sort: 100
+      activation:
+        type: bonus
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: false
+        targets:
+          - type: activityUses
+            value: '1'
+            scaling: {}
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        max: '1'
+        recovery:
+          - period: dawn
+            type: recoverAll
+      name: Cast Swift Quiver (1/Dawn)
+      img: ''
+    slPLtVGsGUw0vbJt:
+      _id: slPLtVGsGUw0vbJt
+      type: utility
+      sort: 200
+      activation:
+        type: bonus
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: false
+        targets:
+          - type: activityUses
+            value: '1'
+            scaling: {}
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        max: '1'
+        recovery:
+          - period: dawn
+            type: recoverAll
+      name: Cast Lightning Arrow (5th Level, 1/Dawn)
+      img: ''
+    OhD6orhBGbNSAXId:
+      _id: OhD6orhBGbNSAXId
+      type: utility
+      sort: 300
+      activation:
+        type: action
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: false
+        targets:
+          - type: activityUses
+            value: '1'
+            scaling: {}
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        max: '1'
+        recovery:
+          - period: dawn
+            type: recoverAll
+      name: Cast Flame Arrows (5th Level, 1/Dawn)
+      img: ''
+  uses:
+    spent: 0
+    recovery: []
+    max: ''
+  description:
+    value: >-
+      <p>This longbow is carved from a sturdy branch of Lamannian oak. Though
+      it's large and heavy enough for a goliath or eneko to wield with ease,
+      it's somehow so light that the average human can still carry it. Among the
+      nomads of Sunyagir and Mae-Khree, this bow is awarded to the hunter who
+      brings in the most impressive quarry during the actual festival to
+      Balinor.</p><p>You gain a +1 bonus to attack and damage rolls with this
+      magic weapon, and can choose to use your Strength score, rather than
+      Dexterity, for the attack and damage bonus. Additionally, you can use the
+      bow to cast <em>swift quiver</em>, <em>lightning arrow</em> at 5th level,
+      and <em>flame arrows</em> at 5th level. The bow can cast each of these
+      spells once per day, and regains the ability to cast them at dawn.</p>
+    chat: ''
+  identifier: bow-of-the-champion
+  source:
+    revision: 1
+    rules: '2014'
+    book: LGtS
+    page: ''
+    custom: ''
+    license: DMsGuild CCA
+  identified: true
+  unidentified:
+    description: ''
+  container: null
+  quantity: 1
+  weight:
+    value: 0
+    units: lb
+  price:
+    value: 0
+    denomination: gp
+  rarity: veryRare
+  attunement: required
+  attuned: false
+  equipped: false
+  type:
+    value: martialR
+    baseItem: longbow
+  properties:
+    - amm
+    - hvy
+    - two
+    - mgc
+  magicalBonus: 1
+  range:
+    value: 150
+    long: 600
+    units: ft
+    reach: null
+  damage:
+    base:
+      number: 1
+      denomination: 8
+      bonus: ''
+      types:
+        - piercing
+      custom:
+        enabled: false
+        formula: ''
+      scaling:
+        mode: ''
+        number: null
+        formula: ''
+    versatile:
+      number: null
+      denomination: null
+      bonus: ''
+      types: []
+      custom:
+        enabled: false
+        formula: ''
+      scaling:
+        mode: ''
+        number: null
+        formula: ''
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  coreVersion: '14.371'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: 1766491200000
+  modifiedTime: null
+  lastModifiedBy: null
+_key: '!items!XMgOWCaZzY28zKMw'

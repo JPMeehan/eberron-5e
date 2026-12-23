@@ -1,0 +1,108 @@
+folder: Z6pCaLkwMy7nU149
+name: Courier's Brew
+type: consumable
+_id: B6dIQEYNvBTjiIO6
+img: icons/consumables/potions/potion-tube-corked-red.webp
+system:
+  activities:
+    ltnYj3yoBxBkDb7r:
+      _id: ltnYj3yoBxBkDb7r
+      type: utility
+      sort: 0
+      activation:
+        type: action
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: false
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
+      description:
+        chatFlavor: ''
+      duration:
+        value: '8'
+        units: hour
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      name: Drink Courier's Brew
+      img: ''
+  uses:
+    max: '1'
+    spent: 0
+    recovery: []
+    autoDestroy: true
+  description:
+    value: >-
+      <p>This red elixir brewed from Fernian berries is always comfortably warm
+      no matter what the temperature outside is, and occasionally bubbles and
+      splashes about even if its container is held perfectly still. It is
+      commonly used by dromite couriers to help them deliver messages more
+      efficiently, and is often referred to as "bug beans" by the rest of
+      Syrkarn. After drinking it, your speed increases by 10 feet for the next 8
+      hours, and you gain advantage on Dexterity checks for this time as
+      well.</p>
+    chat: ''
+  identifier: courier-s-brew
+  source:
+    revision: 1
+    rules: '2014'
+    book: LGtS
+    page: ''
+    custom: ''
+    license: DMsGuild CCA
+  identified: true
+  unidentified:
+    description: ''
+  container: null
+  quantity: 1
+  weight:
+    value: 0
+    units: lb
+  price:
+    value: 0
+    denomination: gp
+  rarity: rare
+  attunement: ''
+  attuned: false
+  equipped: false
+  type:
+    value: potion
+    baseItem: ''
+  properties:
+    - mgc
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  coreVersion: '14.371'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: 1766491200000
+  modifiedTime: null
+  lastModifiedBy: null
+_key: '!items!B6dIQEYNvBTjiIO6'
