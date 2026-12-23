@@ -5,7 +5,17 @@ _id: AoBsPIVB8IuCS1rl
 img: systems/dnd5e/icons/svg/items/spell.svg
 system:
   description:
-    value: ''
+    value: >-
+      <p>When you cast this spell, if you are not a fiend you take [[/damage
+      8d12 necrotic]] damage that cannot be mitigated in any way and your hit
+      point maximum is reduced by an equal amount.</p><p>You pronounce a word of
+      power that is the antithesis of creation, targeting one creature you can
+      see within range. The most magically powerful object currently in the
+      target's personal possession (or the most valuable object if it is not
+      carrying any magical items) is instantly disintegrated unless the target
+      succeeds on a Charisma saving throw. If the most powerful object a target
+      currently possesses is an artifact, the artifact is not affected by this
+      spell, but the target's next-most-powerful item is.</p>
     chat: ''
   source:
     book: Map Perilous
@@ -15,20 +25,26 @@ system:
     rules: '2014'
     revision: 1
   activation:
-    type: ''
+    type: action
     condition: ''
     value: null
   duration:
-    value: ''
-    units: ''
+    value: '1'
+    units: minute
   target:
     affects:
       choice: false
+      count: '1'
+      type: creature
+      special: ''
     template:
       units: ''
       contiguous: false
+      type: ''
   range:
-    units: ''
+    value: '90'
+    units: ft
+    special: ''
   uses:
     max: ''
     spent: 0
@@ -36,16 +52,64 @@ system:
   level: 8
   school: trs
   materials:
-    value: ''
-    consumed: false
-    cost: 0
+    value: A ruby worth 500 gp, which the spell consumes
+    consumed: true
+    cost: 500
     supply: 0
   preparation:
     mode: prepared
     prepared: false
   identifier: souls-treasure-lost
-  activities: {}
-  properties: []
+  activities:
+    4kctl5dJXWfV3KqG:
+      _id: 4kctl5dJXWfV3KqG
+      type: save
+      sort: 0
+      activation:
+        type: action
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: true
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      save:
+        ability:
+          - cha
+        dc:
+          calculation: spellcasting
+          formula: ''
+      damage:
+        onSave: none
+        parts: []
+      name: ''
+      img: ''
+  properties:
+    - vocal
+    - somatic
+    - material
+    - concentration
 effects: []
 sort: 0
 ownership:

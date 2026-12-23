@@ -5,7 +5,20 @@ _id: JKHJikdJd1mr2KCs
 img: systems/dnd5e/icons/svg/items/spell.svg
 system:
   description:
-    value: ''
+    value: >-
+      <p>When you finish casting this spell, if you are not a fiend you take
+      [[/damage 18d12 necrotic]] damage that cannot be mitigated in any way,
+      your hit point maximum is reduced by an equal amount, and you suffer the
+      effects of the <em>feeblemind</em> spell, automatically failing your
+      saving throw. Additionally, if you are not a fiend, just knowing or having
+      this spell prepared causes you mental strain, and you suffer disadvantage
+      on all Intelligence, Wisdom, and Charisma checks and saving throws while
+      you know it or it remains prepared.</p><p>When you cast this spell, you
+      evoke the darkest forces in all of existence to rain destruction down upon
+      the land. All creatures and objects in the spell's area (including you)
+      take [[/damage 20d6]] points of fire, acid, or thunder damage (your
+      choice). This damage is typically sufficient to wipe out forests, crumble
+      mountains, level cities, and annihilate populations.</p>
     chat: ''
   source:
     book: Map Perilous
@@ -15,20 +28,25 @@ system:
     rules: '2014'
     revision: 1
   activation:
-    type: ''
+    type: hour
     condition: ''
-    value: null
+    value: 8
   duration:
-    value: ''
-    units: ''
+    value: '1'
+    units: minute
   target:
     affects:
       choice: false
+      type: any
+      special: ''
     template:
-      units: ''
+      units: mi
       contiguous: false
+      type: radius
+      size: '200'
   range:
-    units: ''
+    units: self
+    special: 200-mile radius
   uses:
     max: ''
     spent: 0
@@ -36,7 +54,7 @@ system:
   level: 9
   school: evo
   materials:
-    value: ''
+    value: an artifact, usually one of good perverted to the use of this spell
     consumed: false
     cost: 0
     supply: 0
@@ -44,8 +62,66 @@ system:
     mode: prepared
     prepared: false
   identifier: apocalypse-from-the-sky
-  activities: {}
-  properties: []
+  activities:
+    MWXluFSsE1ThqLYi:
+      _id: MWXluFSsE1ThqLYi
+      type: damage
+      sort: 0
+      activation:
+        type: action
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: true
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: mi
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      damage:
+        critical:
+          allow: false
+          bonus: ''
+        parts:
+          - number: 20
+            denomination: 6
+            bonus: ''
+            types:
+              - fire
+              - acid
+              - thunder
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+      name: ''
+      img: ''
+  properties:
+    - vocal
+    - somatic
+    - material
+    - concentration
 effects: []
 sort: 0
 ownership:

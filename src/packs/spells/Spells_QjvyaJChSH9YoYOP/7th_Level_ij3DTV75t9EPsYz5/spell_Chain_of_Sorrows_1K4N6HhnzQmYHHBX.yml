@@ -5,7 +5,19 @@ _id: 1K4N6HhnzQmYHHBX
 img: systems/dnd5e/icons/svg/items/spell.svg
 system:
   description:
-    value: ''
+    value: >-
+      <p>When you cast this spell, if you are not a fiend you take [[/damage
+      7d12 psychic]] damage that cannot be mitigated in any way and your hit
+      point maximum is reduced by an equal amount.</p><p>You infect a creature
+      you can see within range with infectious sorrow. The target must make a
+      Charisma saving throw. On a failed save, the target takes [[/damage 4d10
+      psychic]] damage and is cursed. On a successful save, the target takes
+      half as much psychic damage and is not cursed.</p><p>While cursed by this
+      spell, a creature has disadvantage on all Charisma checks and the next
+      time it touches a creature that is not hostile to it, that creature is
+      affected as though they were the original target of this
+      spell.</p><p>Creatures that cannot be charmed are immune to this
+      spell.</p>
     chat: ''
   source:
     book: Map Perilous
@@ -15,20 +27,26 @@ system:
     rules: '2014'
     revision: 1
   activation:
-    type: ''
+    type: action
     condition: ''
     value: null
   duration:
     value: ''
-    units: ''
+    units: inst
   target:
     affects:
       choice: false
+      count: '1'
+      type: creature
+      special: ''
     template:
       units: ''
       contiguous: false
+      type: ''
   range:
-    units: ''
+    value: '60'
+    units: ft
+    special: ''
   uses:
     max: ''
     spent: 0
@@ -36,7 +54,7 @@ system:
   level: 7
   school: con
   materials:
-    value: ''
+    value: an object that once held sentimental value but was abandoned
     consumed: false
     cost: 0
     supply: 0
@@ -44,8 +62,67 @@ system:
     mode: prepared
     prepared: false
   identifier: chain-of-sorrows
-  activities: {}
-  properties: []
+  activities:
+    s8IkmIpmEtYZfJuE:
+      _id: s8IkmIpmEtYZfJuE
+      type: save
+      sort: 0
+      activation:
+        type: action
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: true
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      save:
+        ability:
+          - cha
+        dc:
+          calculation: spellcasting
+          formula: ''
+      damage:
+        onSave: half
+        parts:
+          - number: 4
+            denomination: 10
+            bonus: ''
+            types:
+              - psychic
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+      name: ''
+      img: ''
+  properties:
+    - vocal
+    - somatic
+    - material
 effects: []
 sort: 0
 ownership:

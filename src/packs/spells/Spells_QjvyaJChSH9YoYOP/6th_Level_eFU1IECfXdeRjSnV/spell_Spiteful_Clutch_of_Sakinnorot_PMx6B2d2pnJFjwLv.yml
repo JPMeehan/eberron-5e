@@ -5,7 +5,20 @@ _id: PMx6B2d2pnJFjwLv
 img: systems/dnd5e/icons/svg/items/spell.svg
 system:
   description:
-    value: ''
+    value: >-
+      <p>When you cast this spell, if you are not a fiend you take [[/damage
+      6d12 necrotic]] damage that cannot be mitigated in any way and your hit
+      point maximum is reduced by an equal amount.</p><p>Channeling an abiding
+      hatred, you reach out and snuff the heartbeat of a humanoid, beast, or
+      giant you can see within range. The target must make a Constitution saving
+      throw. On a failed save, the target is stunned as it feels its heart begin
+      to seize. On a successful save, the creature isn't affected.</p><p>A
+      creature stunned by this spell must make another Constitution saving throw
+      at the end of each of its turns. If it successfully saves against this
+      spell three times, it takes [[/damage 5d10 necrotic]] damage and the spell
+      ends. If it fails its save three times, it instantly dies. The successes
+      and failures don't need to be consecutive; keep track of both until the
+      target collects three of a kind.</p>
     chat: ''
   source:
     book: Map Perilous
@@ -15,20 +28,26 @@ system:
     rules: '2014'
     revision: 1
   activation:
-    type: ''
+    type: action
     condition: ''
     value: null
   duration:
-    value: ''
-    units: ''
+    value: '1'
+    units: minute
   target:
     affects:
       choice: false
+      count: '1'
+      type: creature
+      special: Humanoid, beast, or giant
     template:
       units: ''
       contiguous: false
+      type: ''
   range:
-    units: ''
+    value: '30'
+    units: ft
+    special: ''
   uses:
     max: ''
     spent: 0
@@ -44,8 +63,67 @@ system:
     mode: prepared
     prepared: false
   identifier: spiteful-clutch-of-sakinnorot
-  activities: {}
-  properties: []
+  activities:
+    KSKWS3e5qZYoGESR:
+      _id: KSKWS3e5qZYoGESR
+      type: save
+      sort: 0
+      activation:
+        type: action
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: true
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      save:
+        ability:
+          - con
+        dc:
+          calculation: spellcasting
+          formula: ''
+      damage:
+        onSave: none
+        parts:
+          - number: 5
+            denomination: 10
+            bonus: ''
+            types:
+              - necrotic
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+      name: ''
+      img: ''
+  properties:
+    - vocal
+    - somatic
+    - concentration
 effects: []
 sort: 0
 ownership:
