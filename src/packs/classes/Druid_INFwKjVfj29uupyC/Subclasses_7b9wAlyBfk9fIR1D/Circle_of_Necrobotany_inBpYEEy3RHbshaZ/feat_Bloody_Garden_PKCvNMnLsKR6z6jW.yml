@@ -1,0 +1,112 @@
+folder: inBpYEEy3RHbshaZ
+name: Bloody Garden
+type: feat
+_id: PKCvNMnLsKR6z6jW
+img: icons/magic/nature/root-vine-thorned-fire-purple.webp
+system:
+  activities:
+    JhvhuEDDElJAdw6P:
+      _id: JhvhuEDDElJAdw6P
+      type: save
+      sort: 0
+      activation:
+        type: action
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: false
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      damage:
+        onSave: half
+        parts:
+          - custom:
+              enabled: false
+              formula: ''
+            number: 2
+            denomination: 6
+            bonus: ''
+            types:
+              - piercing
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+      save:
+        ability:
+          - str
+        dc:
+          calculation: spellcasting
+          formula: ''
+      name: ''
+      img: ''
+  uses:
+    spent: 0
+    recovery: []
+    max: ''
+  description:
+    value: >-
+      <p>You can perform an 8-hour ritual to designate an area as your Bloody
+      Garden (initially 30-foot radius sphere, +5 feet per level). The area
+      turns bright light into dim light, blocks sunlight, and is difficult
+      terrain for other creatures. Entering or starting a turn there requires a
+      Strength saving throw or take 2d6 Bludgeoning/Piercing damage and be
+      Restrained (taking 2d6 Necrotic damage at the start of each restrained
+      turn).</p>
+    chat: ''
+  identifier: bloody-garden
+  source:
+    revision: 1
+    rules: '2024'
+    book: DGBoV
+    page: ''
+    custom: ''
+    license: ''
+  advancement: []
+  crewed: false
+  enchant: {}
+  prerequisites:
+    repeatable: false
+    level: null
+  properties: []
+  requirements: ''
+  type:
+    value: class
+    subtype: ''
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '14.371'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: 1766491200000
+  modifiedTime: null
+  lastModifiedBy: null
+_key: '!items!PKCvNMnLsKR6z6jW'

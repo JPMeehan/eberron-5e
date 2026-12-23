@@ -2,7 +2,7 @@ folder: inBpYEEy3RHbshaZ
 name: Circle of Necrobotany
 type: subclass
 _id: WOCPoNutRLHyFeDO
-img: systems/dnd5e/icons/svg/items/subclass.svg
+img: icons/magic/nature/root-vine-thorned-fire-purple.webp
 system:
   description:
     value: >-
@@ -22,7 +22,155 @@ system:
     page: ''
     custom: ''
     license: ''
-  advancement: []
+  advancement:
+    - _id: cudCpBUUSclWxCU3
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.eberron-5e.classes.Item.QWSuHXqWfsETjfF2
+            optional: false
+          - uuid: Compendium.eberron-5e.classes.Item.PKCvNMnLsKR6z6jW
+            optional: false
+          - uuid: Compendium.eberron-5e.classes.Item.4Bj1uI5MtGlvGdHC
+            optional: false
+        optional: false
+        spell: null
+      value: {}
+      level: 2
+      title: ''
+      icon: null
+    - _id: f9bGXihHjlWV1g4N
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.eberron-5e.spells.Item.nJPDzJzwtzkwVgRQ
+            optional: false
+          - uuid: Compendium.eberron-5e.spells.Item.Fye8CYHy4SJ337w5
+            optional: false
+          - uuid: Compendium.eberron-5e.spells.Item.SOd3mVD43IJbWh2s
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: always
+          uses:
+            max: ''
+            per: ''
+            requireSlot: false
+      value: {}
+      level: 2
+      title: Circle Spells (2nd)
+      icon: null
+    - _id: xUNynUyX0mvuDZ7u
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.eberron-5e.spells.Item.noVE2mrkPJDEQWYL
+            optional: false
+          - uuid: Compendium.eberron-5e.spells.Item.8W1Abw4boRVqFCaq
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: always
+          uses:
+            max: ''
+            per: ''
+            requireSlot: false
+      value: {}
+      level: 3
+      title: Circle Spells (3rd)
+      icon: null
+    - _id: 1IwQ85DQBSOTtGXT
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.eberron-5e.spells.Item.4dfdEDCOwrZxJj1H
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: always
+          uses:
+            max: ''
+            per: ''
+            requireSlot: false
+      value: {}
+      level: 5
+      title: Circle Spells (5th)
+      icon: null
+    - _id: MOaim7wmZLxbsDng
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.eberron-5e.classes.Item.JLp8GE7ZmgcPM6Ci
+            optional: false
+        optional: false
+        spell: null
+      value: {}
+      level: 6
+      title: ''
+      icon: null
+    - _id: LIJbyYDErX3YDrOr
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.eberron-5e.spells.Item.bL4usc8EsjLeGONj
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: always
+          uses:
+            max: ''
+            per: ''
+            requireSlot: false
+      value: {}
+      level: 7
+      title: Circle Spells (7th)
+      icon: null
+    - _id: cghqIVfFjfGBGimo
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.eberron-5e.spells.Item.sjuFfycLtr7fr9WM
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: always
+          uses:
+            max: ''
+            per: ''
+            requireSlot: false
+      value: {}
+      level: 9
+      title: Circle Spells (9th)
+      icon: null
+    - _id: YclFb0gyhnDDLoZi
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.eberron-5e.classes.Item.m6LhsyRy1RYvOZd2
+            optional: false
+        optional: false
+        spell: null
+      value: {}
+      level: 10
+      title: ''
+      icon: null
+    - _id: tLIOxlhICibNfEuw
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.eberron-5e.classes.Item.5QtQoIafSw6ohhPx
+            optional: false
+        optional: false
+        spell: null
+      value: {}
+      level: 14
+      title: ''
+      icon: null
   classIdentifier: druid
   spellcasting:
     progression: none
@@ -38,10 +186,10 @@ _stats:
   compendiumSource: null
   duplicateSource: null
   exportSource: null
-  coreVersion: '13.344'
+  coreVersion: '14.371'
   systemId: dnd5e
-  systemVersion: 5.0.3
-  createdTime: 1748800935979
+  systemVersion: 6.0.6
+  createdTime: 1766491200000
   modifiedTime: null
   lastModifiedBy: null
 _key: '!items!WOCPoNutRLHyFeDO'

@@ -2,7 +2,7 @@ folder: W3URpIESqTXjpTTR
 name: Oath of the Seeker
 type: subclass
 _id: M1ZICQZ1udcgKj5B
-img: systems/dnd5e/icons/svg/items/subclass.svg
+img: icons/magic/holy/prayer-hands-glowing-yellow.webp
 system:
   description:
     value: >-
@@ -41,7 +41,131 @@ system:
     page: ''
     custom: ''
     license: ''
-  advancement: []
+  advancement:
+    - _id: WMyUCJVnuxMH6xcO
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.eberron-5e.classes.Item.Hr0PSvyTOUORl64y
+            optional: false
+          - uuid: Compendium.eberron-5e.classes.Item.CeWfGWu6DQWY9SJa
+            optional: false
+          - uuid: Compendium.eberron-5e.classes.Item.rFjAkcAjCe5B4B7m
+            optional: false
+        optional: false
+        spell: null
+      value: {}
+      level: 3
+      title: ''
+      icon: null
+    - _id: ZPLIsm25eJ6NyX7C
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.eberron-5e.spells.Item.HkXlSK4Wl6P6lDVq
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: always
+          uses:
+            max: ''
+            per: ''
+            requireSlot: false
+      value: {}
+      level: 3
+      title: Oath Spells (Death Knell)
+      icon: null
+    - _id: ROwYMXjXu4sK5BYB
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.eberron-5e.spells.Item.noVE2mrkPJDEQWYL
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: always
+          uses:
+            max: ''
+            per: ''
+            requireSlot: false
+      value: {}
+      level: 5
+      title: Oath Spells (Boneshaker)
+      icon: null
+    - _id: 4mAe0Dsc4V4H2gjI
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.eberron-5e.classes.Item.6MNeYbgdDh0kgmcH
+            optional: false
+        optional: false
+        spell: null
+      value: {}
+      level: 7
+      title: ''
+      icon: null
+    - _id: JmWItyhWqGx4ITWB
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.eberron-5e.spells.Item.fKwZxGI5K22Hcjcv
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: always
+          uses:
+            max: ''
+            per: ''
+            requireSlot: false
+      value: {}
+      level: 9
+      title: Oath Spells (Grasping Dead)
+      icon: null
+    - _id: ZHpLjGHnYb8XpKgP
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.eberron-5e.classes.Item.QFyvkjeuqYzlkcUU
+            optional: false
+        optional: false
+        spell: null
+      value: {}
+      level: 15
+      title: ''
+      icon: null
+    - _id: dfm98NCDFjzTeZcx
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.eberron-5e.spells.Item.sjuFfycLtr7fr9WM
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: always
+          uses:
+            max: ''
+            per: ''
+            requireSlot: false
+      value: {}
+      level: 17
+      title: Oath Spells (Exsanguinate)
+      icon: null
+    - _id: mmtXFf0gQCDZgKZc
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.eberron-5e.classes.Item.QfWtXiIpPzKHAKRc
+            optional: false
+        optional: false
+        spell: null
+      value: {}
+      level: 20
+      title: ''
+      icon: null
   classIdentifier: paladin
   spellcasting:
     progression: none
@@ -57,10 +181,10 @@ _stats:
   compendiumSource: null
   duplicateSource: null
   exportSource: null
-  coreVersion: '13.344'
+  coreVersion: '14.371'
   systemId: dnd5e
-  systemVersion: 5.0.3
-  createdTime: 1748801008172
+  systemVersion: 6.0.6
+  createdTime: 1766491200000
   modifiedTime: null
   lastModifiedBy: null
 _key: '!items!M1ZICQZ1udcgKj5B'

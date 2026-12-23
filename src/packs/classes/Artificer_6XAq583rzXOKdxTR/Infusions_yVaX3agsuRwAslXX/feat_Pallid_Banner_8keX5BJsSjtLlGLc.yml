@@ -2,15 +2,74 @@ folder: yVaX3agsuRwAslXX
 name: Pallid Banner
 type: feat
 _id: 8keX5BJsSjtLlGLc
-img: systems/dnd5e/icons/svg/items/feature.svg
+img: icons/sundries/flags/banner-standard-blue.webp
 system:
-  activities: {}
+  activities:
+    U5PkDW4GMDJ9GwmP:
+      _id: U5PkDW4GMDJ9GwmP
+      type: save
+      sort: 0
+      activation:
+        type: action
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: false
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      damage:
+        onSave: none
+        parts: []
+      save:
+        ability:
+          - wis
+        dc:
+          calculation: spellcasting
+          formula: ''
+      name: ''
+      img: ''
   uses:
     spent: 0
-    recovery: []
-    max: ''
+    recovery:
+      - period: lr
+        type: recoverAll
+    max: '@prof'
   description:
-    value: ''
+    value: >-
+      <p><em>Prerequisite: 6th level artificer<br>Item: A flag or emblem
+      (requires attunement)</em></p>
+
+      <p>This standard has a number of charges equal to your proficiency bonus.
+      A creature can use an action to raise this standard and use a charge to
+      choose up to six undead within 120 feet of them, calling a single-word
+      command that can be completed in one minute or less. The CR of undead that
+      can be affected by this item is dependent on your level at the time of
+      infusion (5th: 1/2 or lower; 8th: 1 or lower; 11th: 2 or lower; 14th: 3 or
+      lower; 17th: 4 or lower). Affected undead must each make a Wisdom saving
+      throw against your artificer spell save DC. On a failure, the undead
+      follow the command to the best of their ability. The banner regains all
+      charges at dusk.</p>
     chat: ''
   identifier: pallid-banner
   source:
@@ -40,10 +99,10 @@ _stats:
   compendiumSource: null
   duplicateSource: null
   exportSource: null
-  coreVersion: '13.344'
+  coreVersion: '14.371'
   systemId: dnd5e
-  systemVersion: 5.0.3
-  createdTime: 1748408996780
+  systemVersion: 6.0.6
+  createdTime: 1766491200000
   modifiedTime: null
   lastModifiedBy: null
 _key: '!items!8keX5BJsSjtLlGLc'

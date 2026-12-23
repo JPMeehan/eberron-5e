@@ -2,7 +2,7 @@ folder: TM8G8G7R8fSJT32T
 name: Thief of Life
 type: subclass
 _id: asI0CyftulQNKBUG
-img: systems/dnd5e/icons/svg/items/subclass.svg
+img: icons/skills/melee/strike-dagger-blood-red.webp
 system:
   description:
     value: >-
@@ -25,7 +25,57 @@ system:
     page: ''
     custom: ''
     license: ''
-  advancement: []
+  advancement:
+    - _id: FkUr8O3XnhVdHScM
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.eberron-5e.classes.Item.Q59HUMwk5aqmvGrQ
+            optional: false
+          - uuid: Compendium.eberron-5e.classes.Item.VLxz0FMPLoaIQfOA
+            optional: false
+        optional: false
+        spell: null
+      value: {}
+      level: 3
+      title: ''
+      icon: null
+    - _id: 0Z6DJwXGtZ3534iR
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.eberron-5e.classes.Item.E1ByM3mzmhmQBPXb
+            optional: false
+        optional: false
+        spell: null
+      value: {}
+      level: 9
+      title: ''
+      icon: null
+    - _id: q0Xv5sjnfLwEnwxA
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.eberron-5e.classes.Item.FiuGpdL2QwcB70h2
+            optional: false
+        optional: false
+        spell: null
+      value: {}
+      level: 13
+      title: ''
+      icon: null
+    - _id: wiiGZeAkyjTBrqjJ
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.eberron-5e.classes.Item.eelFmyA5lweO6Y3f
+            optional: false
+        optional: false
+        spell: null
+      value: {}
+      level: 17
+      title: ''
+      icon: null
   classIdentifier: rogue
   spellcasting:
     progression: none
@@ -41,10 +91,10 @@ _stats:
   compendiumSource: null
   duplicateSource: null
   exportSource: null
-  coreVersion: '13.344'
+  coreVersion: '14.371'
   systemId: dnd5e
-  systemVersion: 5.0.3
-  createdTime: 1748801353674
+  systemVersion: 6.0.6
+  createdTime: 1766491200000
   modifiedTime: null
   lastModifiedBy: null
 _key: '!items!asI0CyftulQNKBUG'

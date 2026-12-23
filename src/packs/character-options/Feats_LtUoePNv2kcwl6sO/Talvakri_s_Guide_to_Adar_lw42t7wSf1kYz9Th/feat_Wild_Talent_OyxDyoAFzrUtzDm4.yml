@@ -1,0 +1,116 @@
+folder: lw42t7wSf1kYz9Th
+name: Wild Talent
+type: feat
+_id: OyxDyoAFzrUtzDm4
+img: icons/magic/control/debuff-energy-hold-teal-blue.webp
+system:
+  activities:
+    TctFfeFZF36popwI:
+      _id: TctFfeFZF36popwI
+      type: utility
+      sort: 0
+      activation:
+        type: action
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: false
+        targets:
+          - type: itemUses
+            value: '1'
+            target: ''
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      roll:
+        prompt: false
+        visible: false
+        formula: ''
+        name: ''
+      name: ''
+      img: ''
+  uses:
+    spent: 0
+    recovery:
+      - period: lr
+        type: recoverAll
+    max: '1'
+  description:
+    value: >-
+      <p>Your natural psionic talent awakens:</p>
+
+      <ul>
+
+      <li>You learn the <em>mage hand</em> and <em>message</em> cantrips and the
+      <em>dissonant whispers</em> spell. Intelligence, Wisdom, or Charisma is
+      your spellcasting ability for these spells (chosen when you select this
+      feat).</li>
+
+      <li>When you cast spells you learn from this feat, they require no spell
+      components.</li>
+
+      <li>When you cast <em>mage hand</em>, the hand is invisible.</li>
+
+      <li>When you cast <em>message</em>, you do not need to point toward the
+      spell's target, and the whisper and response are spoken and heard
+      telepathically (you and the target must still share a language).</li>
+
+      <li>You can cast <em>dissonant whispers</em> without a spell slot once per
+      long rest, and you can also cast it using any spell slots you have.</li>
+
+      </ul>
+    chat: ''
+  identifier: wild-talent
+  source:
+    revision: 1
+    rules: '2014'
+    book: TGtA
+    page: '92'
+    custom: ''
+    license: DMsGuild CCA
+  advancement: []
+  crewed: false
+  enchant: {}
+  prerequisites:
+    repeatable: false
+    level: 1
+  properties: []
+  requirements: ''
+  type:
+    value: feat
+    subtype: origin
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '14.371'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: 1766491200000
+  modifiedTime: null
+  lastModifiedBy: null
+_key: '!items!OyxDyoAFzrUtzDm4'

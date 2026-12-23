@@ -1,0 +1,93 @@
+folder: TM8G8G7R8fSJT32T
+name: Steal Vitality
+type: feat
+_id: E1ByM3mzmhmQBPXb
+img: icons/skills/wounds/blood-spurt-spray-red.webp
+system:
+  activities:
+    xxoRGm7lCjzBpZpO:
+      _id: xxoRGm7lCjzBpZpO
+      type: utility
+      sort: 0
+      activation:
+        type: reaction
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: false
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      roll:
+        prompt: false
+        visible: false
+        formula: ''
+        name: ''
+      name: ''
+      img: ''
+  uses:
+    spent: 0
+    recovery: []
+    max: ''
+  description:
+    value: >-
+      <p>As a reaction when you reduce a Small or larger creature to 0 HP with
+      Sneak Attack, instantly kill it and regain HP equal to its Hit Dice (plus
+      Borrow Vigor temp HP). You also lose that many levels of exhaustion and
+      are immune to exhaustion while you have Borrow Vigor temp HP.</p>
+    chat: ''
+  identifier: steal-vitality
+  source:
+    revision: 1
+    rules: '2024'
+    book: DGBoV
+    page: ''
+    custom: ''
+    license: ''
+  advancement: []
+  crewed: false
+  enchant: {}
+  prerequisites:
+    repeatable: false
+    level: null
+  properties: []
+  requirements: ''
+  type:
+    value: class
+    subtype: ''
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '14.371'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: 1766491200000
+  modifiedTime: null
+  lastModifiedBy: null
+_key: '!items!E1ByM3mzmhmQBPXb'

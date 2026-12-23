@@ -1,8 +1,8 @@
 folder: eEPckpFzL7I8KS7n
-name: Martydom Domain
+name: Martyrdom Domain
 type: subclass
 _id: sdCyZuNu5YjHZHXt
-img: systems/dnd5e/icons/svg/items/subclass.svg
+img: icons/magic/holy/barrier-shield-winged-blue.webp
 system:
   description:
     value: >-
@@ -11,7 +11,7 @@ system:
       their community as a whole. They understand that a stronger community will
       give back to them as they have done for others.</p>
     chat: ''
-  identifier: martydom-domain
+  identifier: martyrdom-domain
   source:
     revision: 1
     rules: '2024'
@@ -19,7 +19,139 @@ system:
     page: ''
     custom: ''
     license: ''
-  advancement: []
+  advancement:
+    - _id: bTCy5emxhKylVq97
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.eberron-5e.classes.Item.UDmpdFh8KamD8DB2
+            optional: false
+        optional: false
+        spell: null
+      value: {}
+      level: 1
+      title: ''
+      icon: null
+    - _id: wOsgnQtg7bAxuQtc
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.eberron-5e.spells.Item.SOd3mVD43IJbWh2s
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: always
+          uses:
+            max: ''
+            per: ''
+            requireSlot: false
+      value: {}
+      level: 1
+      title: Domain Spells (Flense)
+      icon: null
+    - _id: oi3S03WHy4DfuApE
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.eberron-5e.classes.Item.YtbaQPgDqFvABNyY
+            optional: false
+        optional: false
+        spell: null
+      value: {}
+      level: 2
+      title: ''
+      icon: null
+    - _id: UiJ3cXEyuv5XDTgs
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.eberron-5e.spells.Item.pX0yTUY44rBMbKzg
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: always
+          uses:
+            max: ''
+            per: ''
+            requireSlot: false
+      value: {}
+      level: 3
+      title: Domain Spells (Bone Spray)
+      icon: null
+    - _id: Mfl5U1kxt2dAI1EL
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.eberron-5e.spells.Item.fKwZxGI5K22Hcjcv
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: always
+          uses:
+            max: ''
+            per: ''
+            requireSlot: false
+      value: {}
+      level: 5
+      title: Domain Spells (Grasping Dead)
+      icon: null
+    - _id: o0xEo9Fq91nTaCRC
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.eberron-5e.classes.Item.s1LX9JJ0aBiv470t
+            optional: false
+        optional: false
+        spell: null
+      value: {}
+      level: 6
+      title: ''
+      icon: null
+    - _id: 5DVO7RvD7pCh4Yqz
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.eberron-5e.classes.Item.1taV3x051uIKCfAx
+            optional: false
+        optional: false
+        spell: null
+      value: {}
+      level: 8
+      title: ''
+      icon: null
+    - _id: 4wRmRkEC1ZDD4lsZ
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.eberron-5e.spells.Item.sjuFfycLtr7fr9WM
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: always
+          uses:
+            max: ''
+            per: ''
+            requireSlot: false
+      value: {}
+      level: 9
+      title: Domain Spells (Exsanguinate)
+      icon: null
+    - _id: jWF3TyVcuOq8yfq9
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.eberron-5e.classes.Item.FDH1uhrO9fH23SlA
+            optional: false
+        optional: false
+        spell: null
+      value: {}
+      level: 17
+      title: ''
+      icon: null
   classIdentifier: cleric
   spellcasting:
     progression: none
@@ -35,10 +167,10 @@ _stats:
   compendiumSource: null
   duplicateSource: null
   exportSource: null
-  coreVersion: '13.344'
+  coreVersion: '14.371'
   systemId: dnd5e
-  systemVersion: 5.0.3
-  createdTime: 1748800707528
+  systemVersion: 6.0.6
+  createdTime: 1766491200000
   modifiedTime: null
   lastModifiedBy: null
 _key: '!items!sdCyZuNu5YjHZHXt'
