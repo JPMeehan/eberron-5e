@@ -1,0 +1,506 @@
+_id: WFodCPOoLt0GcfIV
+name: Sorrowsworn Spirit
+type: npc
+folder: eQQFLZJyRW5zFTfX
+img: icons/magic/unholy/hand-light-pink.webp
+system:
+  abilities:
+    str:
+      value: 16
+      proficient: 0
+      max: null
+      bonuses:
+        check: ''
+        save: ''
+    dex:
+      value: 14
+      proficient: 0
+      max: null
+      bonuses:
+        check: ''
+        save: ''
+    con:
+      value: 16
+      proficient: 0
+      max: null
+      bonuses:
+        check: ''
+        save: ''
+    int:
+      value: 8
+      proficient: 0
+      max: null
+      bonuses:
+        check: ''
+        save: ''
+    wis:
+      value: 12
+      proficient: 0
+      max: null
+      bonuses:
+        check: ''
+        save: ''
+    cha:
+      value: 8
+      proficient: 0
+      max: null
+      bonuses:
+        check: ''
+        save: ''
+  attributes:
+    ac:
+      flat: 11
+      calc: flat
+      formula: ''
+    hp:
+      value: 40
+      max: 40
+      temp: 0
+      tempmax: 0
+      formula: ''
+    init:
+      ability: ''
+      bonus: ''
+      roll:
+        min: null
+        max: null
+        mode: 0
+    movement:
+      burrow: 0
+      climb: 0
+      fly: 0
+      swim: 0
+      walk: 30
+      units: null
+      hover: false
+    attunement:
+      max: 3
+    senses:
+      darkvision: 60
+      blindsight: null
+      tremorsense: null
+      truesight: null
+      units: null
+      special: ''
+    spellcasting: ''
+    exhaustion: 0
+    concentration:
+      ability: ''
+      roll:
+        min: null
+        max: null
+        mode: 0
+      bonuses:
+        save: ''
+      limit: 1
+    hd:
+      spent: 0
+    death:
+      ability: ''
+      roll:
+        min: null
+        max: null
+        mode: 0
+      success: 0
+      failure: 0
+  details:
+    biography:
+      value: >-
+        <p>Summoned by <em>Summon Sorrowsworn</em>. Understands the languages
+        you speak.</p>
+      public: ''
+    alignment: Unaligned
+    race: null
+    type:
+      value: monstrosity
+      subtype: ''
+      swarm: ''
+      custom: ''
+    environment: ''
+    cr: null
+    spellLevel: 0
+    ideal: ''
+    bond: ''
+  traits:
+    size: med
+    di:
+      value: []
+      custom: ''
+      bypasses: []
+    dr:
+      value:
+        - psychic
+      custom: ''
+      bypasses: []
+    dv:
+      value: []
+      custom: ''
+      bypasses: []
+    ci:
+      value:
+        - charmed
+        - frightened
+      custom: ''
+    languages:
+      value:
+        - deep
+      custom: ''
+  source:
+    revision: 1
+    rules: '2024'
+    book: LGtS
+    page: ''
+    custom: ''
+    license: DMsGuild CCA
+prototypeToken:
+  name: Sorrowsworn Spirit
+  displayName: 20
+  actorLink: false
+  width: 1
+  height: 1
+  texture:
+    src: icons/magic/unholy/hand-light-pink.webp
+    anchorX: 0.5
+    anchorY: 0.5
+    fit: contain
+    scaleX: 1
+    scaleY: 1
+    tint: '#ffffff'
+    alphaThreshold: 0.75
+  lockRotation: false
+  rotation: 0
+  alpha: 1
+  disposition: 1
+  displayBars: 20
+  bar1:
+    attribute: attributes.hp
+  bar2:
+    attribute: null
+items:
+  - _id: kZQ1fwyWTOJ5HDhv
+    name: Ravenous Bloodlust (Angry Only)
+    type: feat
+    img: icons/creatures/abilities/bear-roar-bite-brown.webp
+    system:
+      description:
+        value: >-
+          <p>The spirit has advantage on melee attack rolls against any creature
+          that doesn't have all its hit points.</p>
+        chat: ''
+      source:
+        book: ''
+        page: ''
+        custom: ''
+        license: ''
+        rules: '2024'
+        revision: 1
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      type:
+        value: monster
+        subtype: ''
+      prerequisites:
+        level: null
+      properties: []
+      activities: {}
+    effects: []
+    folder: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '14.371'
+      systemId: dnd5e
+      systemVersion: 6.0.6
+      createdTime: 1766491200000
+      modifiedTime: null
+      lastModifiedBy: null
+    _key: '!actors.items!WFodCPOoLt0GcfIV.kZQ1fwyWTOJ5HDhv'
+  - _id: tlbWgXqTHwwafKqd
+    name: Sorrowful Embrace (Lonely Only)
+    type: feat
+    img: icons/magic/unholy/hand-claw-glow-orange.webp
+    system:
+      description:
+        value: >-
+          <p>When the spirit hits a creature with its Claw attack, it can
+          grapple the target (escape DC equal to your spell save DC). Until this
+          grapple ends, the target takes 1d6 psychic damage at the start of each
+          of its turns.</p>
+        chat: ''
+      source:
+        book: ''
+        page: ''
+        custom: ''
+        license: ''
+        rules: '2024'
+        revision: 1
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      type:
+        value: monster
+        subtype: ''
+      prerequisites:
+        level: null
+      properties: []
+      activities: {}
+    effects: []
+    folder: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '14.371'
+      systemId: dnd5e
+      systemVersion: 6.0.6
+      createdTime: 1766491200000
+      modifiedTime: null
+      lastModifiedBy: null
+    _key: '!actors.items!WFodCPOoLt0GcfIV.tlbWgXqTHwwafKqd'
+  - _id: GBEIAfodiyjqDqse
+    name: Suffering's Touch (Lost Only)
+    type: feat
+    img: icons/magic/control/fear-fright-monster-grin-red-orange.webp
+    system:
+      description:
+        value: >-
+          <p>The spirit's Claw attack deals an extra 1d6 psychic damage on a
+          hit, and the target can't take reactions until the start of the
+          spirit's next turn.</p>
+        chat: ''
+      source:
+        book: ''
+        page: ''
+        custom: ''
+        license: ''
+        rules: '2024'
+        revision: 1
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      type:
+        value: monster
+        subtype: ''
+      prerequisites:
+        level: null
+      properties: []
+      activities: {}
+    effects: []
+    folder: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '14.371'
+      systemId: dnd5e
+      systemVersion: 6.0.6
+      createdTime: 1766491200000
+      modifiedTime: null
+      lastModifiedBy: null
+    _key: '!actors.items!WFodCPOoLt0GcfIV.GBEIAfodiyjqDqse'
+  - _id: Ndr3Jh1wJiMSbcwR
+    name: Multiattack
+    type: feat
+    img: icons/skills/melee/swords-triple-orange.webp
+    system:
+      description:
+        value: >-
+          <p>The spirit makes a number of attacks equal to half this spell's
+          level (rounded down).</p>
+        chat: ''
+      source:
+        book: ''
+        page: ''
+        custom: ''
+        license: ''
+        rules: '2024'
+        revision: 1
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      type:
+        value: monster
+        subtype: ''
+      prerequisites:
+        level: null
+      properties: []
+      activities: {}
+    effects: []
+    folder: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '14.371'
+      systemId: dnd5e
+      systemVersion: 6.0.6
+      createdTime: 1766491200000
+      modifiedTime: null
+      lastModifiedBy: null
+    _key: '!actors.items!WFodCPOoLt0GcfIV.Ndr3Jh1wJiMSbcwR'
+  - _id: nSleoPBwSnqaD9oq
+    name: Claw
+    type: weapon
+    img: icons/creatures/claws/claw-bear-paw-swipe-brown.webp
+    system:
+      description:
+        value: >-
+          <p><em>Melee Weapon Attack:</em> your spell attack modifier to hit,
+          reach 5 ft., one target. <em>Hit:</em> 1d8 + 3 + the spell's level
+          Slashing damage.</p>
+        chat: ''
+      source:
+        book: ''
+        page: ''
+        custom: ''
+        license: ''
+        rules: '2024'
+        revision: 1
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      quantity: 1
+      weight:
+        value: 0
+        units: lb
+      price:
+        value: 0
+        denomination: gp
+      identified: true
+      type:
+        value: natural
+        baseItem: ''
+      properties: []
+      damage:
+        base:
+          number: 1
+          denomination: 8
+          bonus: '3'
+          types:
+            - slashing
+          custom:
+            enabled: false
+            formula: ''
+      range:
+        value: 5
+        long: null
+        units: self
+        reach: null
+      activities:
+        qnNF6Wd5TudPDfVt:
+          _id: qnNF6Wd5TudPDfVt
+          type: attack
+          sort: 0
+          activation:
+            type: action
+            override: false
+          consumption:
+            scaling:
+              allowed: false
+            spellSlot: true
+            targets: []
+          description:
+            chatFlavor: ''
+          duration:
+            units: inst
+            concentration: false
+            override: false
+          effects: []
+          range:
+            override: false
+          target:
+            template:
+              contiguous: false
+              units: ft
+            affects:
+              choice: false
+            override: false
+            prompt: true
+          uses:
+            spent: 0
+            recovery: []
+            max: ''
+          attack:
+            ability: ''
+            bonus: ''
+            critical:
+              threshold: null
+            flat: false
+            type:
+              value: melee
+              classification: weapon
+          damage:
+            critical:
+              bonus: ''
+            includeBase: true
+            parts:
+              - custom:
+                  enabled: false
+                  formula: ''
+                number: 1
+                denomination: 8
+                bonus: '3'
+                types:
+                  - slashing
+                scaling:
+                  mode: ''
+                  number: null
+                  formula: ''
+          name: ''
+          img: ''
+    effects: []
+    folder: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '14.371'
+      systemId: dnd5e
+      systemVersion: 6.0.6
+      createdTime: 1766491200000
+      modifiedTime: null
+      lastModifiedBy: null
+    _key: '!actors.items!WFodCPOoLt0GcfIV.nSleoPBwSnqaD9oq'
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '14.371'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: 1766491200000
+  modifiedTime: null
+  lastModifiedBy: null
+_key: '!actors!WFodCPOoLt0GcfIV'

@@ -4,7 +4,82 @@ type: spell
 _id: YmdbuUuL3BtpZWqd
 img: icons/magic/nature/root-vine-thorned-fire-purple.webp
 system:
-  activities: {}
+  activities:
+    XoAUyIRBt96lIxbf:
+      _id: XoAUyIRBt96lIxbf
+      type: summon
+      sort: 0
+      activation:
+        type: action
+        value: null
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        override: false
+      range:
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      bonuses:
+        ac: '@item.level'
+        hd: ''
+        hp: 10 * (@item.level - 3)
+        attackDamage: '@item.level'
+        saveDamage: ''
+        healing: ''
+      creatureSizes: []
+      creatureTypes: []
+      match:
+        attacks: true
+        proficiency: true
+        saves: true
+      profiles:
+        - _id: VXKeSbB1nQsozbq5
+          count: ''
+          name: Needle
+          uuid: Compendium.eberron-5e.bestiary.Actor.CFiPUYpJ3OPNNzBs
+          level:
+            min: null
+            max: null
+          types: []
+        - _id: QB9kf4Kv3r2xDCkc
+          count: ''
+          name: Twig
+          uuid: Compendium.eberron-5e.bestiary.Actor.CFiPUYpJ3OPNNzBs
+          level:
+            min: null
+            max: null
+          types: []
+        - _id: EEDuivMnBC1dLDmF
+          count: ''
+          name: Vine
+          uuid: Compendium.eberron-5e.bestiary.Actor.CFiPUYpJ3OPNNzBs
+          level:
+            min: null
+            max: null
+          types: []
+      summon:
+        prompt: true
+        mode: ''
+        identifier: ''
+      name: ''
+      img: ''
   uses:
     spent: 0
     recovery: []
@@ -23,7 +98,9 @@ system:
       you don't issue any, it takes the Dodge action and uses its move to avoid
       danger. </p><p><strong>At Higher Levels.</strong> When you cast this spell
       using a spell slot of 4th level or higher, use the higher level wherever
-      the spell's level appears in the stat block.</p>
+      the spell's level appears in the stat
+      block.</p><p>@Embed[Compendium.eberron-5e.bestiary.Actor.CFiPUYpJ3OPNNzBs
+      caption=false statblock]</p>
     chat: ''
   identifier: summon-blight
   source:
@@ -59,12 +136,14 @@ system:
     value: '90'
   school: con
   target:
-    template:
-      contiguous: false
-      units: ft
-      type: ''
     affects:
+      type: space
+      count: '1'
       choice: false
+      special: ''
+    template:
+      units: ''
+      contiguous: false
       type: ''
 effects: []
 sort: 0
@@ -75,10 +154,10 @@ _stats:
   compendiumSource: null
   duplicateSource: null
   exportSource: null
-  coreVersion: '13.350'
+  coreVersion: '14.371'
   systemId: dnd5e
-  systemVersion: 5.1.9
-  createdTime: 1748802734893
+  systemVersion: 6.0.6
+  createdTime: 1766491200000
   modifiedTime: null
   lastModifiedBy: null
 _key: '!items!YmdbuUuL3BtpZWqd'

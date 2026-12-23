@@ -2,10 +2,15 @@ folder: 49l7SKhm8hOdXNHz
 name: Invoke Magic
 type: spell
 _id: GT4v2UFqPWIPnMwF
-img: systems/dnd5e/icons/svg/items/spell.svg
+img: icons/magic/symbols/runes-star-pentagon-blue.webp
 system:
   description:
-    value: ''
+    value: >-
+      <p>You tap into a hidden pocket of magical energy that resists dead-magic
+      and antimagic effects. For 1 round (until the start of your next turn),
+      you can cast one spell of 4th level or lower—and use magic items—even
+      inside an <em>antimagic field</em> or dead-magic zone, after which the
+      effect fades.</p>
     chat: ''
   source:
     book: LGtS
@@ -15,20 +20,23 @@ system:
     rules: '2014'
     revision: 1
   activation:
-    type: ''
+    type: action
     condition: ''
-    value: null
+    value: 1
   duration:
-    value: ''
-    units: ''
+    value: '1'
+    units: round
   target:
+    template:
+      contiguous: false
+      units: ft
+      type: ''
     affects:
       choice: false
-    template:
-      units: ''
-      contiguous: false
+      type: self
   range:
-    units: ''
+    units: self
+    special: ''
   uses:
     max: ''
     spent: 0
@@ -36,7 +44,7 @@ system:
   level: 9
   school: evo
   materials:
-    value: ''
+    value: a nonmagical, fluorescent crystal
     consumed: false
     cost: 0
     supply: 0
@@ -44,8 +52,51 @@ system:
     mode: prepared
     prepared: false
   identifier: invoke-magic
-  activities: {}
-  properties: []
+  activities:
+    j8AVVVTaARHJP0Zu:
+      _id: j8AVVVTaARHJP0Zu
+      type: utility
+      sort: 0
+      activation:
+        type: action
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: true
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      roll:
+        prompt: false
+        visible: false
+        formula: ''
+        name: ''
+      name: ''
+      img: ''
+  properties:
+    - vocal
+    - somatic
+    - material
 effects: []
 sort: 0
 ownership:
@@ -54,11 +105,11 @@ flags: {}
 _stats:
   compendiumSource: null
   duplicateSource: null
-  coreVersion: '13.341'
+  exportSource: null
+  coreVersion: '14.371'
   systemId: dnd5e
-  systemVersion: 4.0.0
-  createdTime: 1726384669193
+  systemVersion: 6.0.6
+  createdTime: 1766491200000
   modifiedTime: null
   lastModifiedBy: null
-  exportSource: null
 _key: '!items!GT4v2UFqPWIPnMwF'

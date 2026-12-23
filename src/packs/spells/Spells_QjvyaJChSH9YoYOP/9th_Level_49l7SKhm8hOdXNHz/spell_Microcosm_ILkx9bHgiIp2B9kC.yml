@@ -2,10 +2,15 @@ folder: 49l7SKhm8hOdXNHz
 name: Microcosm
 type: spell
 _id: ILkx9bHgiIp2B9kC
-img: systems/dnd5e/icons/svg/items/spell.svg
+img: icons/magic/control/fear-fright-monster-purple-blue.webp
 system:
   description:
-    value: ''
+    value: >-
+      <p>You seal a creature's mind inside a self-contained sensory illusion of
+      your own making. The target must succeed on an Intelligence saving throw
+      or be pulled completely into an illusory microcosm, becoming incapacitated
+      and unaware of its surroundings in the real world until the spell is
+      dispelled or ended by a <em>wish</em> or <em>greater restoration</em>.</p>
     chat: ''
   source:
     book: TGtA
@@ -15,20 +20,25 @@ system:
     rules: '2014'
     revision: 1
   activation:
-    type: ''
+    type: action
     condition: ''
-    value: null
+    value: 1
   duration:
     value: ''
-    units: ''
+    units: inst
   target:
+    template:
+      contiguous: false
+      units: ft
+      type: ''
     affects:
       choice: false
-    template:
-      units: ''
-      contiguous: false
+      type: creature
+      count: '1'
   range:
-    units: ''
+    units: ft
+    value: '60'
+    special: ''
   uses:
     max: ''
     spent: 0
@@ -44,9 +54,90 @@ system:
     mode: prepared
     prepared: false
   identifier: microcosm
-  activities: {}
-  properties: []
-effects: []
+  activities:
+    x8LT42jA7MEIsc12:
+      _id: x8LT42jA7MEIsc12
+      type: save
+      sort: 0
+      activation:
+        type: action
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: true
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects:
+        - _id: vgWSEEDiZYIgDXSR
+          onSave: false
+      range:
+        units: self
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      damage:
+        onSave: none
+        parts: []
+      save:
+        ability:
+          - int
+        dc:
+          calculation: spellcasting
+          formula: ''
+      name: ''
+      img: ''
+  properties:
+    - vocal
+    - somatic
+effects:
+  - name: Trapped in Microcosm
+    img: icons/magic/control/fear-fright-monster-purple-blue.webp
+    origin: Compendium.eberron-5e.spells.Item.ILkx9bHgiIp2B9kC
+    _id: vgWSEEDiZYIgDXSR
+    type: base
+    system:
+      changes: []
+    disabled: false
+    duration:
+      value: null
+      units: seconds
+      expiry: null
+      expired: false
+    description: ''
+    tint: '#ffffff'
+    transfer: false
+    statuses:
+      - incapacitated
+      - unconscious
+    sort: 0
+    flags: {}
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '14.371'
+      systemId: dnd5e
+      systemVersion: 6.0.6
+      createdTime: 1766491200000
+      modifiedTime: null
+      lastModifiedBy: null
+    _key: '!items.effects!ILkx9bHgiIp2B9kC.vgWSEEDiZYIgDXSR'
 sort: 0
 ownership:
   default: 0
@@ -54,11 +145,11 @@ flags: {}
 _stats:
   compendiumSource: null
   duplicateSource: null
-  coreVersion: '13.341'
+  exportSource: null
+  coreVersion: '14.371'
   systemId: dnd5e
-  systemVersion: 4.0.0
-  createdTime: 1726384669347
+  systemVersion: 6.0.6
+  createdTime: 1766491200000
   modifiedTime: null
   lastModifiedBy: null
-  exportSource: null
 _key: '!items!ILkx9bHgiIp2B9kC'

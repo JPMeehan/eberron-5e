@@ -2,10 +2,16 @@ folder: eFU1IECfXdeRjSnV
 name: Psychic Reformation
 type: spell
 _id: 1OB2FWcIIQaFcTNK
-img: systems/dnd5e/icons/svg/items/spell.svg
+img: icons/magic/control/debuff-energy-hold-teal-blue.webp
 system:
   description:
-    value: ''
+    value: >-
+      <p>You reshape the memories, training, and latent psionic pathways of a
+      willing creature you touch. Over the course of the casting time, the
+      target can reassign a number of its skill proficiencies, tool
+      proficiencies, or known/prepared spells equal to your spellcasting ability
+      modifier, exchanging each for another valid option from its class,
+      background, or race.</p>
     chat: ''
   source:
     book: TGtA
@@ -15,20 +21,24 @@ system:
     rules: '2014'
     revision: 1
   activation:
-    type: ''
+    type: minute
     condition: ''
-    value: null
+    value: 10
   duration:
     value: ''
-    units: ''
+    units: inst
   target:
+    template:
+      contiguous: false
+      units: ft
+      type: ''
     affects:
       choice: false
-    template:
-      units: ''
-      contiguous: false
+      type: willing
+      count: '1'
   range:
-    units: ''
+    units: touch
+    special: ''
   uses:
     max: ''
     spent: 0
@@ -36,16 +46,59 @@ system:
   level: 6
   school: div
   materials:
-    value: ''
+    value: a psionic crystal or pearl worth 500+ gp
     consumed: false
-    cost: 0
+    cost: 500
     supply: 0
   preparation:
     mode: prepared
     prepared: false
   identifier: psychic-reformation
-  activities: {}
-  properties: []
+  activities:
+    8PdU9VXqNKs4ACVW:
+      _id: 8PdU9VXqNKs4ACVW
+      type: utility
+      sort: 0
+      activation:
+        type: minute
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: true
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      roll:
+        prompt: false
+        visible: false
+        formula: ''
+        name: ''
+      name: ''
+      img: ''
+  properties:
+    - vocal
+    - somatic
+    - material
 effects: []
 sort: 0
 ownership:
@@ -54,11 +107,11 @@ flags: {}
 _stats:
   compendiumSource: null
   duplicateSource: null
-  coreVersion: '13.341'
+  exportSource: null
+  coreVersion: '14.371'
   systemId: dnd5e
-  systemVersion: 4.0.0
-  createdTime: 1726384668746
+  systemVersion: 6.0.6
+  createdTime: 1766491200000
   modifiedTime: null
   lastModifiedBy: null
-  exportSource: null
 _key: '!items!1OB2FWcIIQaFcTNK'

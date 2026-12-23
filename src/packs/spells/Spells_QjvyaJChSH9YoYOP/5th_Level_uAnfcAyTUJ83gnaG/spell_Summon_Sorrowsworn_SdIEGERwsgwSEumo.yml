@@ -17,7 +17,9 @@ system:
       you don't issue any, it takes the Dodge action and uses its move to avoid
       danger. </p><p><em>At Higher Levels:</em> When you cast this spell using a
       spell slot of 6th level or higher, use the higher level wherever the
-      spell's level appears in the stat block.</p>
+      spell's level appears in the stat
+      block.</p><p>@Embed[Compendium.eberron-5e.bestiary.Actor.WFodCPOoLt0GcfIV
+      caption=false statblock]</p>
     chat: ''
   source:
     book: LGtS
@@ -35,15 +37,18 @@ system:
     units: hour
   target:
     affects:
+      type: space
+      count: '1'
       choice: false
-      type: ''
+      special: ''
     template:
       units: ''
       contiguous: false
       type: ''
   range:
-    units: touch
+    units: ft
     special: ''
+    value: '90'
   uses:
     max: ''
     spent: 0
@@ -59,7 +64,82 @@ system:
     mode: prepared
     prepared: false
   identifier: summon-sorrowsworn
-  activities: {}
+  activities:
+    puGUCbd3HJa9r0dP:
+      _id: puGUCbd3HJa9r0dP
+      type: summon
+      sort: 0
+      activation:
+        type: action
+        value: null
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        override: false
+      range:
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      bonuses:
+        ac: '@item.level'
+        hd: ''
+        hp: 10 * (@item.level - 5)
+        attackDamage: '@item.level'
+        saveDamage: ''
+        healing: ''
+      creatureSizes: []
+      creatureTypes: []
+      match:
+        attacks: true
+        proficiency: true
+        saves: true
+      profiles:
+        - _id: liMCKG03YRZbMbdM
+          count: ''
+          name: Angry
+          uuid: Compendium.eberron-5e.bestiary.Actor.WFodCPOoLt0GcfIV
+          level:
+            min: null
+            max: null
+          types: []
+        - _id: HqQxF7kivEdjRkhD
+          count: ''
+          name: Lonely
+          uuid: Compendium.eberron-5e.bestiary.Actor.WFodCPOoLt0GcfIV
+          level:
+            min: null
+            max: null
+          types: []
+        - _id: mvJIJTi8E17mWfuD
+          count: ''
+          name: Lost
+          uuid: Compendium.eberron-5e.bestiary.Actor.WFodCPOoLt0GcfIV
+          level:
+            min: null
+            max: null
+          types: []
+      summon:
+        prompt: true
+        mode: ''
+        identifier: ''
+      name: ''
+      img: ''
   properties:
     - vocal
     - somatic
@@ -72,11 +152,11 @@ flags: {}
 _stats:
   compendiumSource: null
   duplicateSource: null
-  coreVersion: '14.364'
+  exportSource: null
+  coreVersion: '14.371'
   systemId: dnd5e
-  systemVersion: 5.1.9
-  createdTime: 1726384669649
+  systemVersion: 6.0.6
+  createdTime: 1766491200000
   modifiedTime: null
   lastModifiedBy: null
-  exportSource: null
 _key: '!items!SdIEGERwsgwSEumo'

@@ -4,7 +4,48 @@ type: spell
 _id: 4CYRJ6JDva5CLqNE
 img: icons/magic/unholy/orb-swirling-pink.webp
 system:
-  activities: {}
+  activities:
+    Pi8L3UAm9YssvzAE:
+      _id: Pi8L3UAm9YssvzAE
+      type: utility
+      sort: 0
+      activation:
+        type: action
+        override: false
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: true
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects:
+        - _id: 9wZkBuskqzl02ch2
+      range:
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      roll:
+        prompt: false
+        visible: false
+        formula: ''
+        name: ''
+      name: ''
+      img: ''
   uses:
     spent: 0
     recovery: []
@@ -48,12 +89,14 @@ system:
     special: ''
   school: abj
   target:
-    template:
-      contiguous: false
-      units: ft
-      type: ''
     affects:
+      type: creature
+      count: '1'
       choice: false
+      special: ''
+    template:
+      units: ''
+      contiguous: false
       type: ''
 effects:
   - name: Shelter Vitality
@@ -119,10 +162,10 @@ _stats:
   compendiumSource: null
   duplicateSource: null
   exportSource: null
-  coreVersion: '14.369'
+  coreVersion: '14.371'
   systemId: dnd5e
-  systemVersion: 5.1.9
-  createdTime: 1748802991547
+  systemVersion: 6.0.6
+  createdTime: 1766491200000
   modifiedTime: null
   lastModifiedBy: null
 _key: '!items!4CYRJ6JDva5CLqNE'

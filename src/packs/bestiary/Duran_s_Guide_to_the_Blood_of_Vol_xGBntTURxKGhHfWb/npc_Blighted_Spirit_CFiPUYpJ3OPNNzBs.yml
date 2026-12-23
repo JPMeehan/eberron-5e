@@ -1,0 +1,770 @@
+_id: CFiPUYpJ3OPNNzBs
+name: Blighted Spirit
+type: npc
+folder: xGBntTURxKGhHfWb
+img: icons/magic/nature/root-vine-thorned-fire-purple.webp
+system:
+  abilities:
+    str:
+      value: 15
+      proficient: 0
+      max: null
+      bonuses:
+        check: ''
+        save: ''
+    dex:
+      value: 14
+      proficient: 0
+      max: null
+      bonuses:
+        check: ''
+        save: ''
+    con:
+      value: 14
+      proficient: 0
+      max: null
+      bonuses:
+        check: ''
+        save: ''
+    int:
+      value: 4
+      proficient: 0
+      max: null
+      bonuses:
+        check: ''
+        save: ''
+    wis:
+      value: 10
+      proficient: 0
+      max: null
+      bonuses:
+        check: ''
+        save: ''
+    cha:
+      value: 3
+      proficient: 0
+      max: null
+      bonuses:
+        check: ''
+        save: ''
+  attributes:
+    ac:
+      flat: 11
+      calc: flat
+      formula: ''
+    hp:
+      value: 20
+      max: 20
+      temp: 0
+      tempmax: 0
+      formula: ''
+    init:
+      ability: ''
+      bonus: ''
+      roll:
+        min: null
+        max: null
+        mode: 0
+    movement:
+      burrow: 0
+      climb: 0
+      fly: 0
+      swim: 0
+      walk: 30
+      units: null
+      hover: false
+    attunement:
+      max: 3
+    senses:
+      darkvision: 60
+      blindsight: null
+      tremorsense: null
+      truesight: null
+      units: null
+      special: ''
+    spellcasting: ''
+    exhaustion: 0
+    concentration:
+      ability: ''
+      roll:
+        min: null
+        max: null
+        mode: 0
+      bonuses:
+        save: ''
+      limit: 1
+    hd:
+      spent: 0
+    death:
+      ability: ''
+      roll:
+        min: null
+        max: null
+        mode: 0
+      success: 0
+      failure: 0
+  details:
+    biography:
+      value: >-
+        <p>Summoned by <em>Summon Blight</em>. Understands the languages you
+        speak.</p>
+      public: ''
+    alignment: Unaligned
+    race: null
+    type:
+      value: plant
+      subtype: ''
+      swarm: ''
+      custom: ''
+    environment: ''
+    cr: null
+    spellLevel: 0
+    ideal: ''
+    bond: ''
+  traits:
+    size: med
+    di:
+      value: []
+      custom: ''
+      bypasses: []
+    dr:
+      value: []
+      custom: ''
+      bypasses: []
+    dv:
+      value: []
+      custom: ''
+      bypasses: []
+    ci:
+      value:
+        - blinded
+        - deafened
+      custom: ''
+    languages:
+      value:
+        - common
+      custom: ''
+  source:
+    revision: 1
+    rules: '2024'
+    book: DGBoV
+    page: ''
+    custom: ''
+    license: DMsGuild CCA
+prototypeToken:
+  name: Blighted Spirit
+  displayName: 20
+  actorLink: false
+  width: 1
+  height: 1
+  texture:
+    src: icons/magic/nature/root-vine-thorned-fire-purple.webp
+    anchorX: 0.5
+    anchorY: 0.5
+    fit: contain
+    scaleX: 1
+    scaleY: 1
+    tint: '#ffffff'
+    alphaThreshold: 0.75
+  lockRotation: false
+  rotation: 0
+  alpha: 1
+  disposition: 1
+  displayBars: 20
+  bar1:
+    attribute: attributes.hp
+  bar2:
+    attribute: null
+items:
+  - _id: coFcJ1I6S2xdRYUG
+    name: False Appearance
+    type: feat
+    img: icons/magic/nature/leaf-oak-green.webp
+    system:
+      description:
+        value: >-
+          <p>While the spirit remains motionless, it is indistinguishable from a
+          dead shrub (Needle/Twig), or a pile of vines (Vine).</p>
+        chat: ''
+      source:
+        book: ''
+        page: ''
+        custom: ''
+        license: ''
+        rules: '2024'
+        revision: 1
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      type:
+        value: monster
+        subtype: ''
+      prerequisites:
+        level: null
+      properties: []
+      activities: {}
+    effects: []
+    folder: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '14.371'
+      systemId: dnd5e
+      systemVersion: 6.0.6
+      createdTime: 1766491200000
+      modifiedTime: null
+      lastModifiedBy: null
+    _key: '!actors.items!CFiPUYpJ3OPNNzBs.coFcJ1I6S2xdRYUG'
+  - _id: NMnUtkjFXwbzZx44
+    name: Multiattack
+    type: feat
+    img: icons/skills/melee/swords-triple-orange.webp
+    system:
+      description:
+        value: >-
+          <p>The spirit makes a number of attacks equal to half this spell's
+          level (rounded down).</p>
+        chat: ''
+      source:
+        book: ''
+        page: ''
+        custom: ''
+        license: ''
+        rules: '2024'
+        revision: 1
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      type:
+        value: monster
+        subtype: ''
+      prerequisites:
+        level: null
+      properties: []
+      activities: {}
+    effects: []
+    folder: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '14.371'
+      systemId: dnd5e
+      systemVersion: 6.0.6
+      createdTime: 1766491200000
+      modifiedTime: null
+      lastModifiedBy: null
+    _key: '!actors.items!CFiPUYpJ3OPNNzBs.NMnUtkjFXwbzZx44'
+  - _id: GQu4iE0LaqODu3Bb
+    name: Claws (Twig Only)
+    type: weapon
+    img: icons/creatures/claws/claw-talons-yellow-red.webp
+    system:
+      description:
+        value: >-
+          <p><em>Melee Weapon Attack:</em> your spell attack modifier to hit,
+          reach 5 ft., one target. <em>Hit:</em> 2d4 + 3 + the spell's level
+          Slashing damage.</p>
+        chat: ''
+      source:
+        book: ''
+        page: ''
+        custom: ''
+        license: ''
+        rules: '2024'
+        revision: 1
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      quantity: 1
+      weight:
+        value: 0
+        units: lb
+      price:
+        value: 0
+        denomination: gp
+      identified: true
+      type:
+        value: natural
+        baseItem: ''
+      properties: []
+      damage:
+        base:
+          number: 2
+          denomination: 4
+          bonus: '3'
+          types:
+            - slashing
+          custom:
+            enabled: false
+            formula: ''
+      range:
+        value: 5
+        long: null
+        units: self
+        reach: null
+      activities:
+        U4eQNpWFFiHNRbcP:
+          _id: U4eQNpWFFiHNRbcP
+          type: attack
+          sort: 0
+          activation:
+            type: action
+            override: false
+          consumption:
+            scaling:
+              allowed: false
+            spellSlot: true
+            targets: []
+          description:
+            chatFlavor: ''
+          duration:
+            units: inst
+            concentration: false
+            override: false
+          effects: []
+          range:
+            override: false
+          target:
+            template:
+              contiguous: false
+              units: ft
+            affects:
+              choice: false
+            override: false
+            prompt: true
+          uses:
+            spent: 0
+            recovery: []
+            max: ''
+          attack:
+            ability: ''
+            bonus: ''
+            critical:
+              threshold: null
+            flat: false
+            type:
+              value: melee
+              classification: weapon
+          damage:
+            critical:
+              bonus: ''
+            includeBase: true
+            parts:
+              - custom:
+                  enabled: false
+                  formula: ''
+                number: 2
+                denomination: 4
+                bonus: '3'
+                types:
+                  - slashing
+                scaling:
+                  mode: ''
+                  number: null
+                  formula: ''
+          name: ''
+          img: ''
+    effects: []
+    folder: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '14.371'
+      systemId: dnd5e
+      systemVersion: 6.0.6
+      createdTime: 1766491200000
+      modifiedTime: null
+      lastModifiedBy: null
+    _key: '!actors.items!CFiPUYpJ3OPNNzBs.GQu4iE0LaqODu3Bb'
+  - _id: miiNYRvddeXIYn2y
+    name: Constrict (Vine Only)
+    type: weapon
+    img: icons/magic/nature/root-vine-entangle-green.webp
+    system:
+      description:
+        value: >-
+          <p><em>Melee Weapon Attack:</em> your spell attack modifier to hit,
+          reach 5 ft., one target. <em>Hit:</em> 1d6 + 3 + the spell's level
+          Bludgeoning damage, and a Large or smaller target is Grappled (escape
+          DC equal to your spell save DC). Until this Grapple ends, the target
+          is Restrained and the spirit can't constrict another target.</p>
+        chat: ''
+      source:
+        book: ''
+        page: ''
+        custom: ''
+        license: ''
+        rules: '2024'
+        revision: 1
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      quantity: 1
+      weight:
+        value: 0
+        units: lb
+      price:
+        value: 0
+        denomination: gp
+      identified: true
+      type:
+        value: natural
+        baseItem: ''
+      properties: []
+      damage:
+        base:
+          number: 1
+          denomination: 6
+          bonus: '3'
+          types:
+            - bludgeoning
+          custom:
+            enabled: false
+            formula: ''
+      range:
+        value: 5
+        long: null
+        units: self
+        reach: null
+      activities:
+        vRsl7WO11kKTN6Q7:
+          _id: vRsl7WO11kKTN6Q7
+          type: attack
+          sort: 0
+          activation:
+            type: action
+            override: false
+          consumption:
+            scaling:
+              allowed: false
+            spellSlot: true
+            targets: []
+          description:
+            chatFlavor: ''
+          duration:
+            units: inst
+            concentration: false
+            override: false
+          effects: []
+          range:
+            override: false
+          target:
+            template:
+              contiguous: false
+              units: ft
+            affects:
+              choice: false
+            override: false
+            prompt: true
+          uses:
+            spent: 0
+            recovery: []
+            max: ''
+          attack:
+            ability: ''
+            bonus: ''
+            critical:
+              threshold: null
+            flat: false
+            type:
+              value: melee
+              classification: weapon
+          damage:
+            critical:
+              bonus: ''
+            includeBase: true
+            parts:
+              - custom:
+                  enabled: false
+                  formula: ''
+                number: 1
+                denomination: 6
+                bonus: '3'
+                types:
+                  - bludgeoning
+                scaling:
+                  mode: ''
+                  number: null
+                  formula: ''
+          name: ''
+          img: ''
+    effects: []
+    folder: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '14.371'
+      systemId: dnd5e
+      systemVersion: 6.0.6
+      createdTime: 1766491200000
+      modifiedTime: null
+      lastModifiedBy: null
+    _key: '!actors.items!CFiPUYpJ3OPNNzBs.miiNYRvddeXIYn2y'
+  - _id: wq8Ywn5DtAFuQdaa
+    name: Needles (Needle Only)
+    type: weapon
+    img: icons/skills/ranged/arrow-flying-poisoned-green.webp
+    system:
+      description:
+        value: >-
+          <p><em>Ranged Weapon Attack:</em> your spell attack modifier to hit,
+          range 30/60 ft., one target. <em>Hit:</em> 1d6 + 3 + the spell's level
+          Piercing damage, and the target must succeed on a Constitution saving
+          throw against your spell save DC or be Poisoned until the start of its
+          next turn.</p>
+        chat: ''
+      source:
+        book: ''
+        page: ''
+        custom: ''
+        license: ''
+        rules: '2024'
+        revision: 1
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      quantity: 1
+      weight:
+        value: 0
+        units: lb
+      price:
+        value: 0
+        denomination: gp
+      identified: true
+      type:
+        value: natural
+        baseItem: ''
+      properties: []
+      damage:
+        base:
+          number: 1
+          denomination: 6
+          bonus: '3'
+          types:
+            - piercing
+          custom:
+            enabled: false
+            formula: ''
+      range:
+        value: 30
+        long: 60
+        units: ft
+        reach: null
+      activities:
+        QuBgAlhlGhthE54U:
+          _id: QuBgAlhlGhthE54U
+          type: attack
+          sort: 0
+          activation:
+            type: action
+            override: false
+          consumption:
+            scaling:
+              allowed: false
+            spellSlot: true
+            targets: []
+          description:
+            chatFlavor: ''
+          duration:
+            units: inst
+            concentration: false
+            override: false
+          effects: []
+          range:
+            override: false
+          target:
+            template:
+              contiguous: false
+              units: ft
+            affects:
+              choice: false
+            override: false
+            prompt: true
+          uses:
+            spent: 0
+            recovery: []
+            max: ''
+          attack:
+            ability: ''
+            bonus: ''
+            critical:
+              threshold: null
+            flat: false
+            type:
+              value: ranged
+              classification: weapon
+          damage:
+            critical:
+              bonus: ''
+            includeBase: true
+            parts:
+              - custom:
+                  enabled: false
+                  formula: ''
+                number: 1
+                denomination: 6
+                bonus: '3'
+                types:
+                  - piercing
+                scaling:
+                  mode: ''
+                  number: null
+                  formula: ''
+          name: ''
+          img: ''
+    effects: []
+    folder: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '14.371'
+      systemId: dnd5e
+      systemVersion: 6.0.6
+      createdTime: 1766491200000
+      modifiedTime: null
+      lastModifiedBy: null
+    _key: '!actors.items!CFiPUYpJ3OPNNzBs.wq8Ywn5DtAFuQdaa'
+  - _id: ZgiU3FMvQqFPyrWQ
+    name: Entangling Roots (1/Day)
+    type: feat
+    img: icons/magic/nature/vines-thorned-curled-green.webp
+    system:
+      description:
+        value: >-
+          <p>Grasping roots and vines sprout in a 15-foot radius centered on the
+          spirit, withering away after 1 minute. For the duration, that area is
+          difficult terrain for non-plant creatures. In addition, each creature
+          of your choice in that area when the plants appear must succeed on a
+          Strength saving throw against your spell save DC or become Restrained.
+          A creature can use its action to make a Strength check against your
+          spell save DC, freeing itself or another entangled creature within
+          reach on a success.</p>
+        chat: ''
+      source:
+        book: ''
+        page: ''
+        custom: ''
+        license: ''
+        rules: '2024'
+        revision: 1
+      uses:
+        spent: 0
+        recovery:
+          - period: day
+            type: recoverAll
+        max: '1'
+      type:
+        value: monster
+        subtype: ''
+      prerequisites:
+        level: null
+      properties: []
+      activities:
+        wEmzfX4scRK3yBEG:
+          _id: wEmzfX4scRK3yBEG
+          type: save
+          sort: 0
+          activation:
+            type: action
+            override: false
+          consumption:
+            scaling:
+              allowed: false
+            spellSlot: true
+            targets: []
+          description:
+            chatFlavor: ''
+          duration:
+            units: inst
+            concentration: false
+            override: false
+          effects: []
+          range:
+            units: self
+            override: false
+          target:
+            template:
+              contiguous: false
+              units: ft
+            affects:
+              choice: false
+            override: false
+            prompt: true
+          uses:
+            spent: 0
+            recovery: []
+            max: ''
+          damage:
+            onSave: none
+            parts: []
+          save:
+            ability:
+              - str
+            dc:
+              calculation: spellcasting
+              formula: ''
+          name: ''
+          img: ''
+    effects: []
+    folder: null
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '14.371'
+      systemId: dnd5e
+      systemVersion: 6.0.6
+      createdTime: 1766491200000
+      modifiedTime: null
+      lastModifiedBy: null
+    _key: '!actors.items!CFiPUYpJ3OPNNzBs.ZgiU3FMvQqFPyrWQ'
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '14.371'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: 1766491200000
+  modifiedTime: null
+  lastModifiedBy: null
+_key: '!actors!CFiPUYpJ3OPNNzBs'
