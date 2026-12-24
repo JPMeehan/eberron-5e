@@ -1,0 +1,79 @@
+folder: YAWn8pBzcInWhTGE
+name: Devouring Deep
+type: spell
+_id: VPZw6mDiYLkk4TLd
+img: icons/magic/symbols/runes-star-orange.webp
+system:
+  description:
+    value: >-
+      <p><em>Artifact Spell (Bard, Cleric, Druid, Sorcerer,
+      Warlock)</em></p><p>Choose 10 unoccupied 15-foot-square spaces within
+      range. A creature that starts its turn within 10 feet of a portal or moves
+      within 10 feet of one must succeed on a Dexterity saving throw or take 5d8
+      bludgeoning damage, 5d8 cold damage, and become grappled (half damage on a
+      success). A creature reduced to 0 HP while grappled is pulled into the
+      deep ocean. This spell can only be ended early by slaying the caster.</p>
+    chat: ''
+  source:
+    book: GGtX
+    page: '325'
+    custom: ''
+    license: DMsGuild CCA
+    rules: '2014'
+    revision: 1
+  activation:
+    type: action
+    condition: ''
+    value: 1
+  duration:
+    value: '1'
+    units: hour
+  target:
+    affects:
+      choice: false
+      count: ''
+      type: ''
+      special: ''
+    template:
+      units: ''
+      contiguous: false
+      type: ''
+  range:
+    units: ft
+    special: ''
+    value: '500'
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  level: 8
+  school: con
+  properties:
+    - vocal
+    - somatic
+  materials:
+    value: ''
+    consumed: false
+    cost: 0
+    supply: 0
+  preparation:
+    mode: prepared
+    prepared: false
+  identifier: Devouring_Deep
+  activities: {}
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '14.371'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: 1766491200000
+  modifiedTime: null
+  lastModifiedBy: null
+_key: '!items!VPZw6mDiYLkk4TLd'

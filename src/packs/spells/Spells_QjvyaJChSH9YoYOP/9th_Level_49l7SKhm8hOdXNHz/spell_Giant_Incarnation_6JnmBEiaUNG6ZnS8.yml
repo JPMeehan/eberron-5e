@@ -1,0 +1,78 @@
+folder: 49l7SKhm8hOdXNHz
+name: Giant Incarnation
+type: spell
+_id: 6JnmBEiaUNG6ZnS8
+img: icons/magic/symbols/runes-star-orange.webp
+system:
+  description:
+    value: >-
+      <p><em>Artifact Spell (Bard, Cleric, Druid, Sorcerer,
+      Wizard)</em></p><p>You turn yourself or a willing humanoid into a giant of
+      a chosen kind (concentration, up to 1 hour; permanent if concentrated for
+      the full duration). The target becomes Huge, its type becomes Giant, melee
+      attacks deal an additional weapon die, Strength increases by 8 (max 30),
+      and it gains immunity to one of fire, lightning, cold, or thunder.</p>
+    chat: ''
+  source:
+    book: GGtX
+    page: '325'
+    custom: ''
+    license: DMsGuild CCA
+    rules: '2014'
+    revision: 1
+  activation:
+    type: action
+    condition: ''
+    value: 1
+  duration:
+    value: '1'
+    units: hour
+  target:
+    affects:
+      choice: false
+      count: ''
+      type: ''
+      special: ''
+    template:
+      units: ''
+      contiguous: false
+      type: ''
+  range:
+    units: touch
+    special: ''
+    value: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  level: 9
+  school: trs
+  properties:
+    - vocal
+    - somatic
+  materials:
+    value: ''
+    consumed: false
+    cost: 0
+    supply: 0
+  preparation:
+    mode: prepared
+    prepared: false
+  identifier: Giant_Incarnation
+  activities: {}
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '14.371'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: 1766491200000
+  modifiedTime: null
+  lastModifiedBy: null
+_key: '!items!6JnmBEiaUNG6ZnS8'

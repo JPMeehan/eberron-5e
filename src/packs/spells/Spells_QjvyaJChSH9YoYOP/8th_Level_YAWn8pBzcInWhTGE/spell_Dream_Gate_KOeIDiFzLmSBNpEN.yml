@@ -1,0 +1,77 @@
+folder: YAWn8pBzcInWhTGE
+name: Dream Gate
+type: spell
+_id: KOeIDiFzLmSBNpEN
+img: icons/magic/symbols/runes-star-orange.webp
+system:
+  description:
+    value: >-
+      <p><em>Artifact Spell (Druid, Sorcerer, Warlock, Wizard)</em></p><p>Using
+      ancient Cul'sir oneiromancy, you tear open a 15-foot-radius circular
+      portal between Dal Quor and the Material Plane at an unoccupied point
+      within range, allowing creatures and objects to travel freely between
+      planes.</p>
+    chat: ''
+  source:
+    book: GGtX
+    page: '325'
+    custom: ''
+    license: DMsGuild CCA
+    rules: '2014'
+    revision: 1
+  activation:
+    type: minute
+    condition: ''
+    value: 10
+  duration:
+    value: '1'
+    units: hour
+  target:
+    affects:
+      choice: false
+      count: ''
+      type: ''
+      special: ''
+    template:
+      units: ''
+      contiguous: false
+      type: ''
+  range:
+    units: ft
+    special: ''
+    value: '30'
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  level: 8
+  school: con
+  properties:
+    - vocal
+    - somatic
+  materials:
+    value: ''
+    consumed: false
+    cost: 0
+    supply: 0
+  preparation:
+    mode: prepared
+    prepared: false
+  identifier: Dream_Gate
+  activities: {}
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '14.371'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: 1766491200000
+  modifiedTime: null
+  lastModifiedBy: null
+_key: '!items!KOeIDiFzLmSBNpEN'
